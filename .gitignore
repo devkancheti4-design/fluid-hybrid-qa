@@ -1,0 +1,4 @@
+__pycache__/
+bench_workspace/
+*.flz
+*.tar
