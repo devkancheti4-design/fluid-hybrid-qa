@@ -1,0 +1,5 @@
+sealed Mon Dec 14 22:36:38 IST 2026: map answered before the human; files not opened
+4dc91675732cce499a0e82930619d8711104cf1acd64cfbbd66d0f928c3e2bf3  make_task.py
+a8015afdd4ef0efcbaf3dba7ae1f7fd737f9a970744110a0e2b42163a574d736  questions.txt
+9a7984dd7ca9d55ca724e266779b45fe2776e6a771db73b5d4b8a9610b83ef3d  key.json
+0fb8cbcaec0c6df09ac88b131aabe44e89a06a013aaa2ffe353375b31def199a  map_answers.json

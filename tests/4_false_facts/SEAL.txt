@@ -1,0 +1,5 @@
+sealed Mon Dec 14 22:19:29 IST 2026, before any run
+1b0962bc2854b67e633bf26ca07278b8fc44048f0a5f56b14671072143d5c07c  falsefact_test.py
+seed 20261217; A: PASS iff all false number facts rejected and 0 true rejected; B: PASS iff false-caught rate minus true-flagged rate >= 50 points; weights = test 3's, unchanged
+RESEALED Mon Dec 14 22:20:01 IST 2026 after crash in final print (dict A overwritten by loop var A); renamed dict to RA, nothing else changed; crashed log kept as run_crashed.log
+cfde26063ba886e6db0a54b9c47568c21be8bbbc996d3c6fc74b9ee6197a0238  falsefact_test.py

@@ -1,19 +1,87 @@
-# Query-Ready Hybrid Compression (FluidGraph + FluidCompressor)
+# fluid-hybrid-qa
 
-Zero-GPU neuro-symbolic knowledge distillation: compressing 1 GB of raw Wikipedia (enwik9) into a 5.7 MB deterministic relational-and-vector Map + indexed 64 KB .flz cold blocks that answers structural, multi-hop, and granular factual questions with 95%–100% accuracy.
+**Relations in the head, a few lookups in the book.**
 
-## Verified Benchmark Scorecard (enwik9 — 958 MB)
+This repo tests a hybrid way of answering questions about 1 GB of Wikipedia (enwik9) on a laptop CPU, with no GPU and no language model.
 
-| Architecture | Storage Footprint | Topology Latency | Overall Accuracy (20 Tasks) | Granular Date/Quote Recall |
-| :--- | :--- | :--- | :--- | :--- |
-| Raw enwik9 Scan | 958 MB | 1,760.2 ms | 20 / 20 (100%) | 10 / 10 (100%) |
-| Map-Only (skeleton.flz) | 5.7 MB (168x smaller) | 0.04 – 0.34 ms | 9 / 20 (45%) | 0 / 10 (0%) |
-| Hybrid (5.7 MB Map + .flz Lookup) | 5.7 MB Map + cold .flz | 0.04 – 0.34 ms + block read | 19 / 20 (95%) | 10 / 10 (100%) |
+- **The map** is what stays in your head after reading a book: who links to whom. It is 1.31 million article-to-article links built with [FluidGraph](https://github.com/devkancheti4-design/fluidgraph), 10.8 MB at 8 bytes per link.
+- **The lookups** are re-opening the book at the right page. An index sends you to the one or two 64 KB text blocks holding the article, and you read only those.
 
-## One-Command Reproduction
+Every test below had its pass rule written and sealed (SHA-256 of the script) before it ran. Failures are kept and reported.
+
+## Headline result
+
+The same 2,000 questions were asked three ways. Each question is "Article A links to which of these 5 pages?", so a blind guess gets 20%.
+
+| | Right | Text read per question | Time per question |
+|---|---|---|---|
+| Map alone (memory) | 77.3% | none | ~0.1 ms |
+| **Map + lookups (hybrid)** | **97.9%** | **34 KB (1–2 blocks)** | **0.5 ms** |
+| Full scan of the text, no map | same answers as the hybrid | 94 MB | 279 ms |
+
+- **Same answers as reading the whole text,** with 2,763 times fewer bytes read.
+- **Better than the map alone:** the hybrid was right on 412 questions the map got wrong, and wrong on none it got right (sign test p = 1.9e-124).
+- **Where the 42 misses came from:** two options were both real links in the article. For example, California's article really does link to Alaska. The map keeps only each article's first 20 links, so the answer key could not know about the second link.
+- **Size:** 352 MB in total. That is the map (10.8 MB), the index (1.2 MB) and the text blocks (340 MB, compressed with zlib level 9 as a stand-in compressor).
+- **Limit:** every question here can be answered from one article. Questions that need several articles combined were not tested.
+
+## All tests, in the order they were run
+
+| # | Question | Result | Folder |
+|---|---|---|---|
+| 1 | Can the map work out links it was never given? (2,000 hidden links, ranked among 153,874 articles) | **PASS**: correct link in its top 10 for 26.1%, against 8.0% for a popularity guess and 0.0065% for random (389 vs 27, p = 2.6e-83) | [tests/1_unseen_links](tests/1_unseen_links) |
+| 2 | Does practice make it better? (perceptron learner) | **FAIL**: 3.4% against 24.4% before practice. The learner's weights swung on every miss and never settled. | [tests/2_practice_perceptron_FAILED](tests/2_practice_perceptron_FAILED) |
+| 3 | Does practice make it better? (steady learner: best of 215 weightings on 5,000 practice links) | **PASS**: 33.6% against 24.0% in the top 10 on 2,000 fresh links (228 vs 37, p = 9.6e-35) | [tests/3_practice_steady](tests/3_practice_steady) |
+| 4 | Does it reject false facts? | **Numbers PASS**: caught 507 of 507 false number facts (Collatz steps, primes, products) and rejected 0 of 493 true ones, by computing. **Word links FAIL**: it caught 21.1% of fake links and wrongly flagged 9.5% of real ones. | [tests/4_false_facts](tests/4_false_facts) |
+| 5 | Human against map: 10 multiple-choice questions | **Map 9/10, human 4/10.** The human got 3/3 on known topics and 1/7 on unknown ones. Asked again, the map gave the same answer. After 0.6 s of practice it got 10/10, and on 1,000 fresh questions it went from 766 to 819 right (p = 3.2e-11). | [tests/5_human_vs_map](tests/5_human_vs_map) |
+| 6 | More true links and more practice: what happens? | **Both PASS.** True links matter most: 25% of the links gives 43.9%, 100% gives 77.3%. Practice adds about 5 points, then levels off. | [tests/6_truth_x_practice](tests/6_truth_x_practice) |
+| 7 | Map + a few lookups (the headline) | **PASS**: 97.9%, the same answers as a full scan, with 2,763 times fewer bytes read | [tests/7_hybrid_lookups](tests/7_hybrid_lookups) |
+
+### Test 6 in full
+
+Each row uses the same 2,000 exam questions, never practised on.
+
+| True links kept | Size | Right, no practice | Right, after 30,000 practice questions | Practice time | Time per answer |
+|---|---|---|---|---|---|
+| 25% | 2.6 MB | 40.9% | 43.9% | 1.1 s | 0.03 ms |
+| 50% | 5.3 MB | 56.5% | 62.7% | 2.0 s | 0.05 ms |
+| 75% | 7.9 MB | 66.8% | 72.0% | 2.8 s | 0.07 ms |
+| 100% | 10.5 MB | 72.4% | 77.3% | 3.6 s | 0.09 ms |
+
+## Notes on fairness
+
+- **Hidden links:** every exam link was removed from the map before the map answered, and practice links were always kept separate from exam links.
+- **Seeds:** all random choices use fixed seeds, so a re-run gives the same questions.
+- **Test 1:** the database open mode was changed once before any run, and the script resealed. Both hashes are kept.
+- **Test 4:** the first run crashed in the final printout (a variable name clash). One name was fixed, the script resealed and re-run on the same seed. The crashed log is kept.
+- **Test 5:** the "hub" clue was designed after seeing the map's one miss (Andy Warhol). That is why the fair check is the fresh 1,000-question exam, not the 10 questions.
+- **Decoys:** in the multiple-choice tests, the 4 wrong options are popular pages that A does not link to in the map. A few are real links beyond the map's first 20, as test 7 shows.
+- **Paths:** in the published seal notes and logs, the home-folder path is shortened. The scripts are byte-identical to the sealed ones; `shasum -a 256 -c` against each `SEAL*.txt` checks this.
+
+## Reproduce
+
+You need enwik9 (from the Hutter Prize page; [enwik9.zip](http://mattmahoney.net/dc/enwik9.zip), about 300 MB) and Python 3 with numpy.
 
 ```bash
-pip install fluidgraph
-python3 benchmark.py --dataset enwik9
+pip install fluidgraph numpy
+python3 build_enwik9_repo.py
+fluidgraph build enwik9_repo
 ```
-Use `--dataset enwik8` for a fast 30-second run on the 100 MB slice.
+
+`build_enwik9_repo.py` turns each article into a small Python module whose imports are its first 20 wiki links. `fluidgraph build` then turns those modules into the map, `enwik9_repo/.fluidgraph/graph.db`. The map used here had 153,874 articles and 1,345,547 links; the first 16 hex characters of its SHA-256 are `445ea03c19e0e196`.
+
+Each test runs from its own folder and takes the map path as its first argument:
+
+```bash
+cd tests/1_unseen_links && python3 relation_test.py ../../enwik9_repo/.fluidgraph/graph.db result.json
+```
+
+Test 7 also needs the enwik9 file, a path for the block store, and test 6's `curve.json`:
+
+```bash
+cd tests/7_hybrid_lookups && python3 hybrid.py ../../enwik9_repo/.fluidgraph/graph.db ../../enwik9 /tmp/enwik9_blocks.zl ../6_truth_x_practice/curve.json
+```
+
+## Earlier demo
+
+`benchmark.py` is an earlier 20-question demo whose questions were picked by hand. It reported "Map-only 9/20, hybrid 19/20". The sealed, random-question tests above replace it.

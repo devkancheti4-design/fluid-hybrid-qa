@@ -1,0 +1,40 @@
+{
+ "practice_seconds": 0.620694209006615,
+ "kept": {
+  "chains/weighted": 1.0,
+  "links back": 3.0,
+  "shared linkers": 1.0,
+  "popularity": -0.1,
+  "hub-adjusted chains": 10.0
+ },
+ "ten_before": [
+  2,
+  2,
+  4,
+  0,
+  0,
+  4,
+  0,
+  2,
+  2,
+  2
+ ],
+ "ten_after": [
+  2,
+  2,
+  4,
+  0,
+  0,
+  2,
+  0,
+  2,
+  2,
+  2
+ ],
+ "exam_old": 766,
+ "exam_new": 819,
+ "fixed": 61,
+ "broke": 8,
+ "p": 3.243250603517968e-11,
+ "verdict": "PRACTICE HELPED"
+}

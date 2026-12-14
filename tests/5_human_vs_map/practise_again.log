@@ -1,0 +1,25 @@
+=== PRACTICE: 5,000 questions, 540 weightings ===
+practised 1,000/5,000   old weights  76.4%   best so far  82.4%
+practised 2,000/5,000   old weights  75.6%   best so far  81.5%
+practised 3,000/5,000   old weights  75.5%   best so far  81.4%
+practised 4,000/5,000   old weights  75.6%   best so far  81.4%
+practised 5,000/5,000   old weights  75.5%   best so far  81.1%
+
+PRACTICE TIME: 0.6 s on this laptop's CPU, no GPU
+kept weights: chains/weighted 1  links back 3  shared linkers 1  popularity -0.1  hub-adjusted chains 10   (practice 81.1% right)
+
+=== THE 10 QUESTIONS AGAIN ===
+ 1. Kingdom_of_Jerusalem         key c   before c RIGHT   after practice c RIGHT  (Baldwin_I_of_Jerusalem)
+ 2. Age_of_Enlightenment         key c   before c RIGHT   after practice c RIGHT  (Peace_of_Westphalia)
+ 3. Postal_code                  key e   before e RIGHT   after practice e RIGHT  (United_Kingdom)
+ 4. Geneva                       key a   before a RIGHT   after practice a RIGHT  (Protestant_Reformation)
+ 5. Gloucestershire              key a   before a RIGHT   after practice a RIGHT  (Density)
+ 6. Andy_Warhol                  key c   before e wrong   after practice c RIGHT  (Jasper_Johns)
+ 7. World_Health_Organization    key a   before a RIGHT   after practice a RIGHT  (United_Nations)
+ 8. Greece                       key c   before c RIGHT   after practice c RIGHT  (English_language)
+ 9. Marshall_Islands             key c   before c RIGHT   after practice c RIGHT  (English_language)
+10. Singapore                    key c   before c RIGHT   after practice c RIGHT  (Southeast_Asia)
+10 questions: before 9/10   after 10/10
+
+=== FRESH EXAM, 1,000 unseen questions ===
+old weights 766/1000   after practice 819/1000   (fixed 61, broke 8, p = 3.2e-11)  ->  PRACTICE HELPED

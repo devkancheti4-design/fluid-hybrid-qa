@@ -1,0 +1,5 @@
+sealed Mon Dec 14 22:05:36 IST 2026, before any run
+e0f4a2d6d4736c34ad6b9a7330c9265bd2bf41289025eb16cc1b04df65f48a1f  practice_test2.py
+seed 20261216: 5,000 practice + 2,000 exam links; 215 weightings on a fixed grid, best on practice kept
+rule: PASS if practised Hits@10 > fixed Hits@10 on the 2,000 exam links and sign test p < 0.01
+follows FAILED test 2 (fair_practice_test, perceptron learner); clues unchanged

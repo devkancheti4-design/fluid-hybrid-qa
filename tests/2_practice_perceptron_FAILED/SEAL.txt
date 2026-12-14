@@ -1,0 +1,6 @@
+sealed Mon Dec 14 22:02:44 IST 2026, before any run
+67f972ce6b6730c358edf942663777525e8c2d3085ca356bb76967233f824f52  practice_test.py
+db ~/map_qa_test/blind_enwik9/.fluidgraph/graph.db 480718848 bytes, modified Dec 14 12:20:42 2026
+seed 20261215: 5,000 practice + 2,000 exam links, 3 practice rounds
+rule: PASS if practised Hits@10 > fixed Hits@10 on the 2,000 exam links and sign test p < 0.01
+disclosed: before sealing I looked at a 300-link random sample (seed 1) for cost only; it showed 20% of links point back

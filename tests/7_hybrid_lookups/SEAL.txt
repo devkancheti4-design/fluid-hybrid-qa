@@ -1,0 +1,3 @@
+sealed Mon Dec 14 22:54:06 IST 2026, before any run
+3d00ad1c0e7cc9a71f03cde39a2bbd3aa256878a62f36c0f40916adf2e4dc17d  hybrid.py
+same exam as truth_practice_curve (seed 20261219); rules in docstring; store written to scratchpad and deleted after

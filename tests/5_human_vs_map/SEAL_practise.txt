@@ -1,0 +1,3 @@
+sealed Mon Dec 14 22:44:18 IST 2026, before any run
+4f36d6ab29387975c3ff8a04c8f244565da1f34b2aa6a76dc8cf7040ab66ea0c  practise_again.py
+rule: PRACTICE HELPED iff new weights beat old (3,3,1,0.1,0) on the fresh 1,000-question exam, sign test p < 0.01. Hub clue designed after seeing Q6 miss (disclosed).
