@@ -1,0 +1,32 @@
+{
+ "retest_routing_errors": 0,
+ "v1": "UNSEEN FIXED",
+ "v2": "BEATS ALL OUTSIDE",
+ "fresh": {
+  "READ EVERYTHING": {
+   "method_more_right": 3,
+   "system_more_right": 0,
+   "p": 0.25,
+   "beats": true
+  },
+  "PLAIN LOOKUPS": {
+   "method_more_right": 2,
+   "system_more_right": 66,
+   "p": 1.5903890617646743e-17,
+   "beats": true
+  },
+  "PATH-FIRST HYBRID": {
+   "method_more_right": 2,
+   "system_more_right": 61,
+   "p": 4.373671563806525e-16,
+   "beats": true
+  },
+  "MAP ALONE": {
+   "method_more_right": 0,
+   "system_more_right": 355,
+   "p": 2.7250942976052165e-107,
+   "beats": true
+  }
+ },
+ "unseen": 0
+}

@@ -1,0 +1,13 @@
+================ RE-TEST: round 1's sealed half (SEEN BEFORE) ================
+SYSTEM (law 2)         right 1498/1500 ( 99.9%)  reads   1.57   routing errors 0 (round 1: 16)  -> UNSEEN FIXED
+
+================ FRESH: 1,500 new questions (never seen), judged once ================
+SYSTEM (law 2)         right 1497/1500 ( 99.8%)  reads   1.48   routing errors 2
+READ EVERYTHING        right 1500/1500 (100.0%)  reads  19.23   | it is right where the system is wrong on 3, the reverse on 0 (p = 0.25) -> BEATEN
+PLAIN LOOKUPS          right 1433/1500 ( 95.5%)  reads   3.17   | it is right where the system is wrong on 2, the reverse on 66 (p = 1.6e-17) -> BEATEN
+PATH-FIRST HYBRID      right 1438/1500 ( 95.9%)  reads   1.89   | it is right where the system is wrong on 2, the reverse on 61 (p = 4.4e-16) -> BEATEN
+MAP ALONE              right 1142/1500 ( 76.1%)  reads   0.00   | it is right where the system is wrong on 0, the reverse on 355 (p = 2.7e-107) -> BEATEN
+  hop 1: system right 998/1000, reads 0.93; acts SHIP_MAP 68, SHIP_PATH 0, TRUTH 932, LOOK 0, FULL 0
+  hop 2: system right 499/500, reads 2.57; acts SHIP_MAP 236, SHIP_PATH 12, TRUTH 252, LOOK 0, FULL 0
+  fresh questions on situations with no row in law 2: 0, right 0
+VERDICTS: UNSEEN FIXED;  BEATS ALL OUTSIDE

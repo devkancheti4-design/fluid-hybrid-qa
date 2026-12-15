@@ -1,0 +1,3 @@
+sealed Mon Dec 14 23:25:22 IST 2026, before any run
+6ecec914659484173a9060d910ba69dd3600b5a5ef536905f3be887bd9a20d03  build_full_map.py
+seed 20261221; owner's builder helpers exec'd from build_enwik9_repo.py (7c2a665250c7046b); no 20-link cap; exam links held out

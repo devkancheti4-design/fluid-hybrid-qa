@@ -1,0 +1,5 @@
+sealed Mon Dec 14 23:35:50 IST 2026, before any run
+5ee5360f7e436923276b8df754eeb6bcfedf4632831a39473e2c46f9a17bfefb  path_answer.py
+01a5ad7b593c1f78c4b8acbee554ef7858da03d125f9ca4d8af8300cb07d0951  full_answer.py
+40a523c3aa129fbf3921fe0cf95a74d17814e8f029590438769c61d44ec70405  exams.json
+rules in docstring

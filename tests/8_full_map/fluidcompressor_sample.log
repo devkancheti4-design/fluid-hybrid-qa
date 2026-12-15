@@ -1,0 +1,68 @@
+FluidCompressor edge test, HIVE (each memory warmed once, every file a copy)
+machine: Apple M4 Pro | 12 logical cores | 24.0 GB RAM
+files: 50 from list.txt, 1 thread
+
+encoding: 190 codings in 33 groups (one warm-up per memory group)
+  encode  1/33  memory chat/B, 28 files: warm-up 4.5 s, all 7.5 s
+  encode  2/33  memory emb/B, 28 files: warm-up 4.7 s, all 7.7 s
+  encode  3/33  memory text/R, 50 files: warm-up 3.2 s, all 8.1 s
+  encode  4/33  memory lp/R, 28 files: warm-up 1.8 s, all 4.5 s
+  encode  5/33  memory logs/B, 28 files: warm-up 1.8 s, all 4.5 s
+decoding: 50 files in 1 groups
+  decode  1/1  memory text/R, 50 files: warm-up 3.1 s, all 8.4 s
+  #  file                           bytes   archive  route              code s     d s  exact  same as Mac
+  1  blocks/b00746                  65536     14272  text/R/measured      0.69    0.12  yes    -
+  2  blocks/b01491                  65536     13628  text/R/route         0.11    0.11  yes    -
+  3  blocks/b01528                  65536     14320  text/R/measured      0.61    0.11  yes    -
+  4  blocks/b01565                  65536     14619  text/R/measured      0.62    0.11  yes    -
+  5  blocks/b01623                  65536     13813  text/R/route         0.10    0.11  yes    -
+  6  blocks/b01928                  65536     13443  text/R/route         0.10    0.11  yes    -
+  7  blocks/b02491                  65536     14199  text/R/measured      0.63    0.11  yes    -
+  8  blocks/b02566                  65536     14576  text/R/route         0.10    0.11  yes    -
+  9  blocks/b02671                  65536     14565  text/R/route         0.10    0.11  yes    -
+ 10  blocks/b02700                  65536     12682  text/R/measured      0.61    0.11  yes    -
+ 11  blocks/b02873                  65536     14524  text/R/route         0.10    0.11  yes    -
+ 12  blocks/b03108                  65536     14420  text/R/measured      0.62    0.11  yes    -
+ 13  blocks/b03522                  65536      8279  text/R/measured      0.57    0.10  yes    -
+ 14  blocks/b03770                  65536     14361  text/R/route         0.10    0.11  yes    -
+ 15  blocks/b03783                  65536     14814  text/R/route         0.10    0.11  yes    -
+ 16  blocks/b04389                  65536     13554  text/R/measured      0.61    0.11  yes    -
+ 17  blocks/b05217                  65536     12985  text/R/route         0.10    0.11  yes    -
+ 18  blocks/b05574                  65536     14627  text/R/route         0.10    0.11  yes    -
+ 19  blocks/b06295                  65536     15001  text/R/measured      0.62    0.11  yes    -
+ 20  blocks/b07032                  65536      7442  text/R/measured      0.52    0.09  yes    -
+ 21  blocks/b07801                  65536      7640  text/R/measured      0.55    0.10  yes    -
+ 22  blocks/b07822                  65536      5918  text/R/measured      0.52    0.09  yes    -
+ 23  blocks/b07867                  65536      4767  text/R/measured      0.50    0.09  yes    -
+ 24  blocks/b08092                  65536      6726  text/R/measured      0.51    0.09  yes    -
+ 25  blocks/b08478                  65536      4502  text/R/measured      0.48    0.08  yes    -
+ 26  blocks/b08519                  65536      5039  text/R/measured      0.48    0.09  yes    -
+ 27  blocks/b08938                  65536      3730  text/R/measured      0.47    0.08  yes    -
+ 28  blocks/b09921                  65536     12934  text/R/route         0.10    0.11  yes    -
+ 29  blocks/b10074                  65536     13304  text/R/measured      0.61    0.11  yes    -
+ 30  blocks/b10533                  65536     13352  text/R/route         0.10    0.11  yes    -
+ 31  blocks/b10614                  65536     11161  text/R/measured      0.60    0.11  yes    -
+ 32  blocks/b10751                  65536     14831  text/R/route         0.11    0.11  yes    -
+ 33  blocks/b10783                  65536     11382  text/R/measured      0.59    0.10  yes    -
+ 34  blocks/b10857                  65536     14412  text/R/route         0.11    0.11  yes    -
+ 35  blocks/b11442                  65536     14489  text/R/measured      0.63    0.11  yes    -
+ 36  blocks/b12011                  65536     12757  text/R/route         0.10    0.11  yes    -
+ 37  blocks/b12240                  65536     11688  text/R/route         0.10    0.11  yes    -
+ 38  blocks/b12364                  65536     14687  text/R/route         0.10    0.11  yes    -
+ 39  blocks/b12673                  65536     13350  text/R/measured      0.62    0.11  yes    -
+ 40  blocks/b13143                  65536     12734  text/R/measured      0.62    0.11  yes    -
+ 41  blocks/b13419                  65536      6921  text/R/measured      0.53    0.09  yes    -
+ 42  blocks/b13448                  65536     13117  text/R/measured      0.61    0.11  yes    -
+ 43  blocks/b13638                  65536     13136  text/R/route         0.10    0.11  yes    -
+ 44  blocks/b13772                  65536     13015  text/R/route         0.10    0.11  yes    -
+ 45  blocks/b13848                  65536     12865  text/R/route         0.10    0.11  yes    -
+ 46  blocks/b13926                  65536     13740  text/R/measured      0.62    0.11  yes    -
+ 47  blocks/b14200                  65536     13442  text/R/route         0.10    0.11  yes    -
+ 48  blocks/b14275                  65536     13731  text/R/measured      0.62    0.10  yes    -
+ 49  blocks/b14590                  65536     12972  text/R/measured      0.59    0.11  yes    -
+ 50  blocks/b15038                  65536     12445  text/R/route         0.09    0.10  yes    -
+
+total: 50 files, 3276800 bytes -> 604911 (5.42x)
+hive compress: 34.6 s wall (5 warm-ups for 190 codings) | decompress: 8.4 s wall (1 warm-ups) | 1 thread
+round trips exact: 50 of 50 | archives byte-identical to the Mac: 0 of 50 | peak memory 1964 MB
+./fluid h list.txt 1  42.76s user 0.24s system 99% cpu 43.057 total

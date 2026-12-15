@@ -1,0 +1,8 @@
+pass 1: 221,099 titles (3s)
+pass 2: 154,127 articles, 2,340,302 links in the full text (19s)
+exams: 2000 one-hop, 1000 two-hop; 3,991 links held out
+wrote 154,127 modules to ~/map_qa_test/enwik9_full_repo (94s)
+  reading 153,874 files …
+  linking …
+enwik9_full_repo: 153,874 files, 4,824,708 lines -> 153,874 definitions, 2,088,198 links (2,088,198 sure), 316,744 numbered pieces; 620.8 MB in ~/map_qa_test/enwik9_full_repo/.fluidgraph/graph.db (58.6 s)
+  next: `fluidgraph map`, or `fluidgraph install` to set up your coding assistants

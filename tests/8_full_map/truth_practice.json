@@ -1,0 +1,9022 @@
+{
+ "practice_s": 37.01980954199098,
+ "cases": 1010,
+ "known": 990,
+ "kept": {
+  "chains": 0.0,
+  "links back": 1.0,
+  "shared linkers": 0.3,
+  "hub-adjusted chains": 1.0,
+  "bridge popularity": 0.0,
+  "forgotten": 10.0
+ },
+ "before": 830,
+ "after": 998,
+ "up": 168,
+ "down": 0,
+ "p": 5.345529420184391e-51,
+ "v1": "PRACTICE HELPED",
+ "v2": "FEW LOOKUPS",
+ "rows": [
+  {
+   "A": "Rhythm_and_blues",
+   "B": "Pat_Benatar",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 153.046,
+   "how": "lookups"
+  },
+  {
+   "A": "Roman",
+   "B": "Italy",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Anton_Bruckner",
+   "B": "Archbishop",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 127.871,
+   "how": "lookups"
+  },
+  {
+   "A": "Ancona",
+   "B": "Gepidae",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 154.996,
+   "how": "lookups"
+  },
+  {
+   "A": "County",
+   "B": "Prime_Minister_of_Romania",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 194.599,
+   "how": "lookups"
+  },
+  {
+   "A": "Brussels",
+   "B": "Military_alliance",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 178.486,
+   "how": "lookups"
+  },
+  {
+   "A": "Central_America",
+   "B": "Monroe_Doctrine",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 222.688,
+   "how": "lookups"
+  },
+  {
+   "A": "Andorra",
+   "B": "Organization_for_Security_and_Cooperation_in_Europe",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 173.475,
+   "how": "lookups"
+  },
+  {
+   "A": "Montreal_Expos",
+   "B": "Joe_Namath",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 154.867,
+   "how": "lookups"
+  },
+  {
+   "A": "Teutonic_Knights",
+   "B": "Ukrainians",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Dominican_Order",
+   "B": "Middle_Age",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 224.852,
+   "how": "lookups"
+  },
+  {
+   "A": "Near_East",
+   "B": "Cairo",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "National_Book_Award",
+   "B": "Albert_Einstein",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "The_Daily_Show",
+   "B": "Estonian_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Tony_Benn",
+   "B": "Labour_UK",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 146.343,
+   "how": "lookups"
+  },
+  {
+   "A": "William_Morris",
+   "B": "UNESCO",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Precambrian",
+   "B": "James_Gleick",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 197.492,
+   "how": "lookups"
+  },
+  {
+   "A": "Westphalia",
+   "B": "Middle_Ages",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Great_Wall_of_China",
+   "B": "Outer_Mongolia",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Royal_Canadian_Mounted_Police",
+   "B": "Alaska",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Moesia",
+   "B": "Song_of_Solomon",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 201.821,
+   "how": "lookups"
+  },
+  {
+   "A": "John_the_Baptist",
+   "B": "St_Catharines",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 267.238,
+   "how": "lookups"
+  },
+  {
+   "A": "Army",
+   "B": "San_Angelo_Texas",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 125.053,
+   "how": "lookups"
+  },
+  {
+   "A": "Rhodesia",
+   "B": "Documentary_film",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 152.167,
+   "how": "lookups"
+  },
+  {
+   "A": "Virginia_Woolf",
+   "B": "Gotthold_Ephraim_Lessing",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 272.209,
+   "how": "lookups"
+  },
+  {
+   "A": "Shanghai",
+   "B": "Miss_Saigon",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 254.504,
+   "how": "lookups"
+  },
+  {
+   "A": "Texas_Revolution",
+   "B": "Commander_in_Chief",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Tang_Dynasty",
+   "B": "Innu",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 250.49,
+   "how": "lookups"
+  },
+  {
+   "A": "Aer_Lingus",
+   "B": "Almaty",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 223.686,
+   "how": "lookups"
+  },
+  {
+   "A": "University_of_Michigan",
+   "B": "Michael_Gambon",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 315.635,
+   "how": "lookups"
+  },
+  {
+   "A": "Stephen_Fry",
+   "B": "The_Tonight_Show",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 174.117,
+   "how": "lookups"
+  },
+  {
+   "A": "Hawaii",
+   "B": "Church_of_Jesus_Christ_of_Latter_day_Saints",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 72.868,
+   "how": "lookups"
+  },
+  {
+   "A": "First_Nations",
+   "B": "Easter_Island",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 144.28,
+   "how": "lookups"
+  },
+  {
+   "A": "Mobile_Alabama",
+   "B": "Paramount_Parks",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 230.189,
+   "how": "lookups"
+  },
+  {
+   "A": "Mary_the_mother_of_Jesus",
+   "B": "Book_of_Judges",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Central_processing_unit",
+   "B": "Central_Processing_Unit",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 152.7,
+   "how": "lookups"
+  },
+  {
+   "A": "Literature",
+   "B": "Pop_Art",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 151.21,
+   "how": "lookups"
+  },
+  {
+   "A": "Xerox",
+   "B": "A_Few_Good_Men",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 205.836,
+   "how": "lookups"
+  },
+  {
+   "A": "Zulu",
+   "B": "Second_Boer_War",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Frodo_Baggins",
+   "B": "Italian_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Caria",
+   "B": "Boxing",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 127.348,
+   "how": "lookups"
+  },
+  {
+   "A": "Hinduism",
+   "B": "Western_Zhou_Dynasty",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 122.307,
+   "how": "lookups"
+  },
+  {
+   "A": "Marge_Simpson",
+   "B": "Sean_Hannity",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 196.001,
+   "how": "lookups"
+  },
+  {
+   "A": "Heavy_metal_music",
+   "B": "US_State_Department",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 151.036,
+   "how": "lookups"
+  },
+  {
+   "A": "Keyboard_instrument",
+   "B": "Dalmatian_language",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 126.637,
+   "how": "lookups"
+  },
+  {
+   "A": "Wroc_aw",
+   "B": "Ireland",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Metro_Manila",
+   "B": "University_of_the_Philippines_Diliman",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 169.231,
+   "how": "lookups"
+  },
+  {
+   "A": "The_Sopranos",
+   "B": "Mazara_del_Vallo",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 251.151,
+   "how": "lookups"
+  },
+  {
+   "A": "Poitiers",
+   "B": "Orl_ans",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Hamburg",
+   "B": "South_Africa",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Denmark",
+   "B": "William_Lyon_Mackenzie_King",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 121.956,
+   "how": "lookups"
+  },
+  {
+   "A": "Benelux",
+   "B": "Germany",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Celine_Dion",
+   "B": "Chicago_Illinois",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Library_of_Congress",
+   "B": "Chinese_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Pope_Benedict_XVI",
+   "B": "Mark_Antony",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 258.041,
+   "how": "lookups"
+  },
+  {
+   "A": "Mot_rhead",
+   "B": "Ironweed",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 145.772,
+   "how": "lookups"
+  },
+  {
+   "A": "City_of_London",
+   "B": "Portugal",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 201.848,
+   "how": "lookups"
+  },
+  {
+   "A": "Sabbath",
+   "B": "Hasidism",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 298.989,
+   "how": "lookups"
+  },
+  {
+   "A": "Satan",
+   "B": "Evangelical_Lutheran_Church_in_America",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 125.819,
+   "how": "lookups"
+  },
+  {
+   "A": "Liverpool_F_C",
+   "B": "Stoke_City_F_C",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "World_Cycling_Championship",
+   "B": "Okinawa_Prefecture",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 249.339,
+   "how": "lookups"
+  },
+  {
+   "A": "Kate_Bush",
+   "B": "ER_TV_series",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 277.756,
+   "how": "lookups"
+  },
+  {
+   "A": "Windsor_Castle",
+   "B": "England",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Cook_Islands",
+   "B": "Marshall_Islands",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "John_Locke",
+   "B": "University_of_Oxford",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Akira_Kurosawa",
+   "B": "Indiana_Jones_and_the_Last_Crusade",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 174.287,
+   "how": "lookups"
+  },
+  {
+   "A": "Arawak",
+   "B": "Italian_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Australian_Labor_Party",
+   "B": "Puerto_Rico",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "National_Gallery_London",
+   "B": "Amsterdam",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Wiesbaden",
+   "B": "Eurovision_Song_Contest",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 179.283,
+   "how": "lookups"
+  },
+  {
+   "A": "Copper",
+   "B": "Electromagnetism",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 201.047,
+   "how": "lookups"
+  },
+  {
+   "A": "King_s_College_London",
+   "B": "Bachelor_of_Science",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 200.856,
+   "how": "lookups"
+  },
+  {
+   "A": "Rashi",
+   "B": "Champagne_Ardenne",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Nestorianism",
+   "B": "Mohammad_Reza_Pahlavi",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 206.296,
+   "how": "lookups"
+  },
+  {
+   "A": "Gospel",
+   "B": "Saint_Joseph",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Rhode_Island",
+   "B": "American_Revolutionary_War",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Death_Star",
+   "B": "November",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 116.592,
+   "how": "lookups"
+  },
+  {
+   "A": "Thai_Airways_International",
+   "B": "South_African_Airways",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "The_Lion_King",
+   "B": "The_Birdcage",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 226.062,
+   "how": "lookups"
+  },
+  {
+   "A": "Beijing",
+   "B": "Division_of_Korea",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Gospel_of_John",
+   "B": "Marcion",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 243.645,
+   "how": "lookups"
+  },
+  {
+   "A": "William_Laud",
+   "B": "University_of_Oxford",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Soviet_Union",
+   "B": "Ukrainian_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Pyotr_Ilyich_Tchaikovsky",
+   "B": "Overseas_Chinese",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 176.764,
+   "how": "lookups"
+  },
+  {
+   "A": "Great_Fire_of_London",
+   "B": "Covent_Garden",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Saint_Helena",
+   "B": "Wandering_Albatross",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 201.981,
+   "how": "lookups"
+  },
+  {
+   "A": "United_Kingdom",
+   "B": "Citizens_for_a_Canadian_Republic",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 125.19,
+   "how": "lookups"
+  },
+  {
+   "A": "Louisiana_State_University",
+   "B": "Johnny_Unitas",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Baseball_Hall_of_Fame",
+   "B": "Blythe_Danner",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 277.958,
+   "how": "lookups"
+  },
+  {
+   "A": "Romanian_language",
+   "B": "Brest_France",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 253.262,
+   "how": "lookups"
+  },
+  {
+   "A": "Wiltshire",
+   "B": "City_of_Westminster",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Turing_machine",
+   "B": "Princeton_University",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Saxony_Anhalt",
+   "B": "Stonehenge",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 73.707,
+   "how": "lookups"
+  },
+  {
+   "A": "Ecuador",
+   "B": "Toledo_Spain",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Bah_Faith",
+   "B": "Persian_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Sri_Lanka",
+   "B": "Indonesia",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Atlantic_Records",
+   "B": "Mao_Zedong",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 154.41,
+   "how": "lookups"
+  },
+  {
+   "A": "William_Blake",
+   "B": "University_of_Cambridge",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Ethnologue",
+   "B": "Tai_Kadai_languages",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 211.927,
+   "how": "lookups"
+  },
+  {
+   "A": "Hephaestus",
+   "B": "Dorian",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 152.754,
+   "how": "lookups"
+  },
+  {
+   "A": "Bon_Jovi",
+   "B": "December",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Queens",
+   "B": "Mao_Zedong",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 219.864,
+   "how": "lookups"
+  },
+  {
+   "A": "Secretary_of_State_for_the_Colonies",
+   "B": "Prince_Edward_Island",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 69.358,
+   "how": "lookups"
+  },
+  {
+   "A": "My_Fair_Lady",
+   "B": "Woody_Allen",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 190.161,
+   "how": "lookups"
+  },
+  {
+   "A": "Austin_Texas",
+   "B": "Lucid_dreaming",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 328.553,
+   "how": "lookups"
+  },
+  {
+   "A": "Order_of_Canada",
+   "B": "Hamilton_Ontario",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Rush_Limbaugh",
+   "B": "Arizona_League",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 101.067,
+   "how": "lookups"
+  },
+  {
+   "A": "Hebrew_alphabet",
+   "B": "German_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Odyssey",
+   "B": "Jean_Paul_Marat",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 202.922,
+   "how": "lookups"
+  },
+  {
+   "A": "MLB_Most_Valuable_Player_Award",
+   "B": "Evansville_Indiana",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 165.396,
+   "how": "lookups"
+  },
+  {
+   "A": "Troms",
+   "B": "Bluethroat",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 97.372,
+   "how": "lookups"
+  },
+  {
+   "A": "Aztec",
+   "B": "States_of_Mexico",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 222.709,
+   "how": "lookups"
+  },
+  {
+   "A": "Classics",
+   "B": "French_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Blur",
+   "B": "Water",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 227.043,
+   "how": "lookups"
+  },
+  {
+   "A": "Inquisition",
+   "B": "Crimen_sollicitationis",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 127.524,
+   "how": "lookups"
+  },
+  {
+   "A": "Nigeria",
+   "B": "Somalia",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Moon",
+   "B": "Lavochkin",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Livy",
+   "B": "Gaulish_language",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 152.09,
+   "how": "lookups"
+  },
+  {
+   "A": "St_Albans",
+   "B": "Pevsner",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 193.447,
+   "how": "lookups"
+  },
+  {
+   "A": "Oregon_Trail",
+   "B": "Yucatan",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 147.138,
+   "how": "lookups"
+  },
+  {
+   "A": "Yugoslavia",
+   "B": "Nicholas_II_of_Russia",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Utrecht_city",
+   "B": "Darius_Milhaud",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 202.198,
+   "how": "lookups"
+  },
+  {
+   "A": "Vancouver_Island",
+   "B": "Buffalo_Sabres",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 196.854,
+   "how": "lookups"
+  },
+  {
+   "A": "Petroleum",
+   "B": "Metamorphic_rock",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 228.774,
+   "how": "lookups"
+  },
+  {
+   "A": "Berkeley_Software_Distribution",
+   "B": "Exploit_computer_security",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 75.81,
+   "how": "lookups"
+  },
+  {
+   "A": "European_Community",
+   "B": "Surinam",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 123.596,
+   "how": "lookups"
+  },
+  {
+   "A": "Turner_Prize",
+   "B": "Derry",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Cameroon",
+   "B": "Germany",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Aquarius",
+   "B": "Christianity",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Henrik_Ibsen",
+   "B": "Ski",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 233.531,
+   "how": "lookups"
+  },
+  {
+   "A": "German_Confederation",
+   "B": "Napoleon_Bonaparte",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 101.788,
+   "how": "lookups"
+  },
+  {
+   "A": "Humber",
+   "B": "Lincolnshire",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Senate",
+   "B": "Lucayan",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 230.576,
+   "how": "lookups"
+  },
+  {
+   "A": "Iron_Maiden",
+   "B": "Israel",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "PGA_Championship",
+   "B": "Kruger_National_Park",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 240.311,
+   "how": "lookups"
+  },
+  {
+   "A": "Auckland",
+   "B": "University_of_Otago",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "The_Broads_National_Park",
+   "B": "William_Clowes",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 149.892,
+   "how": "lookups"
+  },
+  {
+   "A": "L_gion_d_honneur",
+   "B": "Cathedral_of_Chartres",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 122.363,
+   "how": "lookups"
+  },
+  {
+   "A": "Felidae",
+   "B": "Ecuador",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Pliocene",
+   "B": "Siberia",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 154.421,
+   "how": "lookups"
+  },
+  {
+   "A": "United_Nations_Secretary_General",
+   "B": "Denmark",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Sylvester_Stallone",
+   "B": "Ireland",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Cold_War",
+   "B": "Pan_American_Highway",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 146.233,
+   "how": "lookups"
+  },
+  {
+   "A": "J",
+   "B": "Italy",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "L_Ron_Hubbard",
+   "B": "Istria",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 326.439,
+   "how": "lookups"
+  },
+  {
+   "A": "PAL",
+   "B": "Top_level_domain",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Phoenix_Suns",
+   "B": "Iowa",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 151.115,
+   "how": "lookups"
+  },
+  {
+   "A": "Jacob",
+   "B": "Rahab",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 77.138,
+   "how": "lookups"
+  },
+  {
+   "A": "Romano_British",
+   "B": "Bath",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "O_Hare_International_Airport",
+   "B": "Asian_American",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Delta_Air_Lines",
+   "B": "Promontory_Summit",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 294.089,
+   "how": "lookups"
+  },
+  {
+   "A": "Haiti",
+   "B": "Gross_domestic_product",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Trondheim",
+   "B": "Lars_Magnus_Ericsson",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 102.529,
+   "how": "lookups"
+  },
+  {
+   "A": "Major_League_Soccer",
+   "B": "United_States_Census_Bureau",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Paul_Whiteman",
+   "B": "Sony",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 225.995,
+   "how": "lookups"
+  },
+  {
+   "A": "Canberra",
+   "B": "Archaeology",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Roger_Corman",
+   "B": "Howard_Hughes",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 304.847,
+   "how": "lookups"
+  },
+  {
+   "A": "Intelsat",
+   "B": "Buzz_Aldrin",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Second_Temple",
+   "B": "Titus_disambiguation",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 173.434,
+   "how": "lookups"
+  },
+  {
+   "A": "Holy_Orders",
+   "B": "Books_of_Chronicles",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Surrealism",
+   "B": "Hinduism",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Delhi",
+   "B": "BBC",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Valpara_so",
+   "B": "United_Nations_Charter",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 198.618,
+   "how": "lookups"
+  },
+  {
+   "A": "B",
+   "B": "Bloc_Qu_b_cois",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 202.102,
+   "how": "lookups"
+  },
+  {
+   "A": "Anhui",
+   "B": "Traditional_Chinese",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 149.014,
+   "how": "lookups"
+  },
+  {
+   "A": "Cambridge",
+   "B": "Eaton_Ford",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 194.192,
+   "how": "lookups"
+  },
+  {
+   "A": "Victorian_Football_League",
+   "B": "Melbourne_Cricket_Ground",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Winchester_College",
+   "B": "Westminster",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 172.903,
+   "how": "lookups"
+  },
+  {
+   "A": "Pope_Gregory_I",
+   "B": "Paul_of_Tarsus",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Michael_Schumacher",
+   "B": "Canadian_Grand_Prix",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Lutheranism",
+   "B": "Der_er_et_Yndigt_Land",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 273.045,
+   "how": "lookups"
+  },
+  {
+   "A": "Counter_Reformation",
+   "B": "Rhine",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Squamata",
+   "B": "Sarcopterygii",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 117.042,
+   "how": "lookups"
+  },
+  {
+   "A": "Los_Angeles_International_Airport",
+   "B": "Pusan",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 175.277,
+   "how": "lookups"
+  },
+  {
+   "A": "Tom_Petty",
+   "B": "Clint_Black",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 188.197,
+   "how": "lookups"
+  },
+  {
+   "A": "Alicia_Keys",
+   "B": "Mahalia_Jackson",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 241.999,
+   "how": "lookups"
+  },
+  {
+   "A": "Sumerian",
+   "B": "Turkish_language",
+   "right": true,
+   "before": true,
+   "reads": 2,
+   "kb": 50.465,
+   "how": "lookups"
+  },
+  {
+   "A": "R",
+   "B": "Torah",
+   "right": true,
+   "before": true,
+   "reads": 10,
+   "kb": 443.204,
+   "how": "lookups"
+  },
+  {
+   "A": "Zoroaster",
+   "B": "Film_festival",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 257.597,
+   "how": "lookups"
+  },
+  {
+   "A": "Hermes",
+   "B": "Ireland",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "University_College_London",
+   "B": "Parthenon",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 201.063,
+   "how": "lookups"
+  },
+  {
+   "A": "British_English",
+   "B": "Rhodes_Scholarship",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 175.628,
+   "how": "lookups"
+  },
+  {
+   "A": "United_States_Department_of_State",
+   "B": "Germany",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Szczecin",
+   "B": "Incheon",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 301.045,
+   "how": "lookups"
+  },
+  {
+   "A": "Beastie_Boys",
+   "B": "Billy_Joel",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Southern_California",
+   "B": "Earth_Girls_Are_Easy",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 174.506,
+   "how": "lookups"
+  },
+  {
+   "A": "December",
+   "B": "Iceland",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 225.724,
+   "how": "lookups"
+  },
+  {
+   "A": "Dorset",
+   "B": "Scouting_for_Boys",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Ptolemaic_dynasty",
+   "B": "Gallic_Wars",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Southwark",
+   "B": "Charing_Cross_tube_station",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 200.886,
+   "how": "lookups"
+  },
+  {
+   "A": "Charles_Haughey",
+   "B": "Peter_Barry",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "International_Organization_for_Migration",
+   "B": "United_Federation_of_Planets",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 123.989,
+   "how": "lookups"
+  },
+  {
+   "A": "Dylan_Thomas",
+   "B": "Camilla_Parker_Bowles",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 152.936,
+   "how": "lookups"
+  },
+  {
+   "A": "Tenerife",
+   "B": "Stalinism",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 119.01,
+   "how": "lookups"
+  },
+  {
+   "A": "Yosemite_National_Park",
+   "B": "Poland",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Jane_Austen",
+   "B": "Henry_I_of_England",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Buster_Keaton",
+   "B": "Universal_Studios",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Medina",
+   "B": "Indian_English",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 194.235,
+   "how": "lookups"
+  },
+  {
+   "A": "Digital_Subscriber_Line",
+   "B": "Estonia",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Stoke_on_Trent",
+   "B": "Somalia",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Los_Angeles_Dodgers",
+   "B": "John_F_Kennedy",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "List_of_military_aircraft_of_the_United_States",
+   "B": "Operation_Desert_Storm",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 183.014,
+   "how": "lookups"
+  },
+  {
+   "A": "Alzheimer_s_disease",
+   "B": "Bipolar_Disorder",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 153.146,
+   "how": "lookups"
+  },
+  {
+   "A": "Metz",
+   "B": "Cassiodorus",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 277.322,
+   "how": "lookups"
+  },
+  {
+   "A": "Oprah_Winfrey",
+   "B": "World_War_II",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Jack_Benny",
+   "B": "Dennis_the_Menace_UK",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 196.568,
+   "how": "lookups"
+  },
+  {
+   "A": "Sinai_Peninsula",
+   "B": "West_Bank",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "John_Dryden",
+   "B": "Gian_Lorenzo_Bernini",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 174.38,
+   "how": "lookups"
+  },
+  {
+   "A": "Eighty_Years_War",
+   "B": "Lisbon",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Felix_Mendelssohn",
+   "B": "Baron_Haussmann",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 167.496,
+   "how": "lookups"
+  },
+  {
+   "A": "Harvard_College",
+   "B": "Greek_Literature",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 235.621,
+   "how": "lookups"
+  },
+  {
+   "A": "Guinea",
+   "B": "Bissau",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Star_Wars",
+   "B": "Academy_Awards",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Jay_Z",
+   "B": "Aretha_Franklin",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Andhra_Pradesh",
+   "B": "Gujarat",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "The_Beach_Boys",
+   "B": "Mary_Kate_and_Ashley_Olsen",
+   "right": false,
+   "before": false,
+   "reads": 10,
+   "kb": 407.475,
+   "how": "lookups"
+  },
+  {
+   "A": "Kazakhstan",
+   "B": "Germany",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Indra",
+   "B": "Aldous_Huxley",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 138.759,
+   "how": "lookups"
+  },
+  {
+   "A": "Coos_County_New_Hampshire",
+   "B": "Minutemen_militia",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Antioch",
+   "B": "Pope",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Internet_service_provider",
+   "B": "MMDS",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 157.29,
+   "how": "lookups"
+  },
+  {
+   "A": "Scheldt",
+   "B": "Zeeland",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Wales",
+   "B": "Irish_Free_State",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Slavic_languages",
+   "B": "Islam",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Vladimir_Lenin",
+   "B": "Communist_party",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 201.415,
+   "how": "lookups"
+  },
+  {
+   "A": "Mercury_element",
+   "B": "Fahrenheit",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "International_Development_Association",
+   "B": "Loudoun_County_Virginia",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 117.891,
+   "how": "lookups"
+  },
+  {
+   "A": "Congress",
+   "B": "Iraqi_National_Accord",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 147.574,
+   "how": "lookups"
+  },
+  {
+   "A": "Vladimir_Putin",
+   "B": "Republic_of_Ireland",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 232.628,
+   "how": "lookups"
+  },
+  {
+   "A": "Mass_media",
+   "B": "Manufacturing_Consent",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 219.686,
+   "how": "lookups"
+  },
+  {
+   "A": "Bristol",
+   "B": "City_of_Glasgow",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 115.148,
+   "how": "lookups"
+  },
+  {
+   "A": "Ionia",
+   "B": "Troy",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "European_Convention_on_Human_Rights",
+   "B": "Islam",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Innsbruck",
+   "B": "Swiss_German",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 125.207,
+   "how": "lookups"
+  },
+  {
+   "A": "Abraham",
+   "B": "SI",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 175.992,
+   "how": "lookups"
+  },
+  {
+   "A": "Orange_County_Florida",
+   "B": "ZIP_Code",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 181.393,
+   "how": "lookups"
+  },
+  {
+   "A": "Tamil_people",
+   "B": "Tibet",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "FireWire",
+   "B": "Hyper_threading",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 151.681,
+   "how": "lookups"
+  },
+  {
+   "A": "Presidential_Medal_of_Freedom",
+   "B": "Barnard_College",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 148.465,
+   "how": "lookups"
+  },
+  {
+   "A": "Sarah_McLachlan",
+   "B": "NATO",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Anakin_Skywalker",
+   "B": "Imperial_Stormtroopers",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 202.242,
+   "how": "lookups"
+  },
+  {
+   "A": "Dane_County_Wisconsin",
+   "B": "Ridgeway_town_Wisconsin",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 113.427,
+   "how": "lookups"
+  },
+  {
+   "A": "Camille_Saint_Sa_ns",
+   "B": "Debussy",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 198.053,
+   "how": "lookups"
+  },
+  {
+   "A": "Baja_California",
+   "B": "Leatherback_Sea_Turtle",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 171.138,
+   "how": "lookups"
+  },
+  {
+   "A": "Theatre",
+   "B": "Avery_Hopwood",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 199.868,
+   "how": "lookups"
+  },
+  {
+   "A": "Los_Angeles_Kings",
+   "B": "National_Basketball_Association",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "UNESCO",
+   "B": "Asia",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "New_Orleans_Saints",
+   "B": "Indianapolis_Colts",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Euboea",
+   "B": "Pollux",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 206.497,
+   "how": "lookups"
+  },
+  {
+   "A": "Bratislava",
+   "B": "India",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Evelyn_Waugh",
+   "B": "Southern_Television",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 249.784,
+   "how": "lookups"
+  },
+  {
+   "A": "Louis_XIV_of_France",
+   "B": "Jura_d_partement",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 197.472,
+   "how": "lookups"
+  },
+  {
+   "A": "Bengali_language",
+   "B": "Agni",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Languedoc",
+   "B": "Antoine_de_Saint_Exup_ry",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 148.752,
+   "how": "lookups"
+  },
+  {
+   "A": "St_Peter_s_Basilica",
+   "B": "List_of_Patriarchs_of_Antioch",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 171.802,
+   "how": "lookups"
+  },
+  {
+   "A": "Christopher_Marlowe",
+   "B": "John_Dowland",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 220.703,
+   "how": "lookups"
+  },
+  {
+   "A": "Vietnam_War",
+   "B": "Order_of_Canada",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 152.881,
+   "how": "lookups"
+  },
+  {
+   "A": "Oasis_band",
+   "B": "Technical_University_of_Catalonia",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 246.366,
+   "how": "lookups"
+  },
+  {
+   "A": "Giro_d_Italia",
+   "B": "Frankish",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 124.318,
+   "how": "lookups"
+  },
+  {
+   "A": "Greenwich",
+   "B": "Caerleon",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 148.271,
+   "how": "lookups"
+  },
+  {
+   "A": "University_of_Paris",
+   "B": "Paris",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Lord_Chancellor",
+   "B": "Stalin",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 189.785,
+   "how": "lookups"
+  },
+  {
+   "A": "Henry_David_Thoreau",
+   "B": "J_Edgar_Hoover",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Jefferson_County_Kentucky",
+   "B": "United_States_Census_Bureau",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Kingston_Jamaica",
+   "B": "Orlando_Magic",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Walt_Whitman",
+   "B": "Johann_Wolfgang_von_Goethe",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 193.44,
+   "how": "lookups"
+  },
+  {
+   "A": "Werner_Heisenberg",
+   "B": "Nazi_Germany",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Auto_racing",
+   "B": "RPM",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 165.65,
+   "how": "lookups"
+  },
+  {
+   "A": "Eusebius_of_Caesarea",
+   "B": "Book_burning",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 150.804,
+   "how": "lookups"
+  },
+  {
+   "A": "Solubility",
+   "B": "Iowa",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 198.642,
+   "how": "lookups"
+  },
+  {
+   "A": "Mark_Knopfler",
+   "B": "United_Kingdom",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Arkansas",
+   "B": "Crowley_s_Ridge",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Trieste",
+   "B": "States_of_Austria",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 228.739,
+   "how": "lookups"
+  },
+  {
+   "A": "Qing_Dynasty",
+   "B": "Taoism",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Morgoth",
+   "B": "Sindar",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Russo_Japanese_War",
+   "B": "Red_Sea",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Brave_New_World",
+   "B": "Nazi_Germany",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Heisman_Trophy",
+   "B": "Renaissance",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Richmond_Virginia",
+   "B": "Missouri",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Baruch_Spinoza",
+   "B": "W_V_O_Quine",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 223.738,
+   "how": "lookups"
+  },
+  {
+   "A": "Crimea",
+   "B": "Beijing",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Bill_Clinton",
+   "B": "United_States_Department_of_Energy",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Busta_Rhymes",
+   "B": "Macy_Gray",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Long_Parliament",
+   "B": "Roman_Catholicism",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 123.745,
+   "how": "lookups"
+  },
+  {
+   "A": "City",
+   "B": "Red_Sea",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Alpha_Centauri",
+   "B": "Qur_an",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 205.615,
+   "how": "lookups"
+  },
+  {
+   "A": "Refractive_index",
+   "B": "Italy",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 120.191,
+   "how": "lookups"
+  },
+  {
+   "A": "Fritz_Lang",
+   "B": "Dead_Men_Don_t_Wear_Plaid",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 179.219,
+   "how": "lookups"
+  },
+  {
+   "A": "Joan_Crawford",
+   "B": "Socialist_Federal_Republic_of_Yugoslavia",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Dover",
+   "B": "Gillingham_Medway",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Santa_Cruz_California",
+   "B": "Borland",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 231.9,
+   "how": "lookups"
+  },
+  {
+   "A": "John_Bunyan",
+   "B": "Book_of_Proverbs",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 223.405,
+   "how": "lookups"
+  },
+  {
+   "A": "Anglican_Communion",
+   "B": "Ceylon",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 151.659,
+   "how": "lookups"
+  },
+  {
+   "A": "Feminism",
+   "B": "Androcentrism",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 224.323,
+   "how": "lookups"
+  },
+  {
+   "A": "Josip_Broz_Tito",
+   "B": "Mercedes_Benz",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Unix",
+   "B": "File_format",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 70.53,
+   "how": "lookups"
+  },
+  {
+   "A": "Weimar_Republic",
+   "B": "Byzantine_Empire",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Saint",
+   "B": "Kagyu",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 257.352,
+   "how": "lookups"
+  },
+  {
+   "A": "French_Revolutionary_Wars",
+   "B": "G_teborg",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 252.425,
+   "how": "lookups"
+  },
+  {
+   "A": "William_Penn",
+   "B": "Spanish_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "John_Coltrane",
+   "B": "Atharva_Veda",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 279.386,
+   "how": "lookups"
+  },
+  {
+   "A": "CBC_Radio_One",
+   "B": "Au_file_format",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 166.302,
+   "how": "lookups"
+  },
+  {
+   "A": "Sinclair_Lewis",
+   "B": "Fascism",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Twin_Peaks",
+   "B": "Smith_Tower",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 196.249,
+   "how": "lookups"
+  },
+  {
+   "A": "Sega_Dreamcast",
+   "B": "Resident_Evil",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Bulgarians",
+   "B": "Affricate",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 195.89,
+   "how": "lookups"
+  },
+  {
+   "A": "Tahiti",
+   "B": "Seven_Years_War",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Ptolemy",
+   "B": "Republic_of_Macedonia",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Canada_Council",
+   "B": "Belgium",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 136.286,
+   "how": "lookups"
+  },
+  {
+   "A": "Renault",
+   "B": "Luanda",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 255.145,
+   "how": "lookups"
+  },
+  {
+   "A": "Nottingham",
+   "B": "Tecumseh",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 276.306,
+   "how": "lookups"
+  },
+  {
+   "A": "Belarus",
+   "B": "Secondary_sector_of_industry",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 76.444,
+   "how": "lookups"
+  },
+  {
+   "A": "Maxwell_s_equations",
+   "B": "Paignton",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 141.7,
+   "how": "lookups"
+  },
+  {
+   "A": "Heraclitus",
+   "B": "Reconstructionist_Judaism",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 206.508,
+   "how": "lookups"
+  },
+  {
+   "A": "Regierungsbezirk",
+   "B": "Heilbronn",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Eratosthenes",
+   "B": "Khazaria",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 146.304,
+   "how": "lookups"
+  },
+  {
+   "A": "Lithuania",
+   "B": "Moveable_feast",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 256.856,
+   "how": "lookups"
+  },
+  {
+   "A": "Portugal",
+   "B": "Seville",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Hebrews",
+   "B": "Judah_Biblical_figure",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 242.71,
+   "how": "lookups"
+  },
+  {
+   "A": "Pete_Seeger",
+   "B": "People_s_Republic_of_China",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Longitude",
+   "B": "Christopher_Hitchens",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 198.699,
+   "how": "lookups"
+  },
+  {
+   "A": "Geoffrey_of_Monmouth",
+   "B": "French_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "The_Bronx",
+   "B": "Hillside_Memorial_Park_Cemetery",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 157.842,
+   "how": "lookups"
+  },
+  {
+   "A": "Siegfried_Sassoon",
+   "B": "Nuremberg_Rally",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Gujarat",
+   "B": "Gandhiji",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 171.98,
+   "how": "lookups"
+  },
+  {
+   "A": "Celtic_mythology",
+   "B": "Romano_British",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Barry_Bonds",
+   "B": "Judo",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 149.352,
+   "how": "lookups"
+  },
+  {
+   "A": "New_General_Catalogue",
+   "B": "Bath",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 123.745,
+   "how": "lookups"
+  },
+  {
+   "A": "Zanzibar",
+   "B": "League_of_Nations_Mandate",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Finnair",
+   "B": "European_Space_Agency",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 173.341,
+   "how": "lookups"
+  },
+  {
+   "A": "Harold_Macmillan",
+   "B": "That_Was_the_Week_That_Was",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 227.068,
+   "how": "lookups"
+  },
+  {
+   "A": "Bono",
+   "B": "Tutsi",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 194.22,
+   "how": "lookups"
+  },
+  {
+   "A": "Illyria",
+   "B": "Rome",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "University_of_Chicago",
+   "B": "United_States_of_America",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 228.925,
+   "how": "lookups"
+  },
+  {
+   "A": "Ella_Fitzgerald",
+   "B": "Lindy_Hop",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 231.286,
+   "how": "lookups"
+  },
+  {
+   "A": "Raleigh_North_Carolina",
+   "B": "Fort_Lauderdale_Florida",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Aragorn",
+   "B": "Grey_Havens",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 100.465,
+   "how": "lookups"
+  },
+  {
+   "A": "Insect",
+   "B": "Vespid",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 179.289,
+   "how": "lookups"
+  },
+  {
+   "A": "Bette_Davis",
+   "B": "Ronald_Reagan",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Mary_I_of_England",
+   "B": "Canada",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Republic_of_Texas",
+   "B": "Mart_n_Perfecto_de_Cos",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Otsego_County_New_York",
+   "B": "United_States_Census_Bureau",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Kingdom_Hearts",
+   "B": "Nintendo_GameCube",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "I_Love_Lucy",
+   "B": "Africa",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Mary_of_Teck",
+   "B": "Buckingham_Palace",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Theravada",
+   "B": "Pali_Canon",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Ulster_County_New_York",
+   "B": "town",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 64.297,
+   "how": "lookups"
+  },
+  {
+   "A": "Michael_Caine",
+   "B": "Michelle_Rodriguez",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 244.421,
+   "how": "lookups"
+  },
+  {
+   "A": "Wessex",
+   "B": "Conservative_Party_UK",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Schr_dinger_equation",
+   "B": "Pauli_matrices",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 167.625,
+   "how": "lookups"
+  },
+  {
+   "A": "Newark_New_Jersey",
+   "B": "Boston_College",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Whitney_Houston",
+   "B": "Bacillus_anthracis",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 256.29,
+   "how": "lookups"
+  },
+  {
+   "A": "Second_Vatican_Council",
+   "B": "Catholic_Church",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 177.722,
+   "how": "lookups"
+  },
+  {
+   "A": "Gundam",
+   "B": "Easter_Island",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 225.491,
+   "how": "lookups"
+  },
+  {
+   "A": "Santa_Clara_County_California",
+   "B": "Cabinet_government",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 143.953,
+   "how": "lookups"
+  },
+  {
+   "A": "Six_Day_War",
+   "B": "German_reunification",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 248.73,
+   "how": "lookups"
+  },
+  {
+   "A": "University_of_Virginia",
+   "B": "Nobel_Prize",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Jean_Luc_Picard",
+   "B": "Holodeck",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Richard_Dawkins",
+   "B": "Red_crested_Pochard",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 147.169,
+   "how": "lookups"
+  },
+  {
+   "A": "Joseph_Campbell",
+   "B": "Greek_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Turkic_languages",
+   "B": "Kurdish_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Friedrich_Engels",
+   "B": "Madame_Tussauds",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 127.507,
+   "how": "lookups"
+  },
+  {
+   "A": "Vietnam",
+   "B": "Posthumous_name",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Roseanne",
+   "B": "Walt_Disney_Studios_Burbank",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Long_Island",
+   "B": "Peter_Minuit",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 276.422,
+   "how": "lookups"
+  },
+  {
+   "A": "Northern_Territory",
+   "B": "Redox",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Albany_New_York",
+   "B": "Gracie_Allen",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 101.82,
+   "how": "lookups"
+  },
+  {
+   "A": "Nobel_Prize",
+   "B": "Max_Delbr_ck",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "British_East_India_Company",
+   "B": "Quakers",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 199.541,
+   "how": "lookups"
+  },
+  {
+   "A": "Brad_Pitt",
+   "B": "Contact_novel",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 175.633,
+   "how": "lookups"
+  },
+  {
+   "A": "Amman",
+   "B": "Cyrillic_alphabet",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 233.166,
+   "how": "lookups"
+  },
+  {
+   "A": "Parthia",
+   "B": "Elam_Hebrew_Bible",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 226.309,
+   "how": "lookups"
+  },
+  {
+   "A": "Interpol",
+   "B": "scar_Romero",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 218.045,
+   "how": "lookups"
+  },
+  {
+   "A": "Patagonia",
+   "B": "Silures",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 104.192,
+   "how": "lookups"
+  },
+  {
+   "A": "Asteroid",
+   "B": "Luna_programme",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 279.389,
+   "how": "lookups"
+  },
+  {
+   "A": "Andalusia",
+   "B": "Isabella_of_Castile",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "John_Rawls",
+   "B": "George_Washington",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Bodleian_Library",
+   "B": "Reformation",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 149.279,
+   "how": "lookups"
+  },
+  {
+   "A": "Request_for_Comments",
+   "B": "United_Kingdom",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "English_Civil_War",
+   "B": "Denzil_Holles_baron_Holles",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 99.906,
+   "how": "lookups"
+  },
+  {
+   "A": "Merseyside",
+   "B": "Ship_building",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 118.488,
+   "how": "lookups"
+  },
+  {
+   "A": "Melbourne_Cup",
+   "B": "National_Science_Foundation",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 200.76,
+   "how": "lookups"
+  },
+  {
+   "A": "Pope_Clement_VII",
+   "B": "Giuseppe_Garibaldi",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "International_Atomic_Energy_Agency",
+   "B": "Nuclear_Regulatory_Commission",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 172.939,
+   "how": "lookups"
+  },
+  {
+   "A": "Paradise_Lost",
+   "B": "Spinoza",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 103.154,
+   "how": "lookups"
+  },
+  {
+   "A": "Reconquista",
+   "B": "Sikhism",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Cream_band",
+   "B": "Agatha_Christie",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 153.608,
+   "how": "lookups"
+  },
+  {
+   "A": "G",
+   "B": "Roger_Ebert",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Dakar",
+   "B": "Riga",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 148.944,
+   "how": "lookups"
+  },
+  {
+   "A": "Edict_of_Nantes",
+   "B": "Centre_Pompidou",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 202.849,
+   "how": "lookups"
+  },
+  {
+   "A": "Jack_Kirby",
+   "B": "Operation_Torch",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Christianity",
+   "B": "Unitarianism",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Henry_V_play",
+   "B": "Europe",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Limerick",
+   "B": "National_Book_Award",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Condoleezza_Rice",
+   "B": "Shanghai",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 205.68,
+   "how": "lookups"
+  },
+  {
+   "A": "Woodrow_Wilson",
+   "B": "Kansas_City_Chiefs",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 220.958,
+   "how": "lookups"
+  },
+  {
+   "A": "Houston_Texas",
+   "B": "Occupation_of_Japan",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 353.872,
+   "how": "lookups"
+  },
+  {
+   "A": "Granada_Television",
+   "B": "Sidney_Sussex_College_Cambridge",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 123.781,
+   "how": "lookups"
+  },
+  {
+   "A": "List_of_automobile_manufacturers",
+   "B": "Cleveland_Ohio",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "American_Bandstand",
+   "B": "Glenside_Pennsylvania",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 177.657,
+   "how": "lookups"
+  },
+  {
+   "A": "Ares",
+   "B": "Eumolpus",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Book_of_Common_Prayer",
+   "B": "Britain",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Northwest_Passage",
+   "B": "Swedish_krona",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 256.789,
+   "how": "lookups"
+  },
+  {
+   "A": "Yellowstone_National_Park",
+   "B": "Canary_Islands",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Washington_D_C",
+   "B": "Battle_of_Long_Island",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 109.51,
+   "how": "lookups"
+  },
+  {
+   "A": "James_K_Polk",
+   "B": "American_Civil_War",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Holy_Roman_Emperor",
+   "B": "Pope_Stephen_V",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 178.702,
+   "how": "lookups"
+  },
+  {
+   "A": "Robert_De_Niro",
+   "B": "Academy_Award_for_Best_Supporting_Actress",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Third_World",
+   "B": "Franz_Schubert",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 201.763,
+   "how": "lookups"
+  },
+  {
+   "A": "University_of_Kentucky",
+   "B": "Golf",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 293.13,
+   "how": "lookups"
+  },
+  {
+   "A": "El_Paso_Texas",
+   "B": "Mexican_American",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Toronto",
+   "B": "Carol_Shields",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 125.973,
+   "how": "lookups"
+  },
+  {
+   "A": "Savannah_Georgia",
+   "B": "Pulitzer_Prize_for_Poetry",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 223.9,
+   "how": "lookups"
+  },
+  {
+   "A": "Peter_I_of_Russia",
+   "B": "Michael_I_of_Russia",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Trinity_College_Dublin",
+   "B": "Public_utility",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 200.658,
+   "how": "lookups"
+  },
+  {
+   "A": "Phoenix_mythology",
+   "B": "Indigenous_Australians",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 174.263,
+   "how": "lookups"
+  },
+  {
+   "A": "Henri_Poincar",
+   "B": "Gibraltar",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 171.277,
+   "how": "lookups"
+  },
+  {
+   "A": "Cypress_Hill",
+   "B": "Europe",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Men_Middle_earth",
+   "B": "Dagor_Bragollach",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Nine_Inch_Nails",
+   "B": "Big_Star",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 223.52,
+   "how": "lookups"
+  },
+  {
+   "A": "Nijmegen",
+   "B": "Ede",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 152.823,
+   "how": "lookups"
+  },
+  {
+   "A": "Denis_Diderot",
+   "B": "Alexis_Clairault",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 143.404,
+   "how": "lookups"
+  },
+  {
+   "A": "Chinatown",
+   "B": "Dearborn_Michigan",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 330.149,
+   "how": "lookups"
+  },
+  {
+   "A": "Tajikistan",
+   "B": "Hebrew_Bible",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Kalamazoo_Michigan",
+   "B": "Wayne_Township_Michigan",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 237.165,
+   "how": "lookups"
+  },
+  {
+   "A": "Aristophanes",
+   "B": "Herodotus",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Johnny_Cash",
+   "B": "Janet_Jackson",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Prime_Minister_of_the_United_Kingdom",
+   "B": "Area_of_Outstanding_Natural_Beauty",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 68.842,
+   "how": "lookups"
+  },
+  {
+   "A": "Carnegie_Hall",
+   "B": "Venango_County_Pennsylvania",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 128.588,
+   "how": "lookups"
+  },
+  {
+   "A": "University_of_Toronto",
+   "B": "Jane_Jacobs",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 102.013,
+   "how": "lookups"
+  },
+  {
+   "A": "Highway",
+   "B": "Pomerania",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Commonwealth_Realm",
+   "B": "John_Kerr",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 123.536,
+   "how": "lookups"
+  },
+  {
+   "A": "United_States_dollar",
+   "B": "Ronald_Reagan",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "February",
+   "B": "Finland_Swedish",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 203.859,
+   "how": "lookups"
+  },
+  {
+   "A": "Cambridgeshire",
+   "B": "County",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Paul_Dirac",
+   "B": "Clifford_algebra",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 225.745,
+   "how": "lookups"
+  },
+  {
+   "A": "Catholicism",
+   "B": "The_Jerusalem_Post",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 223.333,
+   "how": "lookups"
+  },
+  {
+   "A": "The_Velvet_Underground",
+   "B": "Greece",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "D_sseldorf",
+   "B": "Telephone",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 177.462,
+   "how": "lookups"
+  },
+  {
+   "A": "Hermann_G_ring",
+   "B": "John_Gielgud",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Oceania",
+   "B": "Madagascar",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Santo_Domingo",
+   "B": "Calais",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 146.581,
+   "how": "lookups"
+  },
+  {
+   "A": "The_Sound_of_Music",
+   "B": "Central_Powers",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Zagreb",
+   "B": "Castle",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 232.86,
+   "how": "lookups"
+  },
+  {
+   "A": "Arab_Israeli_conflict",
+   "B": "World_War_I",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Wellington",
+   "B": "Hutt_River",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 150.583,
+   "how": "lookups"
+  },
+  {
+   "A": "Andes",
+   "B": "Vatican_City",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 200.122,
+   "how": "lookups"
+  },
+  {
+   "A": "Brothers_Grimm",
+   "B": "George_Balanchine",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 228.275,
+   "how": "lookups"
+  },
+  {
+   "A": "North_Dakota",
+   "B": "Democracy",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Gulf_War",
+   "B": "SS_Great_Britain",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 98.089,
+   "how": "lookups"
+  },
+  {
+   "A": "Ray_Charles",
+   "B": "Peter_Gansevoort",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 303.682,
+   "how": "lookups"
+  },
+  {
+   "A": "Great_Lakes",
+   "B": "Erie_County_Ohio",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Church_of_Ireland",
+   "B": "Ethelbert_of_Kent",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "ISBN",
+   "B": "Troy_Ohio",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 127.645,
+   "how": "lookups"
+  },
+  {
+   "A": "Mike_Oldfield",
+   "B": "List_of_record_labels",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Calvinism",
+   "B": "Communism",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Microsoft_Windows",
+   "B": "California",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Mohawk_River",
+   "B": "Marriage",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Black_Forest",
+   "B": "Belgrade",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Neil_Armstrong",
+   "B": "Beren",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 304.806,
+   "how": "lookups"
+  },
+  {
+   "A": "Valladolid",
+   "B": "Germany",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Coptic_language",
+   "B": "Athanasius_of_Alexandria",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Faith_No_More",
+   "B": "Lance_Armstrong",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Compact_disc",
+   "B": "ISO",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 122.635,
+   "how": "lookups"
+  },
+  {
+   "A": "Communist_Party_of_the_Soviet_Union",
+   "B": "Ernst_Th_lmann",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 150.631,
+   "how": "lookups"
+  },
+  {
+   "A": "Madagascar",
+   "B": "Intelsat",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 276.224,
+   "how": "lookups"
+  },
+  {
+   "A": "Aeneid",
+   "B": "Tunis",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Usenet",
+   "B": "Pierre_Trudeau",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Portuguese_language",
+   "B": "United_States_dollar",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Married_with_Children",
+   "B": "Lake_Angelus_Michigan",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 164.788,
+   "how": "lookups"
+  },
+  {
+   "A": "Knoxville_Tennessee",
+   "B": "Southern_United_States",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Lagos",
+   "B": "Muslims",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 225.338,
+   "how": "lookups"
+  },
+  {
+   "A": "George_I_of_Great_Britain",
+   "B": "Virginia_Woolf",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 226.913,
+   "how": "lookups"
+  },
+  {
+   "A": "Francis_I_of_France",
+   "B": "Windsor_Castle",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Toulouse",
+   "B": "Alsace_Lorraine",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 128.06,
+   "how": "lookups"
+  },
+  {
+   "A": "Citizen_Kane",
+   "B": "Diahann_Carroll",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 204.142,
+   "how": "lookups"
+  },
+  {
+   "A": "John_Travolta",
+   "B": "Mohamed_Farrah_Aidid",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 147.142,
+   "how": "lookups"
+  },
+  {
+   "A": "The_Band",
+   "B": "John_Lennon",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "ZIP_Code",
+   "B": "Connecticut_College",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 138.599,
+   "how": "lookups"
+  },
+  {
+   "A": "Kensington",
+   "B": "A_Day_in_the_Life",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 170.553,
+   "how": "lookups"
+  },
+  {
+   "A": "Osiris",
+   "B": "Naunet",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Korean_War",
+   "B": "God",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Arthur_Miller",
+   "B": "Political_liberalism",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 125.702,
+   "how": "lookups"
+  },
+  {
+   "A": "Houston_Astros",
+   "B": "Man_of_La_Mancha",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "League_of_Nations",
+   "B": "South_Bohemia",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 99.836,
+   "how": "lookups"
+  },
+  {
+   "A": "Tupac_Shakur",
+   "B": "Billboard_Music_Charts",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 175.808,
+   "how": "lookups"
+  },
+  {
+   "A": "Parliament_of_the_United_Kingdom",
+   "B": "Toulouse",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 125.221,
+   "how": "lookups"
+  },
+  {
+   "A": "Palatinate",
+   "B": "Kingdom_of_the_Netherlands",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "North_Holland",
+   "B": "GroenLinks",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Mahatma_Gandhi",
+   "B": "British_National_Party",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 225.378,
+   "how": "lookups"
+  },
+  {
+   "A": "Christopher_Walken",
+   "B": "Bougainville",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 228.442,
+   "how": "lookups"
+  },
+  {
+   "A": "Henry_III_of_France",
+   "B": "French_National_Assembly",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Frederick_Douglass",
+   "B": "Brown_Rat",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 203.904,
+   "how": "lookups"
+  },
+  {
+   "A": "Theology",
+   "B": "Pharisee",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 216.867,
+   "how": "lookups"
+  },
+  {
+   "A": "Spanish",
+   "B": "Central_America",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Virgin_Islands",
+   "B": "Romany",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 228.583,
+   "how": "lookups"
+  },
+  {
+   "A": "Beck",
+   "B": "Led_Zeppelin",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Cleveland_Indians",
+   "B": "West_Virginia",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 194.25,
+   "how": "lookups"
+  },
+  {
+   "A": "Hippocrates",
+   "B": "Crete",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Salzburg",
+   "B": "Georgia_U_S_state",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 171.69,
+   "how": "lookups"
+  },
+  {
+   "A": "Breton_language",
+   "B": "Islam",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Judiciary",
+   "B": "Napoleonic_Wars",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 125.767,
+   "how": "lookups"
+  },
+  {
+   "A": "Illinois",
+   "B": "Cahokia_Illinois",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "M_nster",
+   "B": "Cuba",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 92.95,
+   "how": "lookups"
+  },
+  {
+   "A": "Microsoft_Office",
+   "B": "HTML",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Vicksburg_Mississippi",
+   "B": "Muppets",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 144.443,
+   "how": "lookups"
+  },
+  {
+   "A": "Tampa_Bay_Buccaneers",
+   "B": "Los_Angeles_Rams",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 121.068,
+   "how": "lookups"
+  },
+  {
+   "A": "Old_English_language",
+   "B": "UK_topics",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 245.986,
+   "how": "lookups"
+  },
+  {
+   "A": "Green_Day",
+   "B": "Fleetwood_Mac",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Progressive_Conservative_Party_of_Canada",
+   "B": "Belleville",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 248.787,
+   "how": "lookups"
+  },
+  {
+   "A": "Dublin",
+   "B": "Henry_Grattan",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Thailand",
+   "B": "Provinces_of_Thailand",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "J_M_W_Turner",
+   "B": "Newcastle_upon_Tyne",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Angola",
+   "B": "Belgium",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Mosul",
+   "B": "Scotland",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "British_Columbia",
+   "B": "Black_people",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 127.94,
+   "how": "lookups"
+  },
+  {
+   "A": "Edward_I_of_England",
+   "B": "Augustinian",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 219.56,
+   "how": "lookups"
+  },
+  {
+   "A": "El_Salvador",
+   "B": "Organization_of_American_States",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Bruges",
+   "B": "Russian_language",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 169.077,
+   "how": "lookups"
+  },
+  {
+   "A": "Molar_mass",
+   "B": "NIST",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 75.814,
+   "how": "lookups"
+  },
+  {
+   "A": "Boris_Yeltsin",
+   "B": "North_Ossetia_Alania",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Sean_Connery",
+   "B": "Latin_Rite",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 268.459,
+   "how": "lookups"
+  },
+  {
+   "A": "Christina_of_Sweden",
+   "B": "Japheth",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 128.301,
+   "how": "lookups"
+  },
+  {
+   "A": "Marco_Polo",
+   "B": "Norman",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Charles_Ives",
+   "B": "Concord_Massachusetts",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "England",
+   "B": "Trade_Union",
+   "right": false,
+   "before": false,
+   "reads": 3,
+   "kb": 84.862,
+   "how": "lookups"
+  },
+  {
+   "A": "Sikhism",
+   "B": "Grammatical_case",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 301.053,
+   "how": "lookups"
+  },
+  {
+   "A": "Charles_I_of_England",
+   "B": "Val_d_Aran",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 294.259,
+   "how": "lookups"
+  },
+  {
+   "A": "Busan",
+   "B": "Origen",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 218.764,
+   "how": "lookups"
+  },
+  {
+   "A": "Grammy_Award",
+   "B": "Al_Green_musician",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 221.963,
+   "how": "lookups"
+  },
+  {
+   "A": "Charles_XII_of_Sweden",
+   "B": "Baltic_states",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 175.185,
+   "how": "lookups"
+  },
+  {
+   "A": "Caribbean",
+   "B": "Portugal",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Modest_Mussorgsky",
+   "B": "Vladimir_I_of_Kiev",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 194.993,
+   "how": "lookups"
+  },
+  {
+   "A": "Stuttgart",
+   "B": "Napoleon_III_of_France",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 103.523,
+   "how": "lookups"
+  },
+  {
+   "A": "Helsinki",
+   "B": "Norwegian_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Strasbourg",
+   "B": "Johannes_Brahms",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Tours",
+   "B": "Occitan_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Billy_Joel",
+   "B": "Royal_Air_Force",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Capcom",
+   "B": "Commonwealth_Realm",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Game_Boy_Color",
+   "B": "Public_company",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Djibouti",
+   "B": "Menelik_II",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 175.776,
+   "how": "lookups"
+  },
+  {
+   "A": "Kurdish_language",
+   "B": "Romania",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Kansas_City_Missouri",
+   "B": "President_of_the_United_States",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Balearic_Islands",
+   "B": "New_Zealand",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Liberal_Party_UK",
+   "B": "President_of_the_Board_of_Control",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Galicia_Spain",
+   "B": "Second_Spanish_Republic",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Jim_Henson",
+   "B": "List_of_Sesame_Street_Grouch_characters",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Confederate_States_Army",
+   "B": "Sergeant_First_Class",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "San_Antonio_Texas",
+   "B": "United_States_Dollar",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 196.101,
+   "how": "lookups"
+  },
+  {
+   "A": "Christ",
+   "B": "Books_of_Chronicles",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Space_Shuttle_Challenger",
+   "B": "Los_Angeles_California",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Super_Mario_Bros",
+   "B": "Game_Boy_Advance_SP",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Slavic_peoples",
+   "B": "Romanian_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Valar",
+   "B": "Melkor",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 139.498,
+   "how": "lookups"
+  },
+  {
+   "A": "Falconiformes",
+   "B": "Black_winged_Kite",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Somerset",
+   "B": "Steam_engine",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Nazi_Germany",
+   "B": "University_of_Vienna",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Montana",
+   "B": "Harlem",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 227.814,
+   "how": "lookups"
+  },
+  {
+   "A": "Guinness",
+   "B": "Smithsonian_magazine",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 200.692,
+   "how": "lookups"
+  },
+  {
+   "A": "Rio_de_Janeiro",
+   "B": "Ouro_Preto",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 253.393,
+   "how": "lookups"
+  },
+  {
+   "A": "Book_of_Daniel",
+   "B": "France",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Los_Alamos_National_Laboratory",
+   "B": "Airborne_forces",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 99.833,
+   "how": "lookups"
+  },
+  {
+   "A": "Akron_Ohio",
+   "B": "Bill_Clinton",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "RIAA_certification",
+   "B": "MCA_Records",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 96.988,
+   "how": "lookups"
+  },
+  {
+   "A": "AmigaOS",
+   "B": "Monolithic",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 126.697,
+   "how": "lookups"
+  },
+  {
+   "A": "Art_Nouveau",
+   "B": "Brazil",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Pittsburgh_Pirates",
+   "B": "Willie_Mays",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Dacia",
+   "B": "Crotone",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 230.682,
+   "how": "lookups"
+  },
+  {
+   "A": "Godzilla",
+   "B": "Mexico_City",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "E",
+   "B": "Foreign_relations_of_Spain",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 194.338,
+   "how": "lookups"
+  },
+  {
+   "A": "Peugeot",
+   "B": "Anglo_Norman",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 223.168,
+   "how": "lookups"
+  },
+  {
+   "A": "Ukrainians",
+   "B": "My_Belarusy",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 249.999,
+   "how": "lookups"
+  },
+  {
+   "A": "Dallas_Texas",
+   "B": "American_Southwest",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 277.233,
+   "how": "lookups"
+  },
+  {
+   "A": "COBOL",
+   "B": "China",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Gary_Cooper",
+   "B": "Gene_Autry",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 124.856,
+   "how": "lookups"
+  },
+  {
+   "A": "M_tley_Cr_e",
+   "B": "Late_Night_with_David_Letterman",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Frank_Capra",
+   "B": "RKO",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 143.879,
+   "how": "lookups"
+  },
+  {
+   "A": "Kingston_Ontario",
+   "B": "East_Coast_Greenway",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 238.632,
+   "how": "lookups"
+  },
+  {
+   "A": "Qantas",
+   "B": "Sun_Yat_sen",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Marie_Antoinette",
+   "B": "Anne_Robert_Jacques_Turgot_Baron_de_Laune",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Jethro_Tull_band",
+   "B": "Wales",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Leninism",
+   "B": "Russian_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Pierce_County_Washington",
+   "B": "Duwamish_River",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Byzantine_Empire",
+   "B": "Marseilles",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 127.711,
+   "how": "lookups"
+  },
+  {
+   "A": "Belgium",
+   "B": "Alessandro_Farnese_Duke_of_Parma_and_Piacenza",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Cyprus",
+   "B": "Obwalden",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 274.731,
+   "how": "lookups"
+  },
+  {
+   "A": "Muhammad",
+   "B": "Maharashtra",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 176.04,
+   "how": "lookups"
+  },
+  {
+   "A": "Jacques_Derrida",
+   "B": "Semiotics",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "UEFA_Champions_League",
+   "B": "Ashes_series",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 198.008,
+   "how": "lookups"
+  },
+  {
+   "A": "Norway",
+   "B": "Morgedal",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 105.372,
+   "how": "lookups"
+  },
+  {
+   "A": "Zambia",
+   "B": "South_African",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 100.538,
+   "how": "lookups"
+  },
+  {
+   "A": "Leon_Trotsky",
+   "B": "Ivan_the_Great",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 220.975,
+   "how": "lookups"
+  },
+  {
+   "A": "San_Francisco_California",
+   "B": "Perfect_game",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 96.34,
+   "how": "lookups"
+  },
+  {
+   "A": "New_South_Wales",
+   "B": "Silurian",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 197.249,
+   "how": "lookups"
+  },
+  {
+   "A": "South_Tyrol",
+   "B": "Council_of_Trent",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 252.134,
+   "how": "lookups"
+  },
+  {
+   "A": "Chester",
+   "B": "Chester_Cheshire",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 227.624,
+   "how": "lookups"
+  },
+  {
+   "A": "Cartesian_coordinate_system",
+   "B": "Euclid",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 175.509,
+   "how": "lookups"
+  },
+  {
+   "A": "Michel_Foucault",
+   "B": "Marxist",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 223.526,
+   "how": "lookups"
+  },
+  {
+   "A": "Temple_in_Jerusalem",
+   "B": "Portugal",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "BASIC_programming_language",
+   "B": "ASCII",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "James_Joyce",
+   "B": "Claremont_California",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 125.462,
+   "how": "lookups"
+  },
+  {
+   "A": "Roman_law",
+   "B": "Icon",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 174.933,
+   "how": "lookups"
+  },
+  {
+   "A": "List_of_Korea_related_topics",
+   "B": "History_of_South_Korea",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Theodor_Adorno",
+   "B": "Charles_I_of_England",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Gregory_Peck",
+   "B": "San_Diego",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 199.844,
+   "how": "lookups"
+  },
+  {
+   "A": "Kosovo",
+   "B": "Bosnian_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "V_stra_G_taland_County",
+   "B": "County_Governors_of_Sweden",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 109.506,
+   "how": "lookups"
+  },
+  {
+   "A": "Passerine",
+   "B": "South_east_Asia",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 152.915,
+   "how": "lookups"
+  },
+  {
+   "A": "Louis_Armstrong",
+   "B": "McCarthyism",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Governor",
+   "B": "Eugen_Schauman",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 257.029,
+   "how": "lookups"
+  },
+  {
+   "A": "Wallonia",
+   "B": "Portuguese_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Autonomous_communities_of_Spain",
+   "B": "Visigoth",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Shania_Twain",
+   "B": "Joan_Osborne",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 198.416,
+   "how": "lookups"
+  },
+  {
+   "A": "Henry_Fielding",
+   "B": "Gulliver_s_Travels",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 244.92,
+   "how": "lookups"
+  },
+  {
+   "A": "United_Nations_Framework_Convention_on_Climate_Change",
+   "B": "Moravia",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Kanji",
+   "B": "Azuchi_Momoyama_period",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Nickelodeon_TV_channel",
+   "B": "Palau",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 281.879,
+   "how": "lookups"
+  },
+  {
+   "A": "Internet_Protocol",
+   "B": "American_Registry_for_Internet_Numbers",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 124.318,
+   "how": "lookups"
+  },
+  {
+   "A": "Surrey",
+   "B": "National_Trust_for_Places_of_Historic_Interest_or_Natural_Be",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Erik_Satie",
+   "B": "J_S_Bach",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 198.973,
+   "how": "lookups"
+  },
+  {
+   "A": "Jean_Jacques_Rousseau",
+   "B": "Greek_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Transvaal",
+   "B": "Vasco_da_Gama",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Acad_mie_fran_aise",
+   "B": "Jean_Racine",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 216.761,
+   "how": "lookups"
+  },
+  {
+   "A": "Common_Lisp",
+   "B": "Katakana",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 224.27,
+   "how": "lookups"
+  },
+  {
+   "A": "Elvis_Costello",
+   "B": "Revengers_Tragedy",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Newfoundland",
+   "B": "English_Language",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 268.944,
+   "how": "lookups"
+  },
+  {
+   "A": "Evolution",
+   "B": "Hypothesis",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 205.212,
+   "how": "lookups"
+  },
+  {
+   "A": "American_Broadcasting_Company",
+   "B": "Chelsea_Clinton",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 126.868,
+   "how": "lookups"
+  },
+  {
+   "A": "Gross_domestic_product",
+   "B": "London",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Joy_Division",
+   "B": "Depeche_Mode",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Genghis_Khan",
+   "B": "Islamic_law",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 102.88,
+   "how": "lookups"
+  },
+  {
+   "A": "Arthropod",
+   "B": "Sanctacaris",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 127.279,
+   "how": "lookups"
+  },
+  {
+   "A": "Turkish_language",
+   "B": "Official_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "La_Rochelle",
+   "B": "Viking",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Joshua",
+   "B": "Hebrews",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Akkadian_language",
+   "B": "Hungarian_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Jainism",
+   "B": "Mughal",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 181.752,
+   "how": "lookups"
+  },
+  {
+   "A": "Western_genre",
+   "B": "Sophia_Loren",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 250.354,
+   "how": "lookups"
+  },
+  {
+   "A": "Edward_III_of_England",
+   "B": "James_I_of_Aragon",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 174.078,
+   "how": "lookups"
+  },
+  {
+   "A": "Eurovision_Song_Contest",
+   "B": "Spain",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Asian",
+   "B": "Senegal",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 271.942,
+   "how": "lookups"
+  },
+  {
+   "A": "Pine_County_Minnesota",
+   "B": "United_States_Census_Bureau",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Metallica",
+   "B": "Sepultura",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Arizona_State_University",
+   "B": "Mount_Olympus",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 231.916,
+   "how": "lookups"
+  },
+  {
+   "A": "International_Boxing_Federation",
+   "B": "United_Kingdom",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Volga_River",
+   "B": "Yuri_Gagarin",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "HMV",
+   "B": "Ice_hockey",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 275.578,
+   "how": "lookups"
+  },
+  {
+   "A": "Thomas_More",
+   "B": "Hermitage_Museum",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 102.732,
+   "how": "lookups"
+  },
+  {
+   "A": "Percy_Bysshe_Shelley",
+   "B": "British_East_India_Company",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Stanley_Baldwin",
+   "B": "Red_Cross",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 140.937,
+   "how": "lookups"
+  },
+  {
+   "A": "Houston_Rockets",
+   "B": "Green",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 172.601,
+   "how": "lookups"
+  },
+  {
+   "A": "Brest_France",
+   "B": "Rennes",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Yoga",
+   "B": "Hindu",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Bourges",
+   "B": "Augsburg_Confession",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 173.086,
+   "how": "lookups"
+  },
+  {
+   "A": "Sheriff",
+   "B": "Emancipation_Proclamation",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Seal_device",
+   "B": "Islam",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Palermo",
+   "B": "Verres",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 223.789,
+   "how": "lookups"
+  },
+  {
+   "A": "Mozambique",
+   "B": "David_Livingstone",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Jiang_Zemin",
+   "B": "Mongol",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 225.389,
+   "how": "lookups"
+  },
+  {
+   "A": "Syria",
+   "B": "Orders_of_magnitude",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 246.734,
+   "how": "lookups"
+  },
+  {
+   "A": "Henry_Clay",
+   "B": "Republican_Party_United_States",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Castile_Leon",
+   "B": "South_Africa",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Jackie_Chan",
+   "B": "USA",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 202.625,
+   "how": "lookups"
+  },
+  {
+   "A": "Western_Front",
+   "B": "Arthur_Schnitzler",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 200.422,
+   "how": "lookups"
+  },
+  {
+   "A": "Q",
+   "B": "Africa",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Nanjing",
+   "B": "Gansu",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Arnold_Schoenberg",
+   "B": "Pacific_Ten_Conference",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Victoria_of_the_United_Kingdom",
+   "B": "Cabinet_of_the_United_Kingdom",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Euclid",
+   "B": "Australian",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 203.43,
+   "how": "lookups"
+  },
+  {
+   "A": "Newport_News_Virginia",
+   "B": "Nimitz_class_aircraft_carrier",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 185.955,
+   "how": "lookups"
+  },
+  {
+   "A": "Gold",
+   "B": "Peloponnesian_War",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 228.789,
+   "how": "lookups"
+  },
+  {
+   "A": "Dauphin",
+   "B": "Coll_ge_de_France",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 200.8,
+   "how": "lookups"
+  },
+  {
+   "A": "Salvador_Dal",
+   "B": "Osona",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 124.464,
+   "how": "lookups"
+  },
+  {
+   "A": "Oxygen",
+   "B": "Cyanobacteria",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 177.363,
+   "how": "lookups"
+  },
+  {
+   "A": "Bubonic_plague",
+   "B": "Libyan_Arab_Republic",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 247.42,
+   "how": "lookups"
+  },
+  {
+   "A": "First_Age",
+   "B": "Arnor",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Wilhelm_II_of_Germany",
+   "B": "Royal_Shakespeare_Company",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 223.501,
+   "how": "lookups"
+  },
+  {
+   "A": "Gothic_architecture",
+   "B": "Winston_Churchill",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "RNA",
+   "B": "C_elegans",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 78.034,
+   "how": "lookups"
+  },
+  {
+   "A": "Trajan",
+   "B": "Greek_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Shaanxi",
+   "B": "Zambia",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 169.546,
+   "how": "lookups"
+  },
+  {
+   "A": "Noah",
+   "B": "Pope_Martin_V",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 232.469,
+   "how": "lookups"
+  },
+  {
+   "A": "Robert_Peel",
+   "B": "William_Hamilton",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 223.707,
+   "how": "lookups"
+  },
+  {
+   "A": "Carole_King",
+   "B": "July",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 201.273,
+   "how": "lookups"
+  },
+  {
+   "A": "Bates_College",
+   "B": "Southwest_Airlines",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Hunan",
+   "B": "Celsius",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Latvia",
+   "B": "Gross_domestic_product",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Fahrenheit",
+   "B": "SI_prefix",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 98.219,
+   "how": "lookups"
+  },
+  {
+   "A": "Kurt_Vonnegut",
+   "B": "D_Artagnan",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 257.587,
+   "how": "lookups"
+  },
+  {
+   "A": "Commonwealth_of_Independent_States",
+   "B": "Continental_climate",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Washington_County_New_York",
+   "B": "Schuyler_Falls_New_York",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 227.074,
+   "how": "lookups"
+  },
+  {
+   "A": "Montevideo",
+   "B": "Nine_Years_War",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 197.88,
+   "how": "lookups"
+  },
+  {
+   "A": "Peter_Pan",
+   "B": "D_H_Lawrence",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 225.995,
+   "how": "lookups"
+  },
+  {
+   "A": "Osama_bin_Laden",
+   "B": "Raymond_Carver",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 298.805,
+   "how": "lookups"
+  },
+  {
+   "A": "Biblical_canon",
+   "B": "Ancient_Near_East",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 290.19,
+   "how": "lookups"
+  },
+  {
+   "A": "Guildford",
+   "B": "English_Channel",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "The_Ed_Sullivan_Show",
+   "B": "Composer",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 178.444,
+   "how": "lookups"
+  },
+  {
+   "A": "Herod_the_Great",
+   "B": "Parthians",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 117.798,
+   "how": "lookups"
+  },
+  {
+   "A": "Euclidean_space",
+   "B": "Hellenistic",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 101.363,
+   "how": "lookups"
+  },
+  {
+   "A": "Novgorod",
+   "B": "Black_Sea",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Alsace",
+   "B": "Swabian_German",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Triple_Crown_of_Thoroughbred_Racing",
+   "B": "Europe",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Australian_House_of_Representatives",
+   "B": "Westminster_system",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Prime_Minister_of_Japan",
+   "B": "Miki_Takeo",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 125.018,
+   "how": "lookups"
+  },
+  {
+   "A": "Clement_of_Alexandria",
+   "B": "Thebes_Greece",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 198.635,
+   "how": "lookups"
+  },
+  {
+   "A": "Sheffield",
+   "B": "American_Civil_War",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 76.991,
+   "how": "lookups"
+  },
+  {
+   "A": "Saddam_Hussein",
+   "B": "Demographics_of_Kuwait",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 280.114,
+   "how": "lookups"
+  },
+  {
+   "A": "Lillehammer",
+   "B": "President",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 196.084,
+   "how": "lookups"
+  },
+  {
+   "A": "Edmonton_Oilers",
+   "B": "Liberec",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 236.366,
+   "how": "lookups"
+  },
+  {
+   "A": "British_military_history",
+   "B": "China",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "United_States_Forest_Service",
+   "B": "United_States_House_of_Representatives",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 149.28,
+   "how": "lookups"
+  },
+  {
+   "A": "Munich",
+   "B": "Austrian_Empire",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "David_Crosby",
+   "B": "Hank_Williams",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Caen",
+   "B": "Rodin",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 174.749,
+   "how": "lookups"
+  },
+  {
+   "A": "Kalevala",
+   "B": "New_Spain",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 276.551,
+   "how": "lookups"
+  },
+  {
+   "A": "Miami_Dade_County_Florida",
+   "B": "USA",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 133.418,
+   "how": "lookups"
+  },
+  {
+   "A": "B_side",
+   "B": "Virgin_Records",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Nordic_countries",
+   "B": "Poland",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Julia_Roberts",
+   "B": "Los_Angeles_County_California",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 214.911,
+   "how": "lookups"
+  },
+  {
+   "A": "Guiding_Light",
+   "B": "White_House",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 150.831,
+   "how": "lookups"
+  },
+  {
+   "A": "Dahomey",
+   "B": "Vodun",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 125.641,
+   "how": "lookups"
+  },
+  {
+   "A": "Gustav_Holst",
+   "B": "Philippines",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Guadeloupe",
+   "B": "Economy_of_Martinique",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 150.734,
+   "how": "lookups"
+  },
+  {
+   "A": "YMCA",
+   "B": "Sioux",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Sub_Saharan_Africa",
+   "B": "Abrahamic_religion",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 150.207,
+   "how": "lookups"
+  },
+  {
+   "A": "Mark_Twain",
+   "B": "Toulon",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 152.132,
+   "how": "lookups"
+  },
+  {
+   "A": "Chevrolet",
+   "B": "Iran",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Verona",
+   "B": "Justin_II",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 275.46,
+   "how": "lookups"
+  },
+  {
+   "A": "British_North_America",
+   "B": "St_Kitts",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 241.622,
+   "how": "lookups"
+  },
+  {
+   "A": "Thebes_Greece",
+   "B": "Hebrews",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 77.663,
+   "how": "lookups"
+  },
+  {
+   "A": "Aruba",
+   "B": "Nasal_consonant",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Haarlem",
+   "B": "Chiang_Kai_shek",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Thomas_Cranmer",
+   "B": "Raymond_Williams",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 170.838,
+   "how": "lookups"
+  },
+  {
+   "A": "Calais",
+   "B": "Marie_de_Medici",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 248.11,
+   "how": "lookups"
+  },
+  {
+   "A": "Western_Australia",
+   "B": "Frequency_modulation",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 250.936,
+   "how": "lookups"
+  },
+  {
+   "A": "Buffy_the_Vampire_Slayer",
+   "B": "Bible",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Fidel_Castro",
+   "B": "United_States_National_Security_Council",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Franklin_County_New_York",
+   "B": "town",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 132.031,
+   "how": "lookups"
+  },
+  {
+   "A": "Wayne_County_New_York",
+   "B": "town",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 177.666,
+   "how": "lookups"
+  },
+  {
+   "A": "Japanese_people",
+   "B": "Pyongyang",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 225.26,
+   "how": "lookups"
+  },
+  {
+   "A": "Henry_Mancini",
+   "B": "Songwriters_Hall_of_Fame",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 109.528,
+   "how": "lookups"
+  },
+  {
+   "A": "Ambassador",
+   "B": "Holy_Roman_Empire",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 95.56,
+   "how": "lookups"
+  },
+  {
+   "A": "Member_of_the_European_Parliament",
+   "B": "Roman_law",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 175.818,
+   "how": "lookups"
+  },
+  {
+   "A": "Channel_Tunnel",
+   "B": "Tokyo",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Steve_Reich",
+   "B": "Harvard_University",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Oakland_Athletics",
+   "B": "Boston_Massachusetts",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "The_Wall_Street_Journal",
+   "B": "Humanism",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 155.341,
+   "how": "lookups"
+  },
+  {
+   "A": "Royal_Air_Force",
+   "B": "Western_Australia",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 225.998,
+   "how": "lookups"
+  },
+  {
+   "A": "CBS",
+   "B": "Columbia_Broadcasting_System",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 101.594,
+   "how": "lookups"
+  },
+  {
+   "A": "Kevin_Smith",
+   "B": "Cold_War",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "George_Clooney",
+   "B": "Louisville_Kentucky",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 176.039,
+   "how": "lookups"
+  },
+  {
+   "A": "The_Yardbirds",
+   "B": "Yardbirds",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 222.222,
+   "how": "lookups"
+  },
+  {
+   "A": "Dashiell_Hammett",
+   "B": "Dwight_Eisenhower",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 224.617,
+   "how": "lookups"
+  },
+  {
+   "A": "Comedy",
+   "B": "Plautus",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Syracuse_Italy",
+   "B": "Constantine_IX",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 200.086,
+   "how": "lookups"
+  },
+  {
+   "A": "Chicago_Blackhawks",
+   "B": "President_s_Trophy",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 210.674,
+   "how": "lookups"
+  },
+  {
+   "A": "Jimi_Hendrix",
+   "B": "Allman_Brothers_Band",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 179.605,
+   "how": "lookups"
+  },
+  {
+   "A": "Metaphysics",
+   "B": "New_Age",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Provinces_of_the_Philippines",
+   "B": "English_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "University_of_Oklahoma",
+   "B": "John_William_McCormack",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 194.362,
+   "how": "lookups"
+  },
+  {
+   "A": "Olivier_Messiaen",
+   "B": "List_of_prizes_medals_and_awards",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 250.035,
+   "how": "lookups"
+  },
+  {
+   "A": "Madison_Square_Garden",
+   "B": "Track_cycling_Points_Race",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 91.043,
+   "how": "lookups"
+  },
+  {
+   "A": "Ascension_Island",
+   "B": "Montoneros",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 151.205,
+   "how": "lookups"
+  },
+  {
+   "A": "Greek_literature",
+   "B": "Gnosticism",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Graphical_user_interface",
+   "B": "E_mail",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Major",
+   "B": "Lord_Protector",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 198.875,
+   "how": "lookups"
+  },
+  {
+   "A": "Henry_James",
+   "B": "Austria",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Reform_Judaism",
+   "B": "Samson_Raphael_Hirsch",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Errol_Flynn",
+   "B": "Sam_Cooke",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 247.28,
+   "how": "lookups"
+  },
+  {
+   "A": "Futurama",
+   "B": "Animaniacs",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Rhine",
+   "B": "Welsh_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Johnny_Depp",
+   "B": "Serpico",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 219.325,
+   "how": "lookups"
+  },
+  {
+   "A": "Paramount_Pictures",
+   "B": "June",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 101.541,
+   "how": "lookups"
+  },
+  {
+   "A": "Yonkers_Trot",
+   "B": "Sweden",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 73.056,
+   "how": "lookups"
+  },
+  {
+   "A": "Northwest_Territories",
+   "B": "States_and_territories_of_Australia",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 124.296,
+   "how": "lookups"
+  },
+  {
+   "A": "Brian_Eno",
+   "B": "Fatboy_Slim",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Andrew_Carnegie",
+   "B": "Indo_European",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Hamid_Karzai",
+   "B": "Central_Asia",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Ross_Perot",
+   "B": "Islamic_world",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 230.471,
+   "how": "lookups"
+  },
+  {
+   "A": "Newcastle_upon_Tyne",
+   "B": "Nikola_Tesla",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 253.347,
+   "how": "lookups"
+  },
+  {
+   "A": "Albanians",
+   "B": "Faroe_Islands",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Sturmabteilung",
+   "B": "Hoth",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Saratoga_County_New_York",
+   "B": "Palatine_New_York",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 147.127,
+   "how": "lookups"
+  },
+  {
+   "A": "Montmartre",
+   "B": "Versailles",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Leader_of_the_House_of_Lords",
+   "B": "Gunpowder_Plot",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 173.745,
+   "how": "lookups"
+  },
+  {
+   "A": "Japanese_literature",
+   "B": "Yokohama",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Indigenous_Australians",
+   "B": "Hindu_calendar",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 251.603,
+   "how": "lookups"
+  },
+  {
+   "A": "Ralph_Vaughan_Williams",
+   "B": "Inigo_Jones",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 97.368,
+   "how": "lookups"
+  },
+  {
+   "A": "Tony_Award",
+   "B": "Night_Mother",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 144.618,
+   "how": "lookups"
+  },
+  {
+   "A": "All_My_Children",
+   "B": "Hinduism",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Academy_Award_for_Film_Editing",
+   "B": "A_Love_Before_Time",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 99.512,
+   "how": "lookups"
+  },
+  {
+   "A": "Michael_Moore",
+   "B": "Tom_and_Jerry",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 218.322,
+   "how": "lookups"
+  },
+  {
+   "A": "Baltimore_Maryland",
+   "B": "Woodlawn_Prince_George_s_County_Maryland",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 178.635,
+   "how": "lookups"
+  },
+  {
+   "A": "John_F_Kennedy",
+   "B": "Path",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 226.8,
+   "how": "lookups"
+  },
+  {
+   "A": "Tom_Clancy",
+   "B": "Goths",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 98.773,
+   "how": "lookups"
+  },
+  {
+   "A": "Tim_Berners_Lee",
+   "B": "Wide_area_information_server",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Air_Canada",
+   "B": "Boeing",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Pop_music",
+   "B": "Rubber_Soul",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 100.956,
+   "how": "lookups"
+  },
+  {
+   "A": "Malay_people",
+   "B": "Gerald_Ford",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 197.289,
+   "how": "lookups"
+  },
+  {
+   "A": "Chile",
+   "B": "Senator",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 100.711,
+   "how": "lookups"
+  },
+  {
+   "A": "Field_Marshal",
+   "B": "Bregenz",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 202.945,
+   "how": "lookups"
+  },
+  {
+   "A": "Mesozoic",
+   "B": "Jared_Diamond",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 197.058,
+   "how": "lookups"
+  },
+  {
+   "A": "God_Save_the_Queen",
+   "B": "Parliament_Act",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Communist_Party_of_China",
+   "B": "Henan",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Christ_Church_Oxford",
+   "B": "Latin",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Pulitzer_Prize_for_Poetry",
+   "B": "Elizabeth_Taylor_novelist",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 136.846,
+   "how": "lookups"
+  },
+  {
+   "A": "Blondie_band",
+   "B": "Krzysztof_Penderecki",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "West_Virginia",
+   "B": "Jersey",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Khmer_Rouge",
+   "B": "Socialist_Party_of_America",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 98.235,
+   "how": "lookups"
+  },
+  {
+   "A": "Doctor_Who",
+   "B": "Infiniti",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 275.698,
+   "how": "lookups"
+  },
+  {
+   "A": "Moscow",
+   "B": "World_War_I",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Pentium",
+   "B": "Internet",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 127.647,
+   "how": "lookups"
+  },
+  {
+   "A": "Tate_Gallery",
+   "B": "Houses_of_Parliament",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Harris_County_Texas",
+   "B": "Austin_County_Texas",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Palm_Springs_California",
+   "B": "L_gion_d_honneur",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 221.095,
+   "how": "lookups"
+  },
+  {
+   "A": "Flowering_plant",
+   "B": "Ydalir",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 126.861,
+   "how": "lookups"
+  },
+  {
+   "A": "James_Clerk_Maxwell",
+   "B": "Harry_Nyquist",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 201.373,
+   "how": "lookups"
+  },
+  {
+   "A": "HIV",
+   "B": "Cytotoxic_T_cell",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 221.105,
+   "how": "lookups"
+  },
+  {
+   "A": "Ethernet",
+   "B": "Asynchronous_Transfer_Mode",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "UEFA_Cup",
+   "B": "Piet_Mondrian",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 240.913,
+   "how": "lookups"
+  },
+  {
+   "A": "Austria",
+   "B": "Iran",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Ravenna",
+   "B": "Roman_Catholic",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 125.357,
+   "how": "lookups"
+  },
+  {
+   "A": "London_Underground",
+   "B": "University_of_Glasgow",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Thomas_Carlyle",
+   "B": "Europe",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "The_New_Yorker",
+   "B": "Westfield_New_Jersey",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 105.145,
+   "how": "lookups"
+  },
+  {
+   "A": "Daily_Mail",
+   "B": "The_New_York_Times",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "West_Coast_of_the_United_States",
+   "B": "France",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 223.858,
+   "how": "lookups"
+  },
+  {
+   "A": "Herbie_Hancock",
+   "B": "Edo",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 246.92,
+   "how": "lookups"
+  },
+  {
+   "A": "Lisbon",
+   "B": "Miocene",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 305.401,
+   "how": "lookups"
+  },
+  {
+   "A": "City_of_Westminster",
+   "B": "Bohemia",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Chinese_character",
+   "B": "North_Korea",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "January",
+   "B": "Roman_Mythology",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 199.891,
+   "how": "lookups"
+  },
+  {
+   "A": "Venus",
+   "B": "Stonehenge",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 128.258,
+   "how": "lookups"
+  },
+  {
+   "A": "Labour_Party_UK",
+   "B": "Norman_Lamont",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Peter_Sellers",
+   "B": "Indian_Independence_Movement",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 122.772,
+   "how": "lookups"
+  },
+  {
+   "A": "Continental_Congress",
+   "B": "Henry_Clinton_American_War_of_Independence",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 124.043,
+   "how": "lookups"
+  },
+  {
+   "A": "Pierre_Boulez",
+   "B": "Royal_Opera_House",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 308.455,
+   "how": "lookups"
+  },
+  {
+   "A": "Fran_ois_Truffaut",
+   "B": "Aix_en_Provence",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 149.262,
+   "how": "lookups"
+  },
+  {
+   "A": "SIMD",
+   "B": "EU",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 125.393,
+   "how": "lookups"
+  },
+  {
+   "A": "Durban",
+   "B": "Orange_River",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Ridley_Scott",
+   "B": "Witness_for_the_Prosecution",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 218.27,
+   "how": "lookups"
+  },
+  {
+   "A": "Multics",
+   "B": "Microsoft_Word",
+   "right": true,
+   "before": false,
+   "reads": 3,
+   "kb": 130.638,
+   "how": "lookups"
+  },
+  {
+   "A": "The_Twilight_Zone",
+   "B": "Peggy_Lee",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 268.75,
+   "how": "lookups"
+  },
+  {
+   "A": "DC_Universe",
+   "B": "Neil_Gaiman",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "David_Hume",
+   "B": "Somerset",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Alban_Berg",
+   "B": "Johannes_Brahms",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Mariah_Carey",
+   "B": "Universal_Music_Group",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 225.354,
+   "how": "lookups"
+  },
+  {
+   "A": "Salvation_Army",
+   "B": "Los_Angeles_California",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Freddie_Mercury",
+   "B": "Korea",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 251.32,
+   "how": "lookups"
+  },
+  {
+   "A": "Sauron",
+   "B": "Boromir",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Detroit_Pistons",
+   "B": "Sergeant_Major",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 223.415,
+   "how": "lookups"
+  },
+  {
+   "A": "Mathematics",
+   "B": "Emmy_Noether",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Noam_Chomsky",
+   "B": "Zulu_language",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 258.244,
+   "how": "lookups"
+  },
+  {
+   "A": "Florida_State_University",
+   "B": "Andrew_Lloyd_Webber",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 171.994,
+   "how": "lookups"
+  },
+  {
+   "A": "William_Henry_Harrison",
+   "B": "Christmas",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Tripoli",
+   "B": "Cimmerians",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 194.352,
+   "how": "lookups"
+  },
+  {
+   "A": "Michelangelo",
+   "B": "Martin_Luther",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Kiribati",
+   "B": "ASCII",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 143.503,
+   "how": "lookups"
+  },
+  {
+   "A": "Henry_VII_of_England",
+   "B": "Normans",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Alchemy",
+   "B": "Anatolia",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 128.137,
+   "how": "lookups"
+  },
+  {
+   "A": "John_Dewey",
+   "B": "Washington_DC",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 101.978,
+   "how": "lookups"
+  },
+  {
+   "A": "Mandarin_linguistics",
+   "B": "Bernhard_Karlgren",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Windows_NT",
+   "B": "Symmetric_multiprocessing",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Hamilton_County_Ohio",
+   "B": "United_States_Census_Bureau",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Colombo",
+   "B": "Kannada",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 145.625,
+   "how": "lookups"
+  },
+  {
+   "A": "Lepidoptera",
+   "B": "Reptile",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 120.537,
+   "how": "lookups"
+  },
+  {
+   "A": "Docklands_Light_Railway",
+   "B": "London_Borough_of_Bromley",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 173.961,
+   "how": "lookups"
+  },
+  {
+   "A": "Nation_of_Islam",
+   "B": "Mater_lectionis",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 152.196,
+   "how": "lookups"
+  },
+  {
+   "A": "Province_of_Canada",
+   "B": "History_of_Canada",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Detroit_Red_Wings",
+   "B": "Mayor",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Anabaptist",
+   "B": "Koine_Greek",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Bonn",
+   "B": "Spree_Nei_e",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 177.415,
+   "how": "lookups"
+  },
+  {
+   "A": "Census_designated_place",
+   "B": "Hamilton_County_Ohio",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 157.602,
+   "how": "lookups"
+  },
+  {
+   "A": "Adams_County_Pennsylvania",
+   "B": "Detroit_Michigan",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 156.37,
+   "how": "lookups"
+  },
+  {
+   "A": "Robert_Frost",
+   "B": "O_Reilly_Media",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 223.561,
+   "how": "lookups"
+  },
+  {
+   "A": "Linux",
+   "B": "American_English",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Flemish_Brabant",
+   "B": "Canada",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Charles_IX_of_France",
+   "B": "Mandarin_linguistics",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 153.14,
+   "how": "lookups"
+  },
+  {
+   "A": "Yom_Kippur",
+   "B": "Jeroboam_II",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 272.035,
+   "how": "lookups"
+  },
+  {
+   "A": "Linus_Pauling",
+   "B": "Charles_M_Schulz",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Rupert_Murdoch",
+   "B": "Kylie_Minogue",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "West_Midlands_county",
+   "B": "Europe",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Hampshire",
+   "B": "Palace_of_Westminster",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Stockholm_County",
+   "B": "Denmark",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Book_of_Revelation",
+   "B": "Hebrews",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Gertrude_Stein",
+   "B": "San_Francisco_California",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Classical_antiquity",
+   "B": "Roman_Empire",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Bavaria",
+   "B": "Hohenzollern",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Ghent",
+   "B": "Canada",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Colin_Powell",
+   "B": "Scottish_clan",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 222.438,
+   "how": "lookups"
+  },
+  {
+   "A": "Greene_County_New_York",
+   "B": "USA",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 211.337,
+   "how": "lookups"
+  },
+  {
+   "A": "Police",
+   "B": "Frank_Sinatra",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 202.757,
+   "how": "lookups"
+  },
+  {
+   "A": "The_Late_Show_with_David_Letterman",
+   "B": "Kurt_Vonnegut",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Cane_Pace",
+   "B": "Freehold_Township_New_Jersey",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 79.6,
+   "how": "lookups"
+  },
+  {
+   "A": "John_Gielgud",
+   "B": "Geoffrey_Rush",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 202.259,
+   "how": "lookups"
+  },
+  {
+   "A": "Donovan",
+   "B": "Oasis_band",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Spanish_Armada",
+   "B": "Leer",
+   "right": true,
+   "before": true,
+   "reads": 9,
+   "kb": 348.8,
+   "how": "lookups"
+  },
+  {
+   "A": "Mattel",
+   "B": "Mao_game",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 177.657,
+   "how": "lookups"
+  },
+  {
+   "A": "Ultra_high_frequency",
+   "B": "Acoustics",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 180.558,
+   "how": "lookups"
+  },
+  {
+   "A": "Hell",
+   "B": "Reform_Judaism",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Suez_Crisis",
+   "B": "Englebert_Dolfuss",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 226.334,
+   "how": "lookups"
+  },
+  {
+   "A": "DEC_Alpha",
+   "B": "DNS",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 149.052,
+   "how": "lookups"
+  },
+  {
+   "A": "G_ttingen",
+   "B": "Sch_nebeck_district",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 205.502,
+   "how": "lookups"
+  },
+  {
+   "A": "Delaware",
+   "B": "George_Washington",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Sultan",
+   "B": "Damascus",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "KwaZulu_Natal_Province",
+   "B": "Gold",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 198.274,
+   "how": "lookups"
+  },
+  {
+   "A": "Lesotho",
+   "B": "Interpol",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 247.798,
+   "how": "lookups"
+  },
+  {
+   "A": "Theodoric_the_Great",
+   "B": "Spain",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Persian_Empire",
+   "B": "Jovian",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 304.642,
+   "how": "lookups"
+  },
+  {
+   "A": "Great_Purge",
+   "B": "Columbia_University",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "List_of_people_by_nationality",
+   "B": "Mikhail_Tal",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Kuala_Lumpur",
+   "B": "Netherlands",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Morse_code",
+   "B": "St_Petersburg",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 268.902,
+   "how": "lookups"
+  },
+  {
+   "A": "Television_program",
+   "B": "CNN",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Glasgow",
+   "B": "Windhoek",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 198.798,
+   "how": "lookups"
+  },
+  {
+   "A": "Cornell_University",
+   "B": "Smartphone",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 229.958,
+   "how": "lookups"
+  },
+  {
+   "A": "Michael_Palin",
+   "B": "Poland",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Jimmy_Page",
+   "B": "Steve_Winwood",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Talking_Heads",
+   "B": "I_M_Pei",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 203.502,
+   "how": "lookups"
+  },
+  {
+   "A": "Pleistocene",
+   "B": "SI",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 74.532,
+   "how": "lookups"
+  },
+  {
+   "A": "John_Jay",
+   "B": "Iconoclasm",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 223.263,
+   "how": "lookups"
+  },
+  {
+   "A": "Wolverhampton",
+   "B": "Secretary_of_State_for_the_Colonies",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 200.522,
+   "how": "lookups"
+  },
+  {
+   "A": "Sting",
+   "B": "John_Rhys_Davies",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 253.274,
+   "how": "lookups"
+  },
+  {
+   "A": "British_monarchy",
+   "B": "Elizabeth_Woodville",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Bremerton_Washington",
+   "B": "Gerald_Ford",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 169.435,
+   "how": "lookups"
+  },
+  {
+   "A": "Bosnia_and_Herzegovina",
+   "B": "Chemnitz",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 254.985,
+   "how": "lookups"
+  },
+  {
+   "A": "Supermarine_Spitfire",
+   "B": "Battle_of_Britain_film",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Ludwig_van_Beethoven",
+   "B": "The_Man_Who_Wasn_t_There",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 127.486,
+   "how": "lookups"
+  },
+  {
+   "A": "Third_Age",
+   "B": "Portuguese_language",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 125.495,
+   "how": "lookups"
+  },
+  {
+   "A": "Hart_Memorial_Trophy",
+   "B": "Brown_University",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 187.717,
+   "how": "lookups"
+  },
+  {
+   "A": "Purdue_University",
+   "B": "NEAR_Shoemaker",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 224.178,
+   "how": "lookups"
+  },
+  {
+   "A": "Meryl_Streep",
+   "B": "France",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Stephen_Sondheim",
+   "B": "Built_to_Spill",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 225.332,
+   "how": "lookups"
+  },
+  {
+   "A": "Density",
+   "B": "Kelvin",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "The_Clash",
+   "B": "Shel_Silverstein",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 227.25,
+   "how": "lookups"
+  },
+  {
+   "A": "Western_Hemisphere",
+   "B": "Cold_War",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Sauria",
+   "B": "Amphibian",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 120.609,
+   "how": "lookups"
+  },
+  {
+   "A": "Galadriel",
+   "B": "Misty_Mountains",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Benito_Mussolini",
+   "B": "Currency",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Random_Access_Memory",
+   "B": "Sarin",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 126.289,
+   "how": "lookups"
+  },
+  {
+   "A": "Martin_Van_Buren",
+   "B": "Great_Depression",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Ottawa",
+   "B": "ITT",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 277.856,
+   "how": "lookups"
+  },
+  {
+   "A": "Jodie_Foster",
+   "B": "Ed_Rendell",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 243.024,
+   "how": "lookups"
+  },
+  {
+   "A": "Dead_Kennedys",
+   "B": "Democratic_Kampuchea",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Pasadena_California",
+   "B": "Bahrain",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 217.718,
+   "how": "lookups"
+  },
+  {
+   "A": "Shanxi",
+   "B": "North_China_Plain",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Hugo_Award",
+   "B": "Selma",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 202.452,
+   "how": "lookups"
+  },
+  {
+   "A": "Great_Britain",
+   "B": "Pembrokeshire",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 97.806,
+   "how": "lookups"
+  },
+  {
+   "A": "North_Yorkshire",
+   "B": "Norse",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 122.371,
+   "how": "lookups"
+  },
+  {
+   "A": "Pythagoras",
+   "B": "Persian_Empire",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "United_Federation_of_Planets",
+   "B": "Jean_Luc_Picard",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Vedic",
+   "B": "Maharishi_Mahesh_Yogi",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Baghdad",
+   "B": "Trade",
+   "right": true,
+   "before": false,
+   "reads": 7,
+   "kb": 226.563,
+   "how": "lookups"
+  },
+  {
+   "A": "Hawaiian_language",
+   "B": "India",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Deus_Ex",
+   "B": "Bible",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Brazil",
+   "B": "Cape_Verde_Islands",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 125.909,
+   "how": "lookups"
+  },
+  {
+   "A": "Kalmar_Union",
+   "B": "Olaf_I_of_Norway",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 230.444,
+   "how": "lookups"
+  },
+  {
+   "A": "Henry_Rollins",
+   "B": "American_Idol",
+   "right": true,
+   "before": false,
+   "reads": 5,
+   "kb": 164.619,
+   "how": "lookups"
+  },
+  {
+   "A": "List_of_Emperors_of_Japan",
+   "B": "Puyi",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 196.508,
+   "how": "lookups"
+  },
+  {
+   "A": "Babylon",
+   "B": "Persian_Gulf",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Zoroastrianism",
+   "B": "Laurie_Anderson",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 248.905,
+   "how": "lookups"
+  },
+  {
+   "A": "Micronesia",
+   "B": "Sakhalin",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 175.398,
+   "how": "lookups"
+  },
+  {
+   "A": "God",
+   "B": "P_li",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Oxford_University_Press",
+   "B": "Jeremiah",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 142.361,
+   "how": "lookups"
+  },
+  {
+   "A": "Saginaw_County_Michigan",
+   "B": "United_States_Census_Bureau",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Nintendo_GameCube",
+   "B": "Asynchronous_start_stop",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 216.384,
+   "how": "lookups"
+  },
+  {
+   "A": "Mozilla_Firefox",
+   "B": "International_Electrotechnical_Commission",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "New_Spain",
+   "B": "Luanda",
+   "right": true,
+   "before": false,
+   "reads": 6,
+   "kb": 200.442,
+   "how": "lookups"
+  },
+  {
+   "A": "Miles_per_hour",
+   "B": "Church_of_Scotland",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 72.255,
+   "how": "lookups"
+  },
+  {
+   "A": "Rocky_Mountains",
+   "B": "Craters_of_the_Moon_National_Monument_and_Preserve",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 227.534,
+   "how": "lookups"
+  },
+  {
+   "A": "Marcus_Aurelius",
+   "B": "Hollywood_Walk_of_Fame",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 126.534,
+   "how": "lookups"
+  },
+  {
+   "A": "Freemasonry",
+   "B": "Isle_of_Man",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Alternative_rock",
+   "B": "James_Dean",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Monarch",
+   "B": "Pope_Pius_IX",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Airbus",
+   "B": "Glenn_L_Martin_Company",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Rio_Grande",
+   "B": "Mobile_Alabama",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 199.085,
+   "how": "lookups"
+  },
+  {
+   "A": "Internet_forum",
+   "B": "ASCII_art",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 220.497,
+   "how": "lookups"
+  },
+  {
+   "A": "American_Revolutionary_War",
+   "B": "Edmund_Burke",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Madison_County_New_York",
+   "B": "Montour_New_York",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 156.632,
+   "how": "lookups"
+  },
+  {
+   "A": "CMOS",
+   "B": "Logical_nor",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 177.1,
+   "how": "lookups"
+  },
+  {
+   "A": "Westminster_system",
+   "B": "Ireland",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Eugene_O_Neill",
+   "B": "Gascon",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 149.691,
+   "how": "lookups"
+  },
+  {
+   "A": "Battery_electricity",
+   "B": "William_Crookes",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Keith_Richards",
+   "B": "The_KLF",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Malta",
+   "B": "French_language",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Roxy_Music",
+   "B": "Regent_s_Park",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 153.642,
+   "how": "lookups"
+  },
+  {
+   "A": "Provinces_of_Thailand",
+   "B": "New_Sukhothai",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 201.482,
+   "how": "lookups"
+  },
+  {
+   "A": "Internet_Relay_Chat",
+   "B": "Cryptanalysis",
+   "right": true,
+   "before": true,
+   "reads": 3,
+   "kb": 102.2,
+   "how": "lookups"
+  },
+  {
+   "A": "Volkswagen",
+   "B": "Australasia",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Unicode",
+   "B": "Finno_Ugric_languages",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Saxony",
+   "B": "Rottweil_district",
+   "right": true,
+   "before": false,
+   "reads": 4,
+   "kb": 178.019,
+   "how": "lookups"
+  },
+  {
+   "A": "IMAX",
+   "B": "September",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 171.496,
+   "how": "lookups"
+  },
+  {
+   "A": "Sikkim",
+   "B": "Romany",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 250.51,
+   "how": "lookups"
+  },
+  {
+   "A": "United_States_Capitol",
+   "B": "Charlemagne",
+   "right": true,
+   "before": true,
+   "reads": 6,
+   "kb": 254.779,
+   "how": "lookups"
+  },
+  {
+   "A": "Robert_E_Lee",
+   "B": "Newport_News_Virginia",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Scouting",
+   "B": "England",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Lie_algebra",
+   "B": "Harold_Larwood",
+   "right": true,
+   "before": true,
+   "reads": 4,
+   "kb": 119.823,
+   "how": "lookups"
+  },
+  {
+   "A": "Manchester",
+   "B": "Charles_Hall",
+   "right": true,
+   "before": true,
+   "reads": 7,
+   "kb": 326.32,
+   "how": "lookups"
+  },
+  {
+   "A": "Northumbria",
+   "B": "Mary_I_of_England",
+   "right": true,
+   "before": true,
+   "reads": 0,
+   "kb": 0.0,
+   "how": "path"
+  },
+  {
+   "A": "Synthesizer",
+   "B": "Apple_II",
+   "right": true,
+   "before": true,
+   "reads": 5,
+   "kb": 232.267,
+   "how": "lookups"
+  }
+ ]
+}

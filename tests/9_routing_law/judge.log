@@ -1,0 +1,12 @@
+================ SEALED HALF (1,500 questions, judged once) ================
+ROUTER (law)       right 1482/1500 ( 98.8%)  reads   1.57  utility 0.9723
+ALWAYS MAP         right 1056/1500 ( 70.4%)  reads   0.00  utility 0.7040   | router better on 426, worse on 800, p = 6.8e-27  -> not beaten
+MAP WITH PATH      right 1072/1500 ( 71.5%)  reads   0.00  utility 0.7147   | router better on 426, worse on 816, p = 8.9e-29  -> not beaten
+PATH-FIRST HYBRID  right 1410/1500 ( 94.0%)  reads   1.99  utility 0.9201   | router better on 299, worse on 18, p = 8e-67  -> BEATEN
+ALWAYS TRUTH       right 1498/1500 ( 99.9%)  reads   1.60  utility 0.9827   | router better on 46, worse on 16, p = 0.00018  -> not beaten
+ALWAYS LOOK        right 1408/1500 ( 93.9%)  reads   3.12  utility 0.9074   | router better on 513, worse on 16, p = 1.7e-129  -> BEATEN
+ALWAYS FULL        right 1499/1500 ( 99.9%)  reads  19.95  utility 0.7999   | router better on 530, worse on 15, p = 1.3e-135  -> BEATEN
+  hop 1: router right 1000/1000, reads 0.95; acts SHIP_MAP 46, SHIP_PATH 0, TRUTH 954, LOOK 0, FULL 0
+  hop 2: router right 482/500, reads 2.80; acts SHIP_MAP 228, SHIP_PATH 0, TRUTH 272, LOOK 0, FULL 0
+  questions on words with no design row (the law's own generalisation): 35, right 19
+VERDICT: BEATS ALL: NOT SHOWN (not beaten: ALWAYS MAP, MAP WITH PATH, ALWAYS TRUTH)

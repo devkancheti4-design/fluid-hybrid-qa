@@ -1,0 +1,42 @@
+{
+ "verdict": "BEATS ALL: NOT SHOWN (not beaten: ALWAYS MAP, MAP WITH PATH, ALWAYS TRUTH)",
+ "policies": {
+  "ALWAYS MAP": {
+   "up": 426,
+   "down": 800,
+   "p": 6.816004328222644e-27,
+   "beats": false
+  },
+  "MAP WITH PATH": {
+   "up": 426,
+   "down": 816,
+   "p": 8.885934089516668e-29,
+   "beats": false
+  },
+  "PATH-FIRST HYBRID": {
+   "up": 299,
+   "down": 18,
+   "p": 7.951275782216461e-67,
+   "beats": true
+  },
+  "ALWAYS TRUTH": {
+   "up": 46,
+   "down": 16,
+   "p": 0.00017632711255144299,
+   "beats": false
+  },
+  "ALWAYS LOOK": {
+   "up": 513,
+   "down": 16,
+   "p": 1.6789790502405832e-129,
+   "beats": true
+  },
+  "ALWAYS FULL": {
+   "up": 530,
+   "down": 15,
+   "p": 1.2506236081121463e-135,
+   "beats": true
+  }
+ },
+ "unseen": 35
+}

@@ -1,0 +1,6 @@
+sealed Mon Dec 14 23:38:48 IST 2026, before any run
+3d4188ec1a93631aeea2b93f2a0115c62e10eabd00fdf466428f1431c188b3cf  truth_practice.py
+01a5ad7b593c1f78c4b8acbee554ef7858da03d125f9ca4d8af8300cb07d0951  full_answer.py
+40a523c3aa129fbf3921fe0cf95a74d17814e8f029590438769c61d44ec70405  exams.json
+db256b6b7a9238368638492eb6e00c8f9439d24d274fbaaaa1b97bf6d3d42f94  path_answer.json
+rules + caveat in docstring

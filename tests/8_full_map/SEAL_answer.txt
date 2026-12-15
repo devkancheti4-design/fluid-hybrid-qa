@@ -1,0 +1,8 @@
+sealed Mon Dec 14 23:29:40 IST 2026, before any run
+4ddbf962468dd7f1737448cdf7037fa81d173b6b63d4e8b81ac49ade3662d785  full_answer.py
+40a523c3aa129fbf3921fe0cf95a74d17814e8f029590438769c61d44ec70405  exams.json
+graph: ~/map_qa_test/enwik9_full_repo/.fluidgraph/graph.db c8d1eefbfb06bb2a; fluidgraph 1.0.2; weights from test 6, not re-tuned
+RESEALED Mon Dec 14 23:30:44 IST 2026: first run stopped by me at 53/2000 (too slow, ~3 h; partial log answer_slow_stopped.log). Changes: callees()/callers() -> FluidGraph's raw outof()/into() rows (same link sets, checked equal on 2 names); names with no definition skipped before g.one() (its NotFound path spends ~270 ms suggesting near names). Nothing else changed.
+01a5ad7b593c1f78c4b8acbee554ef7858da03d125f9ca4d8af8300cb07d0951  full_answer.py
+CORRECTION Mon Dec 14 23:30:53 IST 2026: the '~3 h' above was my misjudgement; by the seal timestamps the stopped run had run about 1 minute (53 questions), i.e. ~40 min for all 3,000. The reason for the change stands (speed); results logic unchanged.
+(published: scripts byte-identical to the sealed ones; home paths shortened in logs)

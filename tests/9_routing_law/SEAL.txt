@@ -1,0 +1,15 @@
+sealed Tue Dec 15 06:26:37 IST 2026, before any run (events not yet measured); rules = router.py docstring
+67c8a696841b9d85db1312e95c0006dc9fbeec9f75aca1c1201d5b9c57c04e1c  router.py
+sealed Tue Dec 15 06:35:59 IST 2026, before any run of router2.py; rules = its docstring
+a15211a1333865d73b0d394210d2c66d37fecc8cfe81c3c64008470249f7d3eb  router2.py
+RESEALED Tue Dec 15 06:36:15 IST 2026, still before any run: progress print moved inside 'if q:' (it would repeat while no question was drawn). Logic unchanged.
+0e3803836e70fb7555982351ebbd247e0d8d4577273405ea19c1e6dfb66bdcdf  router2.py
+RESEALED Tue Dec 15 06:39:25 IST 2026: first gen run stopped by me after 49 s of output + ~2 min silent (170 practice questions kept; log gen2_slow_stopped.log). Cause: my forget wrapper copied every link set on every call. Fix: return FluidGraph's cached set unless the name is in the question's forgotten links (same sets). Logic unchanged; rerun from the start, same seeds.
+b7dae7e167ae60344d8120d972a60da8420a5afcf9540c45cf4fff65ebe51461  router2.py
+CORRECTION + RESEAL Tue Dec 15 06:39:43 IST 2026, before any complete run: the hang was NOT mainly the wrapper -- only 2,732 unused subjects exist and every practice candidate used one up, kept or not, so after ~2,700 candidates gen_two drew used subjects forever. Fix: a candidate that is not kept returns its subject to the pool (fresh questions still never share a subject with kept practice or the exams); a guard stops with 'subject pool exhausted' after 200,000 empty draws. Wrapper speed-up kept. Rules unchanged.
+f0e599ff4cba05a8ffb183ed4b6fb39e90435bafd17112ff7966f3b8ad3159e7  router2.py
+
+PUBLISHED COPIES: router.py and router2.py here are redacted copies of the sealed scripts (the hashes above are of the
+originals): the authoring step (a private integer program-synthesis engine) is removed, local paths are made relative,
+and the engine's law evaluator is replaced by a 2-line int32 evaluator, checked equal on all 256 situation words for
+both laws. law.json / law2.json keep the law, its rows and the label rule only.
