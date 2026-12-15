@@ -1,0 +1,119 @@
+{
+ "res": {
+  "fused": {
+   "questions": {
+    "RELATED": {
+     "right": 100,
+     "wrong": 0,
+     "dont_know": 0,
+     "ms": 0.07262586996148457,
+     "KB": 4.242229999999999
+    },
+    "LINE": {
+     "right": 100,
+     "wrong": 0,
+     "dont_know": 0,
+     "ms": 0.07517172001826111,
+     "KB": 5.685
+    },
+    "PATH": {
+     "right": 91,
+     "wrong": 0,
+     "dont_know": 9,
+     "ms": 17.026318820080633,
+     "KB": 776.18501
+    }
+   },
+   "stages": {
+    "one_page_peak_MB": 41.69728,
+    "whole_s": 6.443778991699219,
+    "whole_bytes": 1000000000,
+    "whole_sha": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc",
+    "whole_peak_MB": 47.448064,
+    "path_load_s": 0.6195511817932129,
+    "path_peak_MB": 250.789888
+   },
+   "size_MB": 394.317824
+  },
+  "zip": {
+   "questions": {
+    "RELATED": {
+     "right": 100,
+     "wrong": 0,
+     "dont_know": 0,
+     "ms": 574.4953774400165,
+     "KB": 555241.96352
+    },
+    "LINE": {
+     "right": 100,
+     "wrong": 0,
+     "dont_know": 0,
+     "ms": 613.3149979399786,
+     "KB": 589006.11072
+    },
+    "PATH": {
+     "right": 98,
+     "wrong": 0,
+     "dont_know": 2,
+     "ms": 15.180947089957044,
+     "KB": 0.0
+    }
+   },
+   "stages": {
+    "one_page_peak_MB": 73.449472,
+    "whole_s": 1.178767204284668,
+    "whole_bytes": 1000000000,
+    "whole_sha": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc",
+    "whole_peak_MB": 75.497472,
+    "path_load_s": 8.330937147140503,
+    "path_peak_MB": 608.796672
+   },
+   "size_MB": 322.592222
+  },
+  "raw": {
+   "questions": {
+    "RELATED": {
+     "right": 100,
+     "wrong": 0,
+     "dont_know": 0,
+     "ms": 111.88437879010962,
+     "KB": 562036.736
+    },
+    "LINE": {
+     "right": 100,
+     "wrong": 0,
+     "dont_know": 0,
+     "ms": 116.83674913998402,
+     "KB": 594619.648
+    },
+    "PATH": {
+     "right": 98,
+     "wrong": 0,
+     "dont_know": 2,
+     "ms": 14.746192489965324,
+     "KB": 0.0
+    }
+   },
+   "stages": {
+    "one_page_peak_MB": 155.877376,
+    "whole_s": 0.34077906608581543,
+    "whole_bytes": 1000000000,
+    "whole_sha": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc",
+    "whole_peak_MB": 155.910144,
+    "path_load_s": 7.329674005508423,
+    "path_peak_MB": 686.948352
+   },
+   "size_MB": 1000.0
+  }
+ },
+ "nochain": [
+  [
+   "Electric chair",
+   "Summerhill Township, Pennsylvania"
+  ],
+  [
+   "Timbuktu",
+   "Juan Hernandez (author, playwright)"
+  ]
+ ]
+}

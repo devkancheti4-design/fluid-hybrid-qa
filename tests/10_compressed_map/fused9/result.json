@@ -1,0 +1,15 @@
+{
+ "questions": 243427,
+ "pieces_unpacked": 243427,
+ "avg_pieces_per_question": 1.0,
+ "avg_bytes_per_question": 4108.007739486581,
+ "avg_ms_per_question": 0.032662361993844403,
+ "secs": 7.9509007930755615,
+ "bytes_filled": 1000000000,
+ "source_bytes": 1000000000,
+ "sha256_rebuilt": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc",
+ "sha256_enwik9": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc",
+ "bit_exact": true,
+ "map_mb": 394.317824,
+ "duplicate_titles": 0
+}

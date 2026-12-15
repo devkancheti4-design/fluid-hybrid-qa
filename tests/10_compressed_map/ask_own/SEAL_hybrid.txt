@@ -1,0 +1,9 @@
+HYBRID on the same 300 questions (sealed 2026-12-15 18:23 IST, before the run). Owner: "it should get 100 percent
+with hybrid" -> "yes". Method: ask_hybrid.py docstring. Grading change, declared before the run: backward and
+any-direction chains are now graded (every hop must be a real link in the chain's direction) instead of counted as
+don't know. Predictions: RELATED 100/0; LINE 100/0; PATH >= 95 right, 0 wrong.
+ask_hybrid.py sha256 29e64c7bed391fc25cf60a71b86c036e0a1aeeddf57836ac585ec5c50c65d47d
+
+RESULT: RELATED 100 right / 0 wrong (0.76 pieces, 0.53 ms); LINE 100 / 0 (1 piece, 0.33 ms); PATH 90 right / 0 wrong /
+10 don't know (20.4 pieces, 1.27 s). P1 RELATED holds, P2 LINE holds, P3 PATH >= 95 FAILS (90), 0 wrong holds.
+The 10 don't know: forward piece search used all 3 levels (about 220 pieces) without reaching C; the 300-piece cap was never hit.

@@ -1,0 +1,10 @@
+TEST OF THE CHOSEN THIN FILE (sealed 2026-12-15 19:05 IST, before the run). Owner chose "Thin, one piece per unit,
+283.5 MB" and said "test". Method: thin_test.py docstring. The thin file alone answers.
+Predictions: RELATED 100/0, LINE 100/0, PATH 91/0/9 (same relations and search as ask_arch's FUSED arm);
+whole 1 GB bit-exact; one-page answers <= 0.1 ms; all 243,427 pages asked one by one rebuild enwik9 bit-exact.
+thin_test.py sha256 3136b36960ba9b819d3100032c217d5d94301d10d8ef288cb270f22fcd8c6559
+fused9_piece.thin sha256 51633af44566038fff2d4ce720c0c59d2fb23af59df9e50daa91ee5e552fd3a7
+
+RESULT: RELATED 100/0/0 0.06 ms; LINE 100/0/0 0.07 ms; PATH 91/0/9 16.9 ms (+0.2 s load); whole 1 GB 6.1 s bit-exact;
+all 243,427 pages by title in random order: 0.032 ms and 4.1 KB each, 7.9 s, rebuilt enwik9 bit-exact. ALL PREDICTIONS HOLD.
+RAM: 135 MB for one-page answers (titles, index, relations held in memory), 240 MB with paths.

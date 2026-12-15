@@ -1,0 +1,14 @@
+INFERENCE TEST "Is place X in country Y?" (sealed 2026-12-15 19:43 IST, test written, before practice and Opus).
+Owner: inference, like "Is Huttig, Arkansas in the United States?" -> "yes like that test it". Method: infer.py docstring.
+Note: "United States" is not a page in enwik9 (the 1 GB cut ends before it), so it cannot be asked; 108 other countries.
+Predictions on the 200 fresh questions (100 yes, 100 no):
+ P1 LAW right > wrong.   P2 LAW right - wrong >= 'e1 rule'.   P3 LAW right - wrong >= its TABLE.
+ P4 LAW right / answered >= 80%.   P5 (expectation) OPUS MEMORY right - wrong > LAW's.
+test.json sha256 e4d447e751ce5c6634c70dda793efcee1e0e896d0f40a5808ded57d69bc43cd3
+infer.py sha256 1e25d681f6d9a2029ba98eb9daab8bd56a0841be839db9f09197aa5679b0a2fb
+scan.json sha256 0b1cb73eacf99e10fb8adb50ebf8792bd9af07f0eb47e3720e4f0ffdad6a3b63
+
+RESULT: practice 4,000 (2 s); ANSWER machine-authored over 47 rows (exact on all rows), FITS.
+200 fresh: LAW 182 right / 11 wrong / 7 dk (+171, 94.3% when it answers), 0.8 ms, $0; TABLE same; e1 rule 109/3/88;
+coin 93/107; OPUS MEMORY 194/4/2 (+190, $0.18); OPUS + same text 198/1/1 (+197, $4.29, 543k tokens).
+P1 holds, P2 holds, P3 holds (tie), P4 holds, P5 holds (Opus wins).

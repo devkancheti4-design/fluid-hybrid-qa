@@ -1,0 +1,411 @@
+{
+ "questions": 50,
+ "right": 17,
+ "wrong": 25,
+ "dont_know": 8,
+ "answered": 42,
+ "avg_ms": 2.061410839924065,
+ "avg_pieces": 1.06,
+ "rows": [
+  {
+   "q": "What is the capital of Australia?",
+   "answer": "Canberra",
+   "verdict": "RIGHT",
+   "ms": 3.597124999942025,
+   "pieces": 1,
+   "path": "Australia -> line 10 'capital =[[Canberra]]|' -> Canberra"
+  },
+  {
+   "q": "What is the capital of Canada?",
+   "answer": "Ottawa",
+   "verdict": "RIGHT",
+   "ms": 3.9447910003218567,
+   "pieces": 1,
+   "path": "Canada -> line 10 'capital = [[Ottawa]] |latd=45|latm=24|latNS=N|longd=75|longm=40|longEW=W|' -> Ottawa"
+  },
+  {
+   "q": "What is the capital of Japan?",
+   "answer": "Tokyo",
+   "verdict": "RIGHT",
+   "ms": 2.984458998980699,
+   "pieces": 1,
+   "path": "Japan -> line 10 '|capital = [[Tokyo]]' -> Tokyo"
+  },
+  {
+   "q": "What is the capital of Brazil?",
+   "answer": "Bras\u00edlia",
+   "verdict": "RIGHT",
+   "ms": 2.863666999473935,
+   "pieces": 1,
+   "path": "Brazil -> line 10 '|capital = [[Bras\u00edlia]]' -> Bras\u00edlia"
+  },
+  {
+   "q": "What is the capital of Egypt?",
+   "answer": "Cairo",
+   "verdict": "RIGHT",
+   "ms": 2.252457999929902,
+   "pieces": 1,
+   "path": "Egypt -> line 10 '|capital = [[Cairo]]' -> Cairo"
+  },
+  {
+   "q": "What is the capital of Kenya?",
+   "answer": "Nairobi",
+   "verdict": "RIGHT",
+   "ms": 1.7663340004219208,
+   "pieces": 1,
+   "path": "Kenya -> line 10 'capital                  = [[Nairobi]] |' -> Nairobi"
+  },
+  {
+   "q": "What is the capital of Turkey?",
+   "answer": null,
+   "verdict": "DONT_KNOW",
+   "ms": 0.4956250013492536,
+   "pieces": 2,
+   "path": "no relation words"
+  },
+  {
+   "q": "What is the capital of Peru?",
+   "answer": "Arequipa",
+   "verdict": "WRONG",
+   "ms": 1.949750001585926,
+   "pieces": 1,
+   "path": "Peru -> line 141 'The largest cities include [[Lima]] (the capital and the economic and cultural center), [[Arequipa]], [[Trujillo]], [[Ch' -> Arequipa"
+  },
+  {
+   "q": "What is the capital of Norway?",
+   "answer": "Oslo",
+   "verdict": "RIGHT",
+   "ms": 2.0791249989997596,
+   "pieces": 1,
+   "path": "Norway -> line 10 'capital = [[Oslo]] |' -> Oslo"
+  },
+  {
+   "q": "What is the capital of Vietnam?",
+   "answer": "Hanoi",
+   "verdict": "RIGHT",
+   "ms": 2.1080409987916937,
+   "pieces": 1,
+   "path": "Vietnam -> line 9 'capital = [[Hanoi]] |latd=21|latm=2|latNS=N|longd=105|longm=51|longEW=E|' -> Hanoi"
+  },
+  {
+   "q": "What is the currency of Japan?",
+   "answer": "Treaty of San Francisco",
+   "verdict": "WRONG",
+   "ms": 2.974832999825594,
+   "pieces": 1,
+   "path": "Japan -> line 36 '|established_events = [[Meiji Restoration]]<br>[[Japanese Constitution|Current constitution]]<br>[[Treaty of San Francis' -> Treaty of San Francisco"
+  },
+  {
+   "q": "What is the currency of India?",
+   "answer": "Indian Rupee",
+   "verdict": "RIGHT",
+   "ms": 2.480540999385994,
+   "pieces": 1,
+   "path": "India -> line 37 'currency = [[Indian Rupee|Rupee]] (Rs.)<sup>1</sup> |' -> Indian Rupee"
+  },
+  {
+   "q": "What is the currency of Switzerland?",
+   "answer": "Swiss franc",
+   "verdict": "RIGHT",
+   "ms": 2.1067910001875134,
+   "pieces": 1,
+   "path": "Switzerland -> line 26 '|currency = [[Swiss franc]]|currency_code=CHF' -> Swiss franc"
+  },
+  {
+   "q": "What is the currency of Mexico?",
+   "answer": "Mexico",
+   "verdict": "WRONG",
+   "ms": 2.396916999714449,
+   "pieces": 1,
+   "path": "Currency -> line 219 '** [[Mexican peso]] - [[Mexico]]' -> Mexico"
+  },
+  {
+   "q": "What is the currency of Russia?",
+   "answer": "Ruble",
+   "verdict": "RIGHT",
+   "ms": 3.23062499955995,
+   "pieces": 1,
+   "path": "Russia -> line 37 '|currency = [[Ruble]]' -> Ruble"
+  },
+  {
+   "q": "What is the official language of Brazil?",
+   "answer": "Portuguese language",
+   "verdict": "RIGHT",
+   "ms": 3.0439170004683547,
+   "pieces": 1,
+   "path": "Brazil -> line 9 '|official_languages = [[Portuguese language|Portuguese]]' -> Portuguese language"
+  },
+  {
+   "q": "What is the official language of Iran?",
+   "answer": "Persian language",
+   "verdict": "RIGHT",
+   "ms": 2.4917909995565424,
+   "pieces": 1,
+   "path": "Iran -> line 8 '|official_languages = [[Persian language|Persian]]' -> Persian language"
+  },
+  {
+   "q": "What is the official language of Argentina?",
+   "answer": "Spanish language",
+   "verdict": "RIGHT",
+   "ms": 2.779166999971494,
+   "pieces": 1,
+   "path": "Argentina -> line 10 'official_languages = [[Spanish language|Spanish]]|' -> Spanish language"
+  },
+  {
+   "q": "Who wrote Hamlet?",
+   "answer": null,
+   "verdict": "DONT_KNOW",
+   "ms": 2.3489159993914654,
+   "pieces": 1,
+   "path": "Hamlet: no line with ['wrote']"
+  },
+  {
+   "q": "Who wrote War and Peace?",
+   "answer": null,
+   "verdict": "DONT_KNOW",
+   "ms": 0.9393749987793854,
+   "pieces": 1,
+   "path": "War and Peace: no line with ['wrote']"
+  },
+  {
+   "q": "Who wrote Pride and Prejudice?",
+   "answer": null,
+   "verdict": "DONT_KNOW",
+   "ms": 1.2898749992018566,
+   "pieces": 1,
+   "path": "Pride and Prejudice: no line with ['wrote']"
+  },
+  {
+   "q": "Who wrote Don Quixote?",
+   "answer": "suite",
+   "verdict": "WRONG",
+   "ms": 1.8388339994999114,
+   "pieces": 1,
+   "path": "Don Quixote -> line 145 '[[Georg Philipp Telemann]] wrote an orchestral [[suite]] entitled \"Burlesque Don Quixotte\".' -> suite"
+  },
+  {
+   "q": "Who wrote On the Origin of Species?",
+   "answer": "Linnean Society of London",
+   "verdict": "WRONG",
+   "ms": 2.006583999900613,
+   "pieces": 2,
+   "path": "The Origin of Species -> line 41 'Darwin pressed on, overworking, and was throwing himself into his work with his book on ''Natural Selection'' well under' -> Linnean Society of London"
+  },
+  {
+   "q": "Who wrote Nineteen Eighty-Four?",
+   "answer": "Fabian Society",
+   "verdict": "WRONG",
+   "ms": 5.141457999343402,
+   "pieces": 1,
+   "path": "Nineteen Eighty-Four -> line 20 'The original working title of ''The Last Man in Europe'' was a natural evolution of the theme of the novel itself. When ' -> Fabian Society"
+  },
+  {
+   "q": "Who wrote The Divine Comedy?",
+   "answer": "Inferno (novel)",
+   "verdict": "WRONG",
+   "ms": 2.4874160008039325,
+   "pieces": 1,
+   "path": "The Divine Comedy -> line 146 '* Authors [[Larry Niven]] and [[Jerry Pournelle]] wrote a modern sequel, ''[[Inferno (novel)|Inferno]]'', in which a boo' -> Inferno (novel)"
+  },
+  {
+   "q": "Who wrote Moby-Dick?",
+   "answer": "Chile",
+   "verdict": "WRONG",
+   "ms": 1.6940830009843921,
+   "pieces": 1,
+   "path": "Moby-Dick -> line 10 'The plot was inspired in part by the [[November 20]], [[1820]], sinking of the [[Whaleship Essex|whaleship ''Essex'']] (' -> Chile"
+  },
+  {
+   "q": "Who painted the Mona Lisa?",
+   "answer": "poplar",
+   "verdict": "WRONG",
+   "ms": 2.1210419999988517,
+   "pieces": 1,
+   "path": "Mona Lisa -> line 9 ''''''Mona Lisa''''', or '''''La Gioconda''''', is an [[oil painting]] on [[poplar|poplar wood]] by [[Leonardo da Vinci]]' -> poplar"
+  },
+  {
+   "q": "Who painted The Starry Night?",
+   "answer": "19th century",
+   "verdict": "WRONG",
+   "ms": 0.3879590003634803,
+   "pieces": 1,
+   "path": "Night -> line 18 '[[Image:Nott painting.jpg|thumb|right|250px|[[N\u00f3tt]], the Norse goddess of the night, rides her horse in this [[19th cen' -> 19th century"
+  },
+  {
+   "q": "Who composed The Magic Flute?",
+   "answer": "Wolfgang Amadeus Mozart",
+   "verdict": "RIGHT",
+   "ms": 1.1664169996947749,
+   "pieces": 1,
+   "path": "The Magic Flute -> line 0 ''''''Die Zauberfl\u00f6te''''' ([[en]]: The Magic Flute) is an [[opera]] in two acts composed by  [[Wolfgang Amadeus Mozart]]' -> Wolfgang Amadeus Mozart"
+  },
+  {
+   "q": "Who composed Swan Lake?",
+   "answer": "French language",
+   "verdict": "WRONG",
+   "ms": 0.8573340001021279,
+   "pieces": 1,
+   "path": "Swan Lake -> line 96 'The titles of the various compositions from ''Swan Lake'' are traditionally given in [[French language|French]]. The fol' -> French language"
+  },
+  {
+   "q": "Who founded Microsoft?",
+   "answer": "Albuquerque, New Mexico",
+   "verdict": "WRONG",
+   "ms": 3.6378750010044314,
+   "pieces": 1,
+   "path": "Microsoft -> line 4 '| foundation       = [[Albuquerque, New Mexico]] ([[April 4]] [[1975]])' -> Albuquerque, New Mexico"
+  },
+  {
+   "q": "Who founded Apple Computer?",
+   "answer": "Los Gatos, California",
+   "verdict": "WRONG",
+   "ms": 2.817000000504777,
+   "pieces": 1,
+   "path": "Apple Computer -> line 13 'Apple Computer was founded in [[Los Gatos, California]] on [[April 1]], [[1976]] by [[Steve Jobs]], [[Steve Wozniak]] an' -> Los Gatos, California"
+  },
+  {
+   "q": "Who founded Amazon.com?",
+   "answer": "1995",
+   "verdict": "WRONG",
+   "ms": 1.405334000082803,
+   "pieces": 1,
+   "path": "Amazon.com -> line 5 'foundation     = [[1995]]|' -> 1995"
+  },
+  {
+   "q": "Who founded the Ford Motor Company?",
+   "answer": "Henry Ford",
+   "verdict": "RIGHT",
+   "ms": 2.4341250009456417,
+   "pieces": 1,
+   "path": "Ford Motor Company -> line 15 'The '''Ford Motor Company''' (often referred to as '''Ford'''; sometimes called '''FoMoCo'''), {{NYSE|F}} is a [[multina' -> Henry Ford"
+  },
+  {
+   "q": "Who founded Sony?",
+   "answer": "May 7",
+   "verdict": "WRONG",
+   "ms": 1.307833999817376,
+   "pieces": 1,
+   "path": "Sony -> line 4 'foundation     = [[May 7]] [[1946]] (in 1958, company took on current name) |' -> May 7"
+  },
+  {
+   "q": "Who invented the telephone?",
+   "answer": null,
+   "verdict": "DONT_KNOW",
+   "ms": 0.6485829999292037,
+   "pieces": 2,
+   "path": "Invention: no line with ['telep']"
+  },
+  {
+   "q": "Who discovered penicillin?",
+   "answer": "Ernest Duchesne",
+   "verdict": "WRONG",
+   "ms": 0.8907499995984836,
+   "pieces": 1,
+   "path": "Penicillin -> line 7 'Penicillin was originally isolated from the ''[[Penicillium]] chrysogenum'' (formerly ''Penicillium notatum'') mould. Th' -> Ernest Duchesne"
+  },
+  {
+   "q": "Who developed the theory of relativity?",
+   "answer": "1911",
+   "verdict": "WRONG",
+   "ms": 0.47537499995087273,
+   "pieces": 1,
+   "path": "Theory of relativity -> line 17 'General relativity was developed by Einstein in the years [[1911]] - [[1915]].  General relativity is a geometrical theo' -> 1911"
+  },
+  {
+   "q": "Who discovered radium?",
+   "answer": "radioisotope",
+   "verdict": "WRONG",
+   "ms": 0.811709000117844,
+   "pieces": 1,
+   "path": "Radium -> line 50 'Some of the practical uses of radium are derived from its radiative properties. More recently discovered [[radioisotope]' -> radioisotope"
+  },
+  {
+   "q": "Who invented the World Wide Web?",
+   "answer": null,
+   "verdict": "DONT_KNOW",
+   "ms": 1.820874998884392,
+   "pieces": 1,
+   "path": "World Wide Web: no line with ['inven']"
+  },
+  {
+   "q": "In which country is Mount Kilimanjaro?",
+   "answer": null,
+   "verdict": "DONT_KNOW",
+   "ms": 0.6638750001002336,
+   "pieces": 1,
+   "path": "Mount Kilimanjaro: no line with ['count']"
+  },
+  {
+   "q": "In which country is the Taj Mahal?",
+   "answer": null,
+   "verdict": "DONT_KNOW",
+   "ms": 3.1523329998890404,
+   "pieces": 1,
+   "path": "Taj Mahal: no line with ['count']"
+  },
+  {
+   "q": "In which city is the Eiffel Tower?",
+   "answer": "Chrysler Building",
+   "verdict": "WRONG",
+   "ms": 1.6377500014641555,
+   "pieces": 1,
+   "path": "Eiffel Tower -> line 5 'The tower stands 300 m (986 feet) high, which is about 75 stories. Including the 24 m (72 feet) antenna, the structure i' -> Chrysler Building"
+  },
+  {
+   "q": "In which country is Machu Picchu?",
+   "answer": "Roman villa",
+   "verdict": "WRONG",
+   "ms": 1.0199580010521458,
+   "pieces": 1,
+   "path": "Machu Picchu -> line 8 'It is thought the city was built by the [[Sapa Inca]] [[Pachacuti]], starting in about 1440, and was inhabited until the' -> Roman villa"
+  },
+  {
+   "q": "On which continent is Mongolia?",
+   "answer": "empire",
+   "verdict": "WRONG",
+   "ms": 1.006665999739198,
+   "pieces": 1,
+   "path": "Mongolia -> line 58 'In the late 12th century CE, a minor warlord named Temujin, convinced that he possessed the [[Mandate of Heaven]], began' -> empire"
+  },
+  {
+   "q": "Who was the first President of the United States?",
+   "answer": "Rutherford B. Hayes",
+   "verdict": "WRONG",
+   "ms": 2.695582999876933,
+   "pieces": 1,
+   "path": "President of the United States -> line 1 '[[Image:USPresidentialSeal.jpg|thumb|250px|The [[Seal of the President of the United States|presidential seal]] was firs' -> Rutherford B. Hayes"
+  },
+  {
+   "q": "What is the largest planet in the Solar System?",
+   "answer": "nervous system",
+   "verdict": "WRONG",
+   "ms": 0.8587089996581199,
+   "pieces": 1,
+   "path": "System -> line 22 'In the natural world, one would declare that there are systems. For example, the [[solar system]] of nine planets orbiti' -> nervous system"
+  },
+  {
+   "q": "Who directed the film Jaws?",
+   "answer": "Movie camera",
+   "verdict": "WRONG",
+   "ms": 2.518874998713727,
+   "pieces": 1,
+   "path": "Film -> line 12 'With the development of [[celluloid]] film for still [[photography]], it became possible to directly capture objects in ' -> Movie camera"
+  },
+  {
+   "q": "Who is the author of The Hobbit?",
+   "answer": "eBay",
+   "verdict": "WRONG",
+   "ms": 1.8102079993695952,
+   "pieces": 1,
+   "path": "The Hobbit -> line 100 'The remarkable and enduring popularity of ''The Hobbit'' expresses itself in the collectors' market. The first printing ' -> eBay"
+  },
+  {
+   "q": "What is the largest city in Australia?",
+   "answer": "Sydney",
+   "verdict": "RIGHT",
+   "ms": 3.631874998973217,
+   "pieces": 1,
+   "path": "Australia -> line 12 'largest_city =[[Sydney]]|' -> Sydney"
+  }
+ ]
+}

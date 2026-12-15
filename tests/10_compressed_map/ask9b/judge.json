@@ -1,0 +1,466 @@
+{
+ "res": {
+  "law_right": 16,
+  "table_right": 16,
+  "old rule_right": 16,
+  "law_wrong": 29,
+  "table_wrong": 29,
+  "old rule_wrong": 23,
+  "old rule_dk": 11,
+  "law_dk": 5,
+  "table_dk": 5
+ },
+ "rows": [
+  {
+   "q": "What is the capital of Spain?",
+   "verdict": "RIGHT",
+   "answer": "Madrid",
+   "path": "Spain -> relation #4 (situation 59, level 3) -> Madrid",
+   "ms": 12.571624998599873,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "What is the capital of Germany?",
+   "verdict": "RIGHT",
+   "answer": "Berlin",
+   "path": "Germany -> relation #3 (situation 58, level 3) -> Berlin",
+   "ms": 12.33824999872013,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "What is the capital of Argentina?",
+   "verdict": "RIGHT",
+   "answer": "Buenos_Aires",
+   "path": "Argentina -> relation #4 (situation 123, level 3) -> Buenos_Aires",
+   "ms": 10.529999999562278,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "What is the capital of Thailand?",
+   "verdict": "RIGHT",
+   "answer": "Bangkok",
+   "path": "Thailand -> relation #3 (situation 58, level 3) -> Bangkok",
+   "ms": 9.903666999889538,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "What is the capital of Poland?",
+   "verdict": "RIGHT",
+   "answer": "Warsaw",
+   "path": "Poland -> relation #2 (situation 57, level 3) -> Warsaw",
+   "ms": 10.917667001194786,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "What is the capital of Chile?",
+   "verdict": "RIGHT",
+   "answer": "Santiago_Chile",
+   "path": "Chile -> relation #2 (situation 57, level 3) -> Santiago_Chile",
+   "ms": 10.19595800062234,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "What is the capital of Greece?",
+   "verdict": "WRONG",
+   "answer": "Greek_language",
+   "path": "Greece -> relation #1 (situation 8, level 2) -> Greek_language",
+   "ms": 11.549667000508634,
+   "pieces": 1,
+   "truth_in_candidates": false
+  },
+  {
+   "q": "What is the capital of Nigeria?",
+   "verdict": "RIGHT",
+   "answer": "Abuja",
+   "path": "Nigeria -> relation #2 (situation 57, level 3) -> Abuja",
+   "ms": 9.317333999206312,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "What is the currency of the United Kingdom?",
+   "verdict": "RIGHT",
+   "answer": "Pound_sterling",
+   "path": "United Kingdom -> relation #26 (situation 62, level 3) -> Pound_sterling",
+   "ms": 10.968708000291372,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "What is the currency of China?",
+   "verdict": "WRONG",
+   "answer": "People_s_Republic_of_China",
+   "path": "China -> relation #1 (situation 8, level 2) -> People_s_Republic_of_China",
+   "ms": 12.045167000906076,
+   "pieces": 1,
+   "truth_in_candidates": false
+  },
+  {
+   "q": "What is the currency of Brazil?",
+   "verdict": "WRONG",
+   "answer": "Portuguese_language",
+   "path": "Brazil -> relation #1 (situation 8, level 2) -> Portuguese_language",
+   "ms": 11.762625001210836,
+   "pieces": 1,
+   "truth_in_candidates": false
+  },
+  {
+   "q": "What is the currency of South Africa?",
+   "verdict": "WRONG",
+   "answer": "South_African_Republic",
+   "path": "South Africa -> relation #1 (situation 8, level 2) -> South_African_Republic",
+   "ms": 10.967999998683808,
+   "pieces": 1,
+   "truth_in_candidates": false
+  },
+  {
+   "q": "What is the official language of Portugal?",
+   "verdict": "WRONG",
+   "answer": "A_Portuguesa",
+   "path": "Portugal -> relation #1 (situation 72, level 3) -> A_Portuguesa",
+   "ms": 12.013915998977609,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "What is the official language of Egypt?",
+   "verdict": "WRONG",
+   "answer": "Ancient_Egypt",
+   "path": "Egypt -> relation #1 (situation 72, level 3) -> Ancient_Egypt",
+   "ms": 9.979165999538964,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "What is the official language of Austria?",
+   "verdict": "RIGHT",
+   "answer": "German_language",
+   "path": "Austria -> relation #2 (situation 121, level 3) -> German_language",
+   "ms": 9.614167000108864,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who wrote Romeo and Juliet?",
+   "verdict": "WRONG",
+   "answer": "Romeo_disambiguation",
+   "path": "Romeo and Juliet -> relation #1 (situation 8, level 2) -> Romeo_disambiguation",
+   "ms": 9.555042001011316,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who wrote Crime and Punishment?",
+   "verdict": "WRONG",
+   "answer": "Russian_language",
+   "path": "Crime and Punishment -> relation #1 (situation 0, level 2) -> Russian_language",
+   "ms": 9.371417001602822,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who wrote the Odyssey?",
+   "verdict": "WRONG",
+   "answer": "Greek_language",
+   "path": "Odyssey -> relation #1 (situation 0, level 2) -> Greek_language",
+   "ms": 10.26129099955142,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who wrote Les Mis\u00e9rables?",
+   "verdict": "WRONG",
+   "answer": "Les_Mis_rables_musical",
+   "path": "Les Mis\u00e9rables -> relation #1 (situation 8, level 2) -> Les_Mis_rables_musical",
+   "ms": 8.152332999088685,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who wrote A Tale of Two Cities?",
+   "verdict": "WRONG",
+   "answer": "Central_business_district",
+   "path": "City -> relation #1 (situation 0, level 2) -> Central_business_district",
+   "ms": 10.698457999751554,
+   "pieces": 2,
+   "truth_in_candidates": false
+  },
+  {
+   "q": "Who wrote The Catcher in the Rye?",
+   "verdict": "RIGHT",
+   "answer": "J_D_Salinger",
+   "path": "The Catcher in the Rye -> relation #1 (situation 8, level 2) -> J_D_Salinger",
+   "ms": 8.987917000922607,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who wrote Brave New World?",
+   "verdict": "WRONG",
+   "answer": "Utopian_and_dystopian_fiction",
+   "path": "Brave New World -> relation #1 (situation 8, level 2) -> Utopian_and_dystopian_fiction",
+   "ms": 10.6849579988193,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who wrote Faust?",
+   "verdict": "WRONG",
+   "answer": "Faust_band",
+   "path": "Faust -> relation #1 (situation 0, level 2) -> Faust_band",
+   "ms": 9.534291999443667,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who painted The Last Supper?",
+   "verdict": "RIGHT",
+   "answer": "Leonardo_da_Vinci",
+   "path": "The Last Supper -> relation #4 (situation 115, level 3) -> Leonardo_da_Vinci",
+   "ms": 6.923833001565072,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who painted Guernica?",
+   "verdict": "DONT_KNOW",
+   "answer": null,
+   "path": "-",
+   "ms": 0.05691700062016025,
+   "pieces": 0,
+   "truth_in_candidates": false
+  },
+  {
+   "q": "Who painted The Scream?",
+   "verdict": "WRONG",
+   "answer": "Norway",
+   "path": "The Scream -> relation #2 (situation 49, level 3) -> Norway",
+   "ms": 7.496583999454742,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who composed The Nutcracker?",
+   "verdict": "WRONG",
+   "answer": "Romantic_music",
+   "path": "The Nutcracker -> relation #7 (situation 116, level 3) -> Romantic_music",
+   "ms": 3.2296250010404037,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who composed The Marriage of Figaro?",
+   "verdict": "RIGHT",
+   "answer": "Wolfgang_Amadeus_Mozart",
+   "path": "The Marriage of Figaro -> relation #1 (situation 24, level 3) -> Wolfgang_Amadeus_Mozart",
+   "ms": 4.7381669992319075,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who composed Carmen?",
+   "verdict": "WRONG",
+   "answer": "Pablo_de_Sarasate",
+   "path": "Carmen -> relation #29 (situation 62, level 3) -> Pablo_de_Sarasate",
+   "ms": 9.597791999112815,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who founded Google?",
+   "verdict": "DONT_KNOW",
+   "answer": null,
+   "path": "-",
+   "ms": 0.05820800106448587,
+   "pieces": 0,
+   "truth_in_candidates": false
+  },
+  {
+   "q": "Who founded Intel?",
+   "verdict": "WRONG",
+   "answer": "Military_intelligence",
+   "path": "Intel -> relation #1 (situation 0, level 2) -> Military_intelligence",
+   "ms": 9.92495799982862,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who founded the Walt Disney Company?",
+   "verdict": "DONT_KNOW",
+   "answer": null,
+   "path": "Walt Disney Company",
+   "ms": 0.24966699857031927,
+   "pieces": 1,
+   "truth_in_candidates": false
+  },
+  {
+   "q": "Who founded Hewlett-Packard?",
+   "verdict": "WRONG",
+   "answer": "Palo_Alto_California",
+   "path": "Hewlett-Packard -> relation #2 (situation 57, level 3) -> Palo_Alto_California",
+   "ms": 9.068041999853449,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who founded Wikipedia?",
+   "verdict": "DONT_KNOW",
+   "answer": null,
+   "path": "WikiPedia",
+   "ms": 0.12412499927449971,
+   "pieces": 3,
+   "truth_in_candidates": false
+  },
+  {
+   "q": "Who invented the light bulb?",
+   "verdict": "WRONG",
+   "answer": "Incandescent_light_bulb",
+   "path": "Light bulb -> relation #1 (situation 0, level 2) -> Incandescent_light_bulb",
+   "ms": 2.7820420000352897,
+   "pieces": 1,
+   "truth_in_candidates": false
+  },
+  {
+   "q": "Who discovered the electron?",
+   "verdict": "WRONG",
+   "answer": "Elementary_particle",
+   "path": "Electron -> relation #1 (situation 0, level 2) -> Elementary_particle",
+   "ms": 8.862959000907722,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who invented the printing press?",
+   "verdict": "WRONG",
+   "answer": "China",
+   "path": "Printing press -> relation #2 (situation 49, level 3) -> China",
+   "ms": 9.2402909995144,
+   "pieces": 1,
+   "truth_in_candidates": false
+  },
+  {
+   "q": "Who invented the steam engine?",
+   "verdict": "RIGHT",
+   "answer": "Hero_of_Alexandria",
+   "path": "Steam engine -> relation #4 (situation 51, level 3) -> Hero_of_Alexandria",
+   "ms": 9.837166999204783,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who discovered oxygen?",
+   "verdict": "WRONG",
+   "answer": "Nonmetal",
+   "path": "Oxygen -> relation #1 (situation 0, level 2) -> Nonmetal",
+   "ms": 6.258790999709163,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "In which country is the Great Wall of China?",
+   "verdict": "RIGHT",
+   "answer": "China",
+   "path": "Great Wall of China -> relation #1 (situation 8, level 2) -> China",
+   "ms": 9.642708000683342,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "In which city is the Colosseum?",
+   "verdict": "WRONG",
+   "answer": "Latin",
+   "path": "Colosseum -> relation #1 (situation 64, level 3) -> Latin",
+   "ms": 9.41195800078276,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "In which country is Angkor Wat?",
+   "verdict": "WRONG",
+   "answer": "Angkor",
+   "path": "Angkor Wat -> relation #1 (situation 24, level 3) -> Angkor",
+   "ms": 9.983207999539445,
+   "pieces": 1,
+   "truth_in_candidates": false
+  },
+  {
+   "q": "In which country is Mount Fuji?",
+   "verdict": "RIGHT",
+   "answer": "Japan",
+   "path": "Mount Fuji -> relation #1 (situation 8, level 2) -> Japan",
+   "ms": 4.86987499971292,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "In which city is Big Ben?",
+   "verdict": "WRONG",
+   "answer": "Palace_of_Westminster",
+   "path": "Big Ben -> relation #1 (situation 72, level 3) -> Palace_of_Westminster",
+   "ms": 9.735333998833084,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "In which country is Stonehenge?",
+   "verdict": "WRONG",
+   "answer": "Neolithic",
+   "path": "Stonehenge -> relation #1 (situation 16, level 3) -> Neolithic",
+   "ms": 10.488375000932137,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who was the first man on the Moon?",
+   "verdict": "WRONG",
+   "answer": "Astronomical_unit",
+   "path": "Moon -> relation #1 (situation 8, level 2) -> Astronomical_unit",
+   "ms": 9.887624999464606,
+   "pieces": 1,
+   "truth_in_candidates": false
+  },
+  {
+   "q": "What is the largest ocean?",
+   "verdict": "RIGHT",
+   "answer": "Pacific_Ocean",
+   "path": "Ocean -> relation #3 (situation 50, level 3) -> Pacific_Ocean",
+   "ms": 8.812666999801877,
+   "pieces": 1,
+   "truth_in_candidates": true
+  },
+  {
+   "q": "Who directed the film Titanic?",
+   "verdict": "WRONG",
+   "answer": "RMS_Titanic",
+   "path": "Titanic -> relation #1 (situation 64, level 3) -> RMS_Titanic",
+   "ms": 1.930458000060753,
+   "pieces": 1,
+   "truth_in_candidates": false
+  },
+  {
+   "q": "Who founded Buddhism?",
+   "verdict": "DONT_KNOW",
+   "answer": null,
+   "path": "BuddhIsm",
+   "ms": 0.10083400047733448,
+   "pieces": 3,
+   "truth_in_candidates": false
+  },
+  {
+   "q": "What is the largest country in South America?",
+   "verdict": "WRONG",
+   "answer": "Caribbean",
+   "path": "South America -> relation #19 (situation 61, level 3) -> Caribbean",
+   "ms": 9.297292001065216,
+   "pieces": 1,
+   "truth_in_candidates": true
+  }
+ ],
+ "avg_ms": 8.290622539971082
+}

@@ -1,0 +1,2727 @@
+{
+ "stages": {
+  "one_page_peak_MB": 73.449472,
+  "whole_s": 1.178767204284668,
+  "whole_bytes": 1000000000,
+  "whole_sha": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc",
+  "whole_peak_MB": 75.497472,
+  "path_load_s": 8.330937147140503,
+  "path_peak_MB": 608.796672
+ },
+ "rows": {
+  "RELATED": [
+   {
+    "a": "Brandonville, Pennsylvania",
+    "b": "United States Census Bureau",
+    "answer": true,
+    "ms": 564.123792000828,
+    "bytes": 566231040
+   },
+   {
+    "a": "Lorenzo di Pierfrancesco de' Medici",
+    "b": "Null space",
+    "answer": false,
+    "ms": 921.5661250000267,
+    "bytes": 943718400
+   },
+   {
+    "a": "Augusta Township, Michigan",
+    "b": "Michigan",
+    "answer": true,
+    "ms": 524.4075410009827,
+    "bytes": 515899392
+   },
+   {
+    "a": "Naevius Sutorius Macro",
+    "b": "Empanda",
+    "answer": false,
+    "ms": 799.9892919997365,
+    "bytes": 809500672
+   },
+   {
+    "a": "Alfred Thayer Mahan",
+    "b": "Commander",
+    "answer": true,
+    "ms": 776.9422500005021,
+    "bytes": 775946240
+   },
+   {
+    "a": "Anderson, Burnett County, Wisconsin",
+    "b": "Bennington, New York",
+    "answer": false,
+    "ms": 552.5334579997434,
+    "bytes": 583008256
+   },
+   {
+    "a": "Moran Township, Minnesota",
+    "b": "Square mile",
+    "answer": true,
+    "ms": 528.9497500016296,
+    "bytes": 524288000
+   },
+   {
+    "a": "North Fork Village, Ohio",
+    "b": "Stake",
+    "answer": false,
+    "ms": 538.8252079992526,
+    "bytes": 553648128
+   },
+   {
+    "a": "Three great nobles",
+    "b": "Meiji Restoration",
+    "answer": true,
+    "ms": 998.6359160011489,
+    "bytes": 981467136
+   },
+   {
+    "a": "Spring Grove, Illinois",
+    "b": "Harajuku",
+    "answer": false,
+    "ms": 505.9974579999107,
+    "bytes": 490733568
+   },
+   {
+    "a": "Chiral anomaly",
+    "b": "John Stewart Bell",
+    "answer": true,
+    "ms": 994.5523749993299,
+    "bytes": 977272832
+   },
+   {
+    "a": "Regional Bus and Rail Company of Canton Ticino",
+    "b": "1523",
+    "answer": false,
+    "ms": 936.0708330004854,
+    "bytes": 977272832
+   },
+   {
+    "a": "Holland, Ohio",
+    "b": "Marriage",
+    "answer": true,
+    "ms": 556.8010419992788,
+    "bytes": 553648128
+   },
+   {
+    "a": "Ferrite",
+    "b": "Extension",
+    "answer": false,
+    "ms": 637.2572090003814,
+    "bytes": 641728512
+   },
+   {
+    "a": "Marshall Township, Michigan",
+    "b": "United States Census Bureau",
+    "answer": true,
+    "ms": 522.0512079995387,
+    "bytes": 511705088
+   },
+   {
+    "a": "Carol I of Romania",
+    "b": "United States presidential election, 1988",
+    "answer": false,
+    "ms": 796.0787499996513,
+    "bytes": 796917760
+   },
+   {
+    "a": "Heikkala Lake, Minnesota",
+    "b": "2000",
+    "answer": true,
+    "ms": 599.3990410006518,
+    "bytes": 620756992
+   },
+   {
+    "a": "Charadriidae",
+    "b": "Red Lick, Texas",
+    "answer": false,
+    "ms": 894.787166000242,
+    "bytes": 889192448
+   },
+   {
+    "a": "Hattie McDaniel",
+    "b": "Los Angeles, California",
+    "answer": true,
+    "ms": 465.36433399887756,
+    "bytes": 432013312
+   },
+   {
+    "a": "Tokeland, Washington",
+    "b": "Brabant",
+    "answer": false,
+    "ms": 568.7436249991151,
+    "bytes": 583008256
+   },
+   {
+    "a": "Krakatoa",
+    "b": "Sanskrit",
+    "answer": true,
+    "ms": 124.69975000021805,
+    "bytes": 113246208
+   },
+   {
+    "a": "212 BC",
+    "b": "Society of Composers, Authors, and Music Publishers of Canada",
+    "answer": false,
+    "ms": 378.9274999999179,
+    "bytes": 339738624
+   },
+   {
+    "a": "Boston Herald",
+    "b": "Federal Communications Commission",
+    "answer": true,
+    "ms": 28.151875001640292,
+    "bytes": 25165824
+   },
+   {
+    "a": "Nablus",
+    "b": "Substantia nigra",
+    "answer": false,
+    "ms": 854.7889579986077,
+    "bytes": 826277888
+   },
+   {
+    "a": "Atkinson, Maine",
+    "b": "Population density",
+    "answer": true,
+    "ms": 536.6680419992917,
+    "bytes": 507510784
+   },
+   {
+    "a": "Otta",
+    "b": "Sint-Niklaas",
+    "answer": false,
+    "ms": 470.48075000020617,
+    "bytes": 419430400
+   },
+   {
+    "a": "Points of sail",
+    "b": "Vector (spatial)",
+    "answer": true,
+    "ms": 929.2561250003928,
+    "bytes": 914358272
+   },
+   {
+    "a": "XML Metadata Interchange",
+    "b": "Amadeus",
+    "answer": false,
+    "ms": 589.276417000292,
+    "bytes": 599785472
+   },
+   {
+    "a": "SQLite",
+    "b": "Database transaction",
+    "answer": true,
+    "ms": 912.3499580000498,
+    "bytes": 851443712
+   },
+   {
+    "a": "Otto Jespersen",
+    "b": "Mule",
+    "answer": false,
+    "ms": 178.35999999988417,
+    "bytes": 146800640
+   },
+   {
+    "a": "Texas Revolution",
+    "b": "December 11",
+    "answer": true,
+    "ms": 290.4452089987899,
+    "bytes": 243269632
+   },
+   {
+    "a": "Underground (film)",
+    "b": "IAR 80",
+    "answer": false,
+    "ms": 801.7272910001338,
+    "bytes": 725614592
+   },
+   {
+    "a": "Selbstopfer",
+    "b": "Heinkel He 111",
+    "answer": true,
+    "ms": 701.382208000723,
+    "bytes": 658505728
+   },
+   {
+    "a": "South Atlantic League",
+    "b": "Gilda Radner",
+    "answer": false,
+    "ms": 427.35441700097,
+    "bytes": 373293056
+   },
+   {
+    "a": "USS Charleston (C-2)",
+    "b": "1890",
+    "answer": true,
+    "ms": 835.8775000015157,
+    "bytes": 780140544
+   },
+   {
+    "a": "Exeter, Maine",
+    "b": "Saumagen",
+    "answer": false,
+    "ms": 563.2031250006548,
+    "bytes": 507510784
+   },
+   {
+    "a": "Jeffersonville, New York",
+    "b": "2005",
+    "answer": true,
+    "ms": 576.7718749993946,
+    "bytes": 545259520
+   },
+   {
+    "a": "Candlemas",
+    "b": "UNIVAC 1102",
+    "answer": false,
+    "ms": 533.1456249987241,
+    "bytes": 452984832
+   },
+   {
+    "a": "QwaQwa",
+    "b": "Afrikaans",
+    "answer": true,
+    "ms": 791.3734590001695,
+    "bytes": 771751936
+   },
+   {
+    "a": "Bauerfield International Airport",
+    "b": "Albrecht von Wallenstein",
+    "answer": false,
+    "ms": 613.2122500002879,
+    "bytes": 633339904
+   },
+   {
+    "a": "40s BC",
+    "b": "Gaius Cassius Longinus",
+    "answer": true,
+    "ms": 260.4149580001831,
+    "bytes": 230686720
+   },
+   {
+    "a": "Erich H\u00fcckel",
+    "b": "Aframomum melegueta",
+    "answer": false,
+    "ms": 266.57429199985927,
+    "bytes": 243269632
+   },
+   {
+    "a": "Arbre du T\u00e9n\u00e9r\u00e9",
+    "b": "Sacred",
+    "answer": true,
+    "ms": 971.7838750002556,
+    "bytes": 952107008
+   },
+   {
+    "a": "Neutronium",
+    "b": "Jo Guest",
+    "answer": false,
+    "ms": 161.8460830013646,
+    "bytes": 142606336
+   },
+   {
+    "a": "Ocean Township, Monmouth County, New Jersey",
+    "b": "Census",
+    "answer": true,
+    "ms": 540.8239999997022,
+    "bytes": 536870912
+   },
+   {
+    "a": "The Right to Be Lazy",
+    "b": "Elkhart, Illinois",
+    "answer": false,
+    "ms": 913.5268750014802,
+    "bytes": 910163968
+   },
+   {
+    "a": "War of 1812",
+    "b": "June 18",
+    "answer": true,
+    "ms": 246.5940000001865,
+    "bytes": 222298112
+   },
+   {
+    "a": "Jacob Neusner",
+    "b": "Labyrinth seal",
+    "answer": false,
+    "ms": 122.2018329990533,
+    "bytes": 109051904
+   },
+   {
+    "a": "Combined Locks, Wisconsin",
+    "b": "Square mile",
+    "answer": true,
+    "ms": 567.1407080008066,
+    "bytes": 587202560
+   },
+   {
+    "a": "Port (computing)",
+    "b": "Scalpel",
+    "answer": false,
+    "ms": 495.7582499991986,
+    "bytes": 461373440
+   },
+   {
+    "a": "Onslow County, North Carolina",
+    "b": "Half Moon, North Carolina",
+    "answer": true,
+    "ms": 465.9855419995438,
+    "bytes": 436207616
+   },
+   {
+    "a": "Ledyard, Iowa",
+    "b": "V\u00e4nern",
+    "answer": false,
+    "ms": 529.8946249986329,
+    "bytes": 499122176
+   },
+   {
+    "a": "J\u0113kabpils District",
+    "b": "Lithuania",
+    "answer": true,
+    "ms": 754.2485419999139,
+    "bytes": 750780416
+   },
+   {
+    "a": "Empanda",
+    "b": "Robert Blake (admiral)",
+    "answer": false,
+    "ms": 463.4908749994793,
+    "bytes": 415236096
+   },
+   {
+    "a": "Hermann Hoth",
+    "b": "1948",
+    "answer": true,
+    "ms": 916.3983750004263,
+    "bytes": 884998144
+   },
+   {
+    "a": "Cascade, Wisconsin",
+    "b": "Bluescreen",
+    "answer": false,
+    "ms": 579.5573330015031,
+    "bytes": 587202560
+   },
+   {
+    "a": "Sunset",
+    "b": "Equator",
+    "answer": true,
+    "ms": 757.7763329991285,
+    "bytes": 729808896
+   },
+   {
+    "a": "Falkland Islands",
+    "b": "Colin Dexter",
+    "answer": false,
+    "ms": 76.70274999873072,
+    "bytes": 67108864
+   },
+   {
+    "a": "John MacLean",
+    "b": "British Columbia",
+    "answer": true,
+    "ms": 987.9491660012718,
+    "bytes": 931135488
+   },
+   {
+    "a": "Christopher Wren",
+    "b": "Boeing 737",
+    "answer": false,
+    "ms": 348.10012499838194,
+    "bytes": 306184192
+   },
+   {
+    "a": "Philadelphia Stars",
+    "b": "United States Football League",
+    "answer": true,
+    "ms": 939.8443329992006,
+    "bytes": 905969664
+   },
+   {
+    "a": "Tu Matauenga",
+    "b": "CONELRAD",
+    "answer": false,
+    "ms": 488.29741600093257,
+    "bytes": 440401920
+   },
+   {
+    "a": "Tobyhanna Township, Pennsylvania",
+    "b": "Marriage",
+    "answer": true,
+    "ms": 557.5317080001696,
+    "bytes": 566231040
+   },
+   {
+    "a": "IDM",
+    "b": "Menasha (town), Wisconsin",
+    "answer": false,
+    "ms": 460.8812090009451,
+    "bytes": 406847488
+   },
+   {
+    "a": "Constantine Township, Michigan",
+    "b": "2000",
+    "answer": true,
+    "ms": 532.4490830007562,
+    "bytes": 515899392
+   },
+   {
+    "a": "Libertarian survivalist",
+    "b": "Offside (rugby)",
+    "answer": false,
+    "ms": 331.56174999930954,
+    "bytes": 306184192
+   },
+   {
+    "a": "CD-ROM",
+    "b": "Personal computer",
+    "answer": true,
+    "ms": 50.90508399916871,
+    "bytes": 46137344
+   },
+   {
+    "a": "PCAA",
+    "b": "Pioneer Valley",
+    "answer": false,
+    "ms": 184.78179199883016,
+    "bytes": 163577856
+   },
+   {
+    "a": "Dannebrog, Nebraska",
+    "b": "Poverty line",
+    "answer": true,
+    "ms": 543.1829579993064,
+    "bytes": 528482304
+   },
+   {
+    "a": "Lower Oder Valley National Park",
+    "b": "Livingston Parish, Louisiana",
+    "answer": false,
+    "ms": 702.6338329997088,
+    "bytes": 713031680
+   },
+   {
+    "a": "List of colleges and universities starting with I",
+    "b": "Iran",
+    "answer": true,
+    "ms": 45.212666000225,
+    "bytes": 41943040
+   },
+   {
+    "a": "Pap smear",
+    "b": "Leopold II of Belgium",
+    "answer": false,
+    "ms": 304.39779199878103,
+    "bytes": 268435456
+   },
+   {
+    "a": "Amrish Puri",
+    "b": "2005",
+    "answer": true,
+    "ms": 881.0716249990946,
+    "bytes": 847249408
+   },
+   {
+    "a": "VISOR",
+    "b": "East Kilbride",
+    "answer": false,
+    "ms": 202.36970800033305,
+    "bytes": 180355072
+   },
+   {
+    "a": "Herdt",
+    "b": "1940",
+    "answer": true,
+    "ms": 667.5836249996792,
+    "bytes": 645922816
+   },
+   {
+    "a": "Pope Sergius III",
+    "b": "When Father Was Away on Business",
+    "answer": false,
+    "ms": 176.72924999897077,
+    "bytes": 159383552
+   },
+   {
+    "a": "Cleveland, England",
+    "b": "January 11",
+    "answer": true,
+    "ms": 606.9315420008934,
+    "bytes": 608174080
+   },
+   {
+    "a": "\u00c9tienne Baluze",
+    "b": "John Pentland Mahaffy",
+    "answer": false,
+    "ms": 611.3564589995804,
+    "bytes": 612368384
+   },
+   {
+    "a": "Germanite",
+    "b": "Sulfide",
+    "answer": true,
+    "ms": 897.6037500015082,
+    "bytes": 864026624
+   },
+   {
+    "a": "Rond\u00f4nia",
+    "b": "The Importance of Being Earnest",
+    "answer": false,
+    "ms": 845.5872919985268,
+    "bytes": 817889280
+   },
+   {
+    "a": "Goodnight Scrub National Park",
+    "b": "Brisbane",
+    "answer": true,
+    "ms": 495.1217500001803,
+    "bytes": 461373440
+   },
+   {
+    "a": "956",
+    "b": "Ram Swarup",
+    "answer": false,
+    "ms": 331.6358330012008,
+    "bytes": 289406976
+   },
+   {
+    "a": "South Gull Lake, Michigan",
+    "b": "Census-designated place",
+    "answer": true,
+    "ms": 530.3756250013976,
+    "bytes": 511705088
+   },
+   {
+    "a": "Athos",
+    "b": "The Yardbirds",
+    "answer": false,
+    "ms": 444.4137080008659,
+    "bytes": 394264576
+   },
+   {
+    "a": "Goldendale, Washington",
+    "b": "Marriage",
+    "answer": true,
+    "ms": 577.6463750007679,
+    "bytes": 583008256
+   },
+   {
+    "a": "Military of the Czech Republic",
+    "b": "United States Secretary of Homeland Security",
+    "answer": false,
+    "ms": 40.96454200043809,
+    "bytes": 37748736
+   },
+   {
+    "a": "Heritage",
+    "b": "Inheritance",
+    "answer": true,
+    "ms": 898.644584000067,
+    "bytes": 864026624
+   },
+   {
+    "a": "Dillonvale, Jefferson County, Ohio",
+    "b": "Rolling, Wisconsin",
+    "answer": false,
+    "ms": 551.8744999990304,
+    "bytes": 553648128
+   },
+   {
+    "a": "Kolob Arch",
+    "b": "Sandstone",
+    "answer": true,
+    "ms": 694.6005830013746,
+    "bytes": 671088640
+   },
+   {
+    "a": "Compatibilism and incompatibilism",
+    "b": "Pelham, New York",
+    "answer": false,
+    "ms": 764.9132499991538,
+    "bytes": 775946240
+   },
+   {
+    "a": "Falling",
+    "b": "Weight",
+    "answer": true,
+    "ms": 870.8197500000097,
+    "bytes": 834666496
+   },
+   {
+    "a": "Smithton, Pennsylvania",
+    "b": "Jane Addams",
+    "answer": false,
+    "ms": 566.3480830007757,
+    "bytes": 566231040
+   },
+   {
+    "a": "Phrenic nerve",
+    "b": "Angina",
+    "answer": true,
+    "ms": 972.2495830010303,
+    "bytes": 939524096
+   },
+   {
+    "a": "Schumann",
+    "b": "Saint Patrick's Day",
+    "answer": false,
+    "ms": 307.32179100050416,
+    "bytes": 272629760
+   },
+   {
+    "a": "Mae Hong Son Province",
+    "b": "Salween River",
+    "answer": true,
+    "ms": 845.1865829993039,
+    "bytes": 830472192
+   },
+   {
+    "a": "H\u014dnaunau-N\u0101po'opo'o, Hawai'i",
+    "b": "Ernst Johann von Biron",
+    "answer": false,
+    "ms": 505.7542909999029,
+    "bytes": 486539264
+   },
+   {
+    "a": "Grayson Perry",
+    "b": "Pottery",
+    "answer": true,
+    "ms": 944.6040829989215,
+    "bytes": 905969664
+   },
+   {
+    "a": "Lake Wildwood, California",
+    "b": "Charles Clarke",
+    "answer": false,
+    "ms": 503.6949579989596,
+    "bytes": 473956352
+   },
+   {
+    "a": "Frederick Christian, Elector of Saxony",
+    "b": "1722",
+    "answer": true,
+    "ms": 306.42304199864157,
+    "bytes": 285212672
+   },
+   {
+    "a": "Irem (company)",
+    "b": "Mr. Magoo's Christmas Carol",
+    "answer": false,
+    "ms": 1018.7347080009204,
+    "bytes": 981467136
+   }
+  ],
+  "LINE": [
+   {
+    "a": "List of Biosphere Reserves in the United Kingdom",
+    "b": "World Network of Biosphere Reserves",
+    "answer": "*[[World Network of Biosphere Reserves]]",
+    "ms": 508.59883300108777,
+    "bytes": 499122176
+   },
+   {
+    "a": "Charleston, Tennessee",
+    "b": "Square mile",
+    "answer": "According to the [[United States Census Bureau]], the city has a total area of 2.7 [[square kilometer|km&sup2;]] (1.0 [[square mile|mi&sup2;]]).  2.5 km&sup2; (1.0 mi&sup2;) of it is land and 0.2 km&sup2; (0.1 mi&sup2;) of it is water.  The total area is 5.77% water.",
+    "ms": 564.8347090009338,
+    "bytes": 570425344
+   },
+   {
+    "a": "Offenbach",
+    "b": "Rhineland-Palatinate",
+    "answer": "* The municipality and ''Verwaltungsgememeinschaft'' [[Offenbach, Rhineland-Palatinate|Offenbach]] (Queich) in the district [[Suedliche Weinstrasse|S\u00fcdliche Weinstra\u00dfe]], [[Rhineland-Palatinate]]",
+    "ms": 746.6329999988375,
+    "bytes": 721420288
+   },
+   {
+    "a": "GCUBO",
+    "b": "Spain",
+    "answer": "or \"'''G'''ranada '''G'''NU/Linux user '''G'''roup\") is a [[Spain|Spanish]] nonprofit association promoting [[free software]] in the [[Andalucia|Andalusian]] province of [[Granada]]. It is considered the official [[Linux User Group]] in the city of Granada, analogous to [[Hispalinux]] in the whole country.",
+    "ms": 782.282916999975,
+    "bytes": 750780416
+   },
+   {
+    "a": "John Owen (theologian)",
+    "b": "William Lilly",
+    "answer": "During his eight years of official Oxford life Owen showed himself a firm disciplinarian, thorough in his methods, though, as [[John Locke]] testifies, the Aristotelian traditions in education underwent no change. With [[Philip Nye]] he unmasked the popular [[astrologer]], [[William Lilly]], and in spite of his share in condemning two [[Quaker]]esses to be whipped for disturbing the peace, his rule was not intolerant. [[Anglican]] services were conducted here and there, and at Christ Church itself the Anglican chaplain remained in the college. While little encouragement was given to a spirit of free inquiry, Puritanism at Oxford was not simply an attempt to force education and culture into \"the leaden moulds of Calvinistic theology.\"  Owen, unlike many of his contemporaries, was more interested in the [[New Testament]] than in the [[Old Testament|Old]]. During his Oxford years he wrote ''Justitia Divina'' (1653), an exposition of the [[dogma]] that God cannot forgive sin without an atonement; Communion with God (1657), which has been called a \"piece of wise-drawn mysticism\"; ''Doctrine of the Saints' Perseverance'' (1654), his final attack on Arminianism; ''Vindiciae Evangelicae'', a treatise written by order of the Council of State against [[Socinianism]] as expounded by [[John Biddle]]; ''On the Mortification of Sin in Believers'' (1656), an introspective and analytic work; Schism (1657), one of the most readable of all his writings; Of Temptation (1658), an attempt to recall [[Puritanism]] to its cardinal spiritual attitude from the jarring anarchy of [[sectarianism]] and the pharisaism which had followed on popularity and threatened to destroy the early simplicity.",
+    "ms": 741.8604169997707,
+    "bytes": 742391808
+   },
+   {
+    "a": "Timeline of U.S. attack on Afghanistan in November 2001",
+    "b": "United States Marine Corps",
+    "answer": "U.S. [[United States Marine Corps|Marine]]s landed in force by [[helicopter]] at an airbase south of [[Kandahar]] and began preparing it for fixed wing aircraft. They also occupied the main road between Kandahar and Pakistan.",
+    "ms": 248.76779099940904,
+    "bytes": 230686720
+   },
+   {
+    "a": "Minority government",
+    "b": "1968",
+    "answer": "An alternative arrangement is a looser alliance of parties, exemplified with  [[Sweden]]. There the long governing Social-Democrats have governed with more or, mostly, less formal support from other parties; in the mid-[[20th century]] from Agrarians, after [[1968]] from Communists, and more recently from Greens and ex-Communists, and have thus been able to retain executive power and (in practice) legislative initiative.  This is also common in Canada where parties can rarely cooperate enough to form a coalition, but will have loose agreements. Minority governments ruled Canada from 1921 to 1930, 1957 to 1958, 1962 to 1968, 1972 to 1974, 1979 to 1980.  Most recently, in [[2004]], the [[Liberal Party of Canada|Liberals]] were elected into a minority government; it lasted to the end of [[2005]], when on [[28 November]] it lost a [[vote of no confidence]] and was dissolved the following day. However, on [[23 January]] [[2006]], Canadians elected a second straight minority government (albeit with the [[Conservative Party of Canada|Conservatives]] leading it this time around).",
+    "ms": 916.3036249992729,
+    "bytes": 901775360
+   },
+   {
+    "a": "Hannibal (village), New York",
+    "b": "Population density",
+    "answer": "As of the [[census]]{{GR|2}} of [[2000]], there are 542 people, 213 households, and 138 families residing in the village.  The [[population density]] is 183.6/km&sup2; (476.5/mi&sup2;).  There are 235 housing units at an average density of 79.6/km&sup2; (206.6/mi&sup2;).  The racial makeup of the village is 98.89% [[White (U.S. Census)|White]]), 0.55% [[African American (U.S. Census)|Black]] or [[Race (U.S. Census)|African American]], 0.37% [[Native American (U.S. Census)|Native American]], 0.00% [[Asian (U.S. Census)|Asian]], 0.00% [[Pacific Islander (U.S. Census)|Pacific Islander]], 0.00% from [[Race (U.S. Census)|other races]], and 0.18% from two or more races.  0.55% of the population are [[Hispanic (U.S. Census)|Hispanic]] or [[Latino (U.S. Census)|Latino]] of any race.",
+    "ms": 873.6877920000552,
+    "bytes": 880803840
+   },
+   {
+    "a": "East Coventry Township, Pennsylvania",
+    "b": "Marriage",
+    "answer": "There are 1,649 households out of which 32.7% have children under the age of 18 living with them, 66.5% are [[Marriage|married couples]] living together, 6.8% have a female householder with no husband present, and 24.4% are non-families. 20.4% of all households are made up of individuals and 9.2% have someone living alone who is 65 years of age or older.  The average household size is 2.64 and the average family size is 3.05.",
+    "ms": 549.6213340011309,
+    "bytes": 557842432
+   },
+   {
+    "a": "Stephenville, Texas",
+    "b": "Marriage",
+    "answer": "There are 5,906 households out of which 26.0% have children under the age of 18 living with them, 42.9% are [[Marriage|married couples]] living together, 8.1% have a female householder with no husband present, and 45.9% are non-families. 35.0% of all households are made up of individuals and 12.0% have someone living alone who is 65 years of age or older.  The average household size is 2.24 and the average family size is 2.97.",
+    "ms": 572.5639579995914,
+    "bytes": 574619648
+   },
+   {
+    "a": "Nickle Resolution",
+    "b": "1867",
+    "answer": "Shortly after the end of a year of celebrations marking the [[centenary]] of Canada's nationhood, begun with the creation of the [[Dominion of Canada]] in [[1867]], the policies enunciated in 1919 by the Nickle Resolution were reaffirmed when, in [[1968]], [[Prime Minister of Canada|Prime Minister]] [[Lester B. Pearson]]'s government published \"''Regulations respecting the acceptance and wearing by Canadians of [[Commonwealth of Nations|Commonwealth]] and foreign orders, decorations and medals''\". ",
+    "ms": 849.7433330012427,
+    "bytes": 843055104
+   },
+   {
+    "a": "Jungfraubahn",
+    "b": "February 21",
+    "answer": "Starting from approximately [[1860]] there were many different plans for a mountain railway on the [[Jungfrau]], which failed due to financial problems. In [[1894]], the industrialist [[Adolf Guyer-Zeller]] received a concession for a rack railway, which began from the railway station of the [[Wengernalpbahn]] (WAB) at [[Kleine Scheidegg]], with a long tunnel through the [[Eiger]] and [[M\u00f6nch]] up to the summit of the Jungfrau. In [[1896]] construction began.  The construction work preceded briskly. In [[1898]] the Jungfraubahn opened as far as the [[Eigergletscher]] station, at the foot of the [[Eiger]]. But it wasn't until [[February 21]], [[1912]], sixteen years after works commenced, when the tunneling crew finally broke through the glacier in Jungfraujoch. The station at Junfraujoch was inaugurated on [[August 1]], [[1912]].",
+    "ms": 830.6900830011728,
+    "bytes": 805306368
+   },
+   {
+    "a": "Military of Morocco",
+    "b": "Morocco",
+    "answer": "*[[Morocco]]",
+    "ms": 137.348332998954,
+    "bytes": 125829120
+   },
+   {
+    "a": "Connersville, Indiana",
+    "b": "Square mile",
+    "answer": "According to the [[United States Census Bureau]], the city has a total area of 21.1 [[square kilometer|km&sup2;]] (8.1 [[square mile|mi&sup2;]]).  21.1 km&sup2; (8.1 mi&sup2;) of it is land and 0.12% is water.",
+    "ms": 520.0413749989821,
+    "bytes": 490733568
+   },
+   {
+    "a": "South Cle Elum, Washington",
+    "b": "Census",
+    "answer": "As of the [[census]]{{GR|2}} of [[2000]], there are 457 people, 185 households, and 123 families residing in the town.  The [[population density]] is 420.1/km&sup2; (1,089.5/mi&sup2;).  There are 210 housing units at an average density of 193.1/km&sup2; (500.6/mi&sup2;).  The racial makeup of the town is 94.09% [[White (U.S. Census)|White]], 0.00% [[African American (U.S. Census)|African American]], 1.31% [[Native American (U.S. Census)|Native American]], 0.22% [[Asian (U.S. Census)|Asian]], 0.00% [[Pacific Islander (U.S. Census)|Pacific Islander]], 2.41% from [[Race (U.S. Census)|other races]], and 1.97% from two or more races.  4.38% of the population are [[Hispanic (U.S. Census)|Hispanic]] or [[Latino (U.S. Census)|Latino]] of any race.",
+    "ms": 573.5595829992235,
+    "bytes": 583008256
+   },
+   {
+    "a": "Homyel",
+    "b": "Chernobyl",
+    "answer": "'''Homiel''', or '''Homel''', ([[Belarusian language|Cyrillic]] '''\u0413\u043e\u0301\u043c\u0435\u043b\u044c'''; [[Russian language|Russian]]: ''\u0413\u043e\u0301\u043c\u0435\u043b\u044c'', [[transliteration]]: ''G\u00f3mel<nowiki>'</nowiki>'') is the second-largest city of [[Belarus]] and the main city of [[Homiel Province]]. It has a population of 481,000 ([[2005]] estimate). Homiel is situated in the southeastern part of the country, on the right bank of [[So\u017e]] river, close to the border to [[Ukraine]] and to [[Chernobyl]] nuclear power plant. The coordinates of the centre of Gomel are {{coor d|52.4|N|30.9|E|region:by}}.",
+    "ms": 659.398499999952,
+    "bytes": 650117120
+   },
+   {
+    "a": "Euphoria Morning",
+    "b": "1997",
+    "answer": "\"Can't Change Me\" was nominated for \"Best Male Rock Vocal Performance\" at the 2000 [[Grammy]] Awards.  \"Wave Goodbye\" was written as a tribute to [[Jeff Buckley]], who drowned in [[1997]].",
+    "ms": 827.825333999499,
+    "bytes": 805306368
+   },
+   {
+    "a": "Group cohomology",
+    "b": "Abelian group",
+    "answer": "A general paradigm in group theory is that a group ''G'' should be studied via its [[group representation]]s. A slight generalization of those representations are the ''G''-modules: a ''G''-module is an [[abelian group]] ''M'' together with a [[group action]] of ''G'' on ''M'', with every element of ''G'' acting as an automorphism of ''M''. In the sequel we will write ''G'' multiplicatively and ''M'' additively.",
+    "ms": 869.6670419994916,
+    "bytes": 855638016
+   },
+   {
+    "a": "African hip hop",
+    "b": "Senegal",
+    "answer": "In [[1985]] hip-hop reached [[Senegal]], a [[French language|French]]-speaking country in [[West Africa]]. Some of the first Senegalese rappers were M.C. Lida, M.C. Solaar, and Positive Black Soul, who mixed rap with Mbalax, a type of music that has been played in West Africa for centuries. During the late 1980s-early 1990s rap started to escalate all over Africa. Each region had a new type of style of hip-hop. Rap elements are also found in [[Kwaito]], a new genre based on [[house music]] which developed in [[South Africa]] in the 1990s.",
+    "ms": 787.3015839995787,
+    "bytes": 763363328
+   },
+   {
+    "a": "History of Croatia",
+    "b": "1868",
+    "answer": "Following [[the Revolutions of 1848 in Habsburg areas]] and the creation of the dual monarchy of [[Austria-Hungary]], Croatia lost its domestic autonomy, despite the contributions of its ban [[Josip Jela\u010di\u0107|Jela\u010di\u0107]] in quenching the Hungarian rebellion. Croatian autonomy was restored in [[1868]] with the Hungarian\u2013Croatian Settlement which wasn't particularly favorable for the Croatians.",
+    "ms": 37.8040420000616,
+    "bytes": 33554432
+   },
+   {
+    "a": "USS Indianapolis (SSN-697)",
+    "b": "Los Angeles class submarine",
+    "answer": "'''USS ''Indianapolis'' (SSN-697)''', a [[Los Angeles class submarine|''Los Angeles''-class submarine]], was the second ship of the [[United States Navy]] to be named for [[Indianapolis, Indiana]]. The contract to build her was awarded to the [[Electric Boat]] Division of [[General Dynamics]] Corporation in [[Groton, Connecticut]] on [[24 January]] [[1972]] and her keel was laid down on [[19 October]] [[1974]].  She was [[ship naming and launching|launched]] on [[30 July]] [[1977]] sponsored by Mrs. William G. Bray, and [[ship commissioning|commissioned]] on [[5 January]] [[1980]], with Commander Harry P. Salmon, Jr., in command.",
+    "ms": 927.1985839986883,
+    "bytes": 922746880
+   },
+   {
+    "a": "On-hook",
+    "b": "Telephone",
+    "answer": "# The condition that exists when a [[telephone]] or other [[user]] instrument is not in use, ''i.e.'', when idle waiting for a call. Note:  on-hook originally referred to the storage of an idle telephone receiver, ''i.e.'', separate [[earpiece]], on a switchhook. The weight of the receiver depresses the spring loaded switchhook thereby disconnecting the idle instrument from the [[telephone line]].",
+    "ms": 286.26462499960326,
+    "bytes": 255852544
+   },
+   {
+    "a": "Acadia National Park",
+    "b": "January 19",
+    "answer": "The park was created as '''Sieur de Monts National Monument''' on [[July 8]], [[1916]], administered by the [[National Park Service]]. On [[February 26]], [[1919]], it became a [[U.S. national park|national park]], with the name '''Lafayette National Park''' in honor of the [[Marquis de Lafayette]], an influential French supporter of the [[American Revolution]]. The park's name was changed to '''Acadia National Park''' on [[January 19]], [[1929]].",
+    "ms": 383.0610410004738,
+    "bytes": 348127232
+   },
+   {
+    "a": "Harveys Lake, Pennsylvania",
+    "b": "Population density",
+    "answer": "As of the [[census]]{{GR|2}} of [[2000]], there are 2,888 people, 1,185 households, and 791 families residing in the borough.  The [[population density]] is 208.4/km&sup2; (540.1/mi&sup2;).  There are 1,735 housing units at an average density of 125.2/km&sup2; (324.5/mi&sup2;).  The racial makeup of the borough is 98.10% [[White (U.S. Census)|White]], 0.14% [[African American (U.S. Census)|African American]], 0.31% [[Native American (U.S. Census)|Native American]], 0.38% [[Asian (U.S. Census)|Asian]], 0.03% [[Pacific Islander (U.S. Census)|Pacific Islander]], 0.31% from [[Race (U.S. Census)|other races]], and 0.73% from two or more races.  0.76% of the population are [[Hispanic (U.S. Census)|Hispanic]] or [[Latino (U.S. Census)|Latino]] of any race.",
+    "ms": 562.9026249989693,
+    "bytes": 562036736
+   },
+   {
+    "a": "MusicBrainz",
+    "b": "GNU General Public License",
+    "answer": "MusicBrainz's core data (artists, tracks, albums, etc) is in the [[public domain]], and additional content including moderation data is placed under the [[Open Audio License]] (which is a [[Creative Commons]] non-commercial share-and-share-alike license). The server software is covered by the [[GNU General Public License]]. However, MusicBrainz uses a binary version of the Relatable TRM server, of which the source code is proprietary. The MusicBrainz client [[software library]], ''TunePimp'', is licensed under the [[GNU Lesser General Public License]], which allows use of the code in proprietary software products.",
+    "ms": 151.4336669988552,
+    "bytes": 134217728
+   },
+   {
+    "a": "St Benet's Hall, Oxford",
+    "b": "United Kingdom",
+    "answer": "      <text xml:space=\"preserve\">'''St Benet's Hall''' is a [[Permanent Private Hall]] at the [[University of Oxford]] in the [[United Kingdom]]. It is a [[Benedictine]] establishment, which concentrates on allowing Catholic students, specifically monks, to study as undergraduates within the university.",
+    "ms": 558.5394589998032,
+    "bytes": 549453824
+   },
+   {
+    "a": "Persian people",
+    "b": "Canada",
+    "answer": "[[Canada]]:<br> &nbsp;&nbsp;  88,000 [http://www12.statcan.ca/english/census01/products/highlight/ETO/Table1.cfm?Lang=E&T=501&GV=1&GID=0]<br>",
+    "ms": 180.94050000036077,
+    "bytes": 159383552
+   },
+   {
+    "a": "Echo sounding",
+    "b": "Temperature",
+    "answer": "Most charted [[ocean]] depths use an average or standard sound speed. Where greater accuracy is required average and even seasonal standards may be applied to ocean regions. For high accuracy depths, usually restricted to special purpose or scientific surveys, a sensor may be lowered to observe the factors ([[temperature]], [[pressure]] and [[salinity]]) used to calculate [[sound speed]] and thus determine the actual sound speed in the local water column.",
+    "ms": 682.3437080001895,
+    "bytes": 666894336
+   },
+   {
+    "a": "Glottal stop",
+    "b": "Prefix",
+    "answer": "In [[Dutch language|Dutch]], the glottal stop is not phonemic, but it is inserted in multi-[[morpheme|morphemic]] words before morphemes that begin with a vowel, for example ''beamen'' (\"to endorse\"), where the glottal stop is inserted after the [[prefix]] \"be-\".",
+    "ms": 697.3809160008386,
+    "bytes": 683671552
+   },
+   {
+    "a": "Estonian language",
+    "b": "Germanic languages",
+    "answer": "Although the Estonian and [[English language]]s are of completely different origins (leaving out the highly controversial [[Nostratic]] and [[Proto-World language]] theories), one can identify many similar words in the two languages. This is primarily due to the fact that the Estonian language has borrowed nearly one third of its vocabulary from [[Germanic languages]], including about 15% of the total number of word roots in modern Estonian which were borrowed from [[Middle Low German]] (Low Saxon) during the period of [[History_of_Estonia#The_Middle_Ages|German rule]] in Estonia.",
+    "ms": 74.53287499993166,
+    "bytes": 67108864
+   },
+   {
+    "a": "The Bob Newhart Show",
+    "b": "NBC",
+    "answer": "The first was a [[comedy]] [[variety show]] which ran from [[1961]] to [[1962]] on [[NBC]].  The second, more well-known program, was a [[situation comedy]] which aired on [[CBS]] from [[1972]] through [[1978]].  Neither is to be confused with the series ''[[Newhart]]'' or ''[[Bob (television)|Bob]]'', other series starring [[Bob Newhart]].",
+    "ms": 601.5722089996416,
+    "bytes": 608174080
+   },
+   {
+    "a": "San Remo conference",
+    "b": "Balfour Declaration, 1917",
+    "answer": "The conference broadly reaffirmed the terms of the Anglo-French [[Sykes-Picot Agreement]] of [[16 May]] [[1916]] for the region's partition and the [[Balfour Declaration, 1917|Balfour Declaration]] of [[2 November]] [[1917]], under which the British government had undertaken to favour the establishment of a Jewish national home in Palestine without prejudice to the civil and religious rights of existing non-Jewish communities in Palestine, or the rights and political status enjoyed by Jews in any other country. The conference's decisions were embodied in the stillborn [[Treaty of S\u00e8vres]] (Section VII, Art 94-97). As Turkey rejected this treaty, the conference's decisions were only finally confirmed by the Council of the [[League of Nations]] on [[24 July]] [[1922]] and the 1924 [[Treaty of Lausanne]].",
+    "ms": 519.8747089998506,
+    "bytes": 457179136
+   },
+   {
+    "a": "Minot, Maine",
+    "b": "Marriage",
+    "answer": "There are 794 households out of which 41.6% have children under the age of 18 living with them, 69.6% are [[Marriage|married couples]] living together, 7.2% have a female householder with no husband present, and 18.6% are non-families. 12.2% of all households are made up of individuals and 5.3% have someone living alone who is 65 years of age or older.  The average household size is 2.82 and the average family size is 3.03.",
+    "ms": 538.2341670010646,
+    "bytes": 503316480
+   },
+   {
+    "a": "Glen Carbon, Illinois",
+    "b": "United States Census Bureau",
+    "answer": "According to the [[United States Census Bureau]], the village has a total area of 19.3 [[square kilometer|km&sup2;]] (7.5 [[square mile|mi&sup2;]]).  19.2 km&sup2; (7.4 mi&sup2;) of it is land and 0.1 km&sup2; (0.04 mi&sup2;) of it is water.  The total area is 0.54% water.",
+    "ms": 517.8731660016638,
+    "bytes": 490733568
+   },
+   {
+    "a": "Good Friday",
+    "b": "Easter",
+    "answer": "|date=Friday immediately preceding [[Easter]] Sunday",
+    "ms": 364.9787090016616,
+    "bytes": 327155712
+   },
+   {
+    "a": "Charles Carroll of Carrollton",
+    "b": "Catholicism",
+    "answer": "'''Charles Carroll of Carrollton''' ([[September 19]] [[1737]]&ndash;[[November 14]] [[1832]]) was a lawyer and politician from [[Maryland]] who was a delegate to the [[Continental Congress]] and later a [[United States]] [[United States Senate|Senator]]. He was the last surviving and only [[Catholicism|Catholic]] signer of the [[United States Declaration of Independence|Declaration of Independence]].",
+    "ms": 837.945708000916,
+    "bytes": 838860800
+   },
+   {
+    "a": "Mikhail Tarielovich Loris-Melikov",
+    "b": "Administration",
+    "answer": "Count '''Mikhail Tarielovich Loris-Melikov''' (\u0433\u0440\u0430\u0444 \u041c\u0438\u0445\u0430\u0438\u043b \u0422\u0430\u0440\u0438\u0435\u043b\u043e\u0432\u0438\u0447 \u041b\u043e\u0440\u0438\u0441-\u041c\u0435\u043b\u0438\u043a\u043e\u0432) ([[1825]]? -  [[1888]]), [[Russia]]n [[statesman]], General of the Cavalry, [[Adjutant General]] of the [[Svita]], son of an [[Armenian people|Armenia]]n merchant, was born at [[Tbilisi | Tiflis]] in 1825 or 1826, and educated in [[St Petersburg]], first in the Lazarev School of Oriental Languages, and afterwards in the Guards' Cadet Institute. He joined a [[hussar]] regiment, and four years afterwards (1847) he was sent to the [[Caucasus]], where he remained for more than twenty years, and made for himself during troublous times the reputation of a distinguished cavalry officer and an able [[administration | administrator]]. In the latter capacity, though a keen soldier, he aimed always at preparing the warlike and turbulent population committed to his charge for the transition from military to normal civil administration, and in this work his favourite instrument was the schoolmaster. ",
+    "ms": 813.9572920008504,
+    "bytes": 826277888
+   },
+   {
+    "a": "Armenian Secret Army for the Liberation of Armenia",
+    "b": "April 25",
+    "answer": "Hagop Hagopian was assassinated in his [[Athens]] home on [[April 25]], [[1988]] by a Turkish agent,(Tarakchian died of [[cancer]] in 1980) and the group fell into inactivity and internal schisms, associating more closely with the [[Kurdistan Workers Party|PKK]] {{fact}}. The ASALA was passified successfuly by a series of attacks by the [[Mill\u00ee \u0130stihbarat Te\u015fkil\u00e2t\u0131|Turkish National Intelligence Organization]] (''MIT''), some carried out by [[Abdullah \u00c7atl\u0131]], leader of the ultra-nationalist [[Grey Wolves]], which worked in cooperation with the MIT and with [[Gladio]] \"stay-behind\" NATO secret paramilitary organizations {{ref|Mondediplomatique}}.",
+    "ms": 916.4470830000937,
+    "bytes": 931135488
+   },
+   {
+    "a": "Pulp magazine",
+    "b": "Wood pulp",
+    "answer": "The name \"pulp\" comes from the cheap [[wood pulp]] paper on which such magazines were printed. Magazines printed on better paper and usually offering family-oriented content were often called \"glossies\" or \"slicks\". Pulps were the successor to the \"[[penny dreadful]]s\", \"[[dime novel]]s\", and short fiction magazines of the [[1800s|nineteenth century]]. Although many respected writers wrote for pulps, the magazines are perhaps best remembered for their fast-paced, lurid, [[sensationalism|sensational]] and [[exploitation fiction|exploitative stories]] and thrilling cover art. Modern [[comic book]]s are sometimes considered a descendent of \"hero pulps\"; pulp magazines often featured illustrated novel-length stories of heroic characters such as [[the Shadow]], [[Doc Savage]], and [[the Phantom Detective]]. However the pulps were aimed more at adult readers whereas comic books have traditionally been written for children and adolescents.",
+    "ms": 169.19379200044204,
+    "bytes": 150994944
+   },
+   {
+    "a": "Northern Crusades",
+    "b": "1227",
+    "answer": "* [[Estonians]], [[Latgalians]] and [[Livonians]] (by the [[German people|Germans]] and [[Danes]], [[1193]]&ndash;[[1227]]), ",
+    "ms": 160.47762500056706,
+    "bytes": 142606336
+   },
+   {
+    "a": "Dover, Florida",
+    "b": "United States Census Bureau",
+    "answer": "According to the [[United States Census Bureau]], the community has a total area of 6.8 [[square kilometer|km&sup2;]] (2.6 [[square mile|mi&sup2;]]).  6.8 km&sup2; (2.6 mi&sup2;) of it is land and 0.1 km&sup2; (0.04 mi&sup2;) of it is water.  The total area is 1.14% water.",
+    "ms": 522.2275420001097,
+    "bytes": 482344960
+   },
+   {
+    "a": "Giles Gilbert Scott",
+    "b": "1928",
+    "answer": "*Church of St Michael, [[Ashford, Surrey]] ([[1928]]; uncompleted)",
+    "ms": 487.628416998632,
+    "bytes": 452984832
+   },
+   {
+    "a": "Window (computing)",
+    "b": "Windows XP",
+    "answer": "[[Image:Windows XP GUI.JPG|thumb|250px|An example of a graphical user interface in [[Windows XP]], with the ''My Music'' window displayed]]",
+    "ms": 780.5395420000423,
+    "bytes": 767557632
+   },
+   {
+    "a": "Abida",
+    "b": "Arab",
+    "answer": "and apparently the chief of an [[Arab]] tribe.",
+    "ms": 419.1285409997363,
+    "bytes": 369098752
+   },
+   {
+    "a": "John Glen Wardrop",
+    "b": "Nash equilibrium",
+    "answer": "The concepts are related to the idea of [[Nash equilibrium]] in [[game theory]] developed separately. However in transportation networks, there are many players, making the analysis more difficult than in games with small numbers of players.",
+    "ms": 920.2810000006139,
+    "bytes": 889192448
+   },
+   {
+    "a": "West Frankfort, Illinois",
+    "b": "Square mile",
+    "answer": "According to the [[United States Census Bureau]], the city has a total area of 12.3 [[square kilometer|km&sup2;]] (4.8 [[square mile|mi&sup2;]]).  12.3 km&sup2; (4.8 mi&sup2;) of it is land and 0.21% is water.",
+    "ms": 514.8890419986856,
+    "bytes": 490733568
+   },
+   {
+    "a": "Sean McMullen",
+    "b": "2005",
+    "answer": "      <text xml:space=\"preserve\">[[Image:Sean McMullen 2005.JPG|thumb|200px|At the [[63rd World Science Fiction Convention]] in [[Glasgow]], August [[2005]]]]",
+    "ms": 933.2751250003639,
+    "bytes": 910163968
+   },
+   {
+    "a": "Word (disambiguation)",
+    "b": "Microsoft Word",
+    "answer": "*In computer applications,  a shortened named for [[Microsoft Word]].",
+    "ms": 238.6447919998318,
+    "bytes": 218103808
+   },
+   {
+    "a": "JOHNNIAC",
+    "b": "John von Neumann",
+    "answer": "The '''JOHNNIAC''' or '''''John''' (v. '''N'''eumann) '''I'''ntegrator and '''A'''utomatic '''C'''omputer'', an early computer built by [[RAND]], was based on the [[IAS machine|IAS]] architecture developed by [[John von Neumann]] and named in his honor. As with all computers of its era, it was a one of a kind machine that could not exchange programs with other computers (even other [[IAS machine]]s).",
+    "ms": 608.7338329998602,
+    "bytes": 603979776
+   },
+   {
+    "a": "Aurora, South Dakota",
+    "b": "Square mile",
+    "answer": "According to the [[United States Census Bureau]], the town has a total area of 1.2 [[square kilometer|km&sup2;]] (0.5 [[square mile|mi&sup2;]]).  1.2 km&sup2; (0.5 mi&sup2;) of it is land and none of the area is covered with water.",
+    "ms": 574.8128750001342,
+    "bytes": 570425344
+   },
+   {
+    "a": "Palikir",
+    "b": "Capital",
+    "answer": "      <text xml:space=\"preserve\">'''Palikir''' (population approx. 9,900) is the [[capital]] of the [[Federated States of Micronesia]]. It is located on the [[island]] of [[Pohnpei]]. Palikir is located at 6&deg;55' North, 158&deg;9' East (6.91667, 158.15). [http://earth-info.nga.mil/gns/html/cntry_files.html]",
+    "ms": 510.18020800074737,
+    "bytes": 452984832
+   },
+   {
+    "a": "Pauls Valley, Oklahoma",
+    "b": "Per capita income",
+    "answer": "The median income for a household in the city is $26,654, and the median income for a family is $32,348. Males have a median income of $27,014 versus $18,965 for females. The [[per capita income]] for the city is $15,553.  20.7% of the population and 12.9% of families are below the [[poverty line]].  Out of the total population, 23.0% of those under the age of 18 and 17.7% of those 65 and older are living below the poverty line.",
+    "ms": 573.4774579996156,
+    "bytes": 553648128
+   },
+   {
+    "a": "Bergelmir",
+    "b": "Ymir",
+    "answer": "      <text xml:space=\"preserve\">In [[Norse mythology]], '''Bergelmir''' was a son of [[Thrudgelmir]]. He and his wife were the only [[frost giant]]s to survive the deluge of Bergelmir's grandfather's ([[Ymir]]) blood. They crawled into a hollow tree trunk and survived, then founded a new race of frost giants.",
+    "ms": 467.27712500069174,
+    "bytes": 419430400
+   },
+   {
+    "a": "Sams\u00f8",
+    "b": "Ballad",
+    "answer": "On this island, [[Saxo Grammaticus]] relates that there was a legendary battle when the Swedish champion [[Hjalmar]] and his friend [[Orvar-Odd]] fought against the twelve sons of the Swedish beserker [[Arngrim]]. This battle was once famous, since it also figures in [[Faroese]] [[ballad]]s, in [[Orvar-Odd]]'s saga and in [[Hervarar saga]].",
+    "ms": 616.2678749988117,
+    "bytes": 599785472
+   },
+   {
+    "a": "867",
+    "b": "9th century",
+    "answer": "| align=\"center\" | <small>'''[[Centuries]]:'''</small> <br> [[8th century]] - '''[[9th century]]''' - [[10th century]]",
+    "ms": 263.7036249998346,
+    "bytes": 230686720
+   },
+   {
+    "a": "695",
+    "b": "670s",
+    "answer": "| align=\"center\" colspan=2 | <small>'''[[Decades]]:'''</small> <br>  [[660s]] [[670s]] [[680s]] - '''[[690s]]''' - [[700s]] [[710s]] [[720s]]",
+    "ms": 272.2758330000943,
+    "bytes": 234881024
+   },
+   {
+    "a": "Paola",
+    "b": "Venezuela",
+    "answer": "**[[Venezuela]]",
+    "ms": 763.9876249995723,
+    "bytes": 721420288
+   },
+   {
+    "a": "Bucks Fizz",
+    "b": "Cocktail",
+    "answer": "*A [[bucks fizz (cocktail)|bucks fizz]] [[cocktail]].",
+    "ms": 877.9097919996275,
+    "bytes": 834666496
+   },
+   {
+    "a": "8.3",
+    "b": "Windows 95",
+    "answer": "      <text xml:space=\"preserve\">'''8.3''' is a common shorthand for the limits on [[filename]] length imposed by the [[File Allocation Table|FAT]] [[file system]] used by [[DOS]] and versions of [[Microsoft Windows]] prior to [[Windows 95]] and [[Windows NT]] 3.5.  Similar file naming schemes have also existed on earlier [[CP/M]] and on some [[Data General]] and [[Digital Equipment Corporation]] [[minicomputer]] operating systems.",
+    "ms": 385.6677089988807,
+    "bytes": 335544320
+   },
+   {
+    "a": "Reform Party of Canada",
+    "b": "Conservative Party of Canada",
+    "answer": "The creation of the Canadian Alliance, and its eventual merger in 2003 with the [[Progressive Conservative Party of Canada|Progressive Conservative Party]] to form the new [[Conservative Party of Canada]], alienated some of the old Reform populists, leading to the creation of a new \"Reform Association of Canada\".",
+    "ms": 801.6160829993169,
+    "bytes": 788529152
+   },
+   {
+    "a": "L'extentialisme est un humanisme",
+    "b": "Existence",
+    "answer": "In his text, Sartre says that the key defining point of Existentialism is that the [[existence]] of a person comes chronologically before his or her [[essence]]. In simple terms, this means that, although that person exists, there is nothing to dictate that person's character, goals in life, and so on. Only the person themselves can define their essence:",
+    "ms": 692.4069999986386,
+    "bytes": 696254464
+   },
+   {
+    "a": "Diable Tonnere",
+    "b": "Thunder",
+    "answer": "      <text xml:space=\"preserve\">In [[Haiti]]an [[Voodoo|Vodun]], '''Diable Tonnere''' is a [[loa]] ([[deity]]) who presides over [[thunder]].",
+    "ms": 471.7657909986883,
+    "bytes": 427819008
+   },
+   {
+    "a": "Sonia Johnson",
+    "b": "Ronald Reagan",
+    "answer": "Johnson's excommunication coincided with her divorce from Rick Johnson. They were parents of four but Rick was involved in an [[affair]] with another woman and successfully asked for a [[collaborative divorce]]. In the [[U.S. presidential election, 1984|1984 elections]], she became the [[Citizens Party (United States)|U.S. Citizens Party]] national candidate for the position of [[President of the United States]]. The election was won by incumbent President [[Ronald Reagan]].",
+    "ms": 678.8607919988863,
+    "bytes": 633339904
+   },
+   {
+    "a": "Tielt-Winge",
+    "b": "Flemish Brabant",
+    "answer": "      <text xml:space=\"preserve\">'''Tielt-Winge''' is a [[municipality]] located in the [[Belgium|Belgian]] province of [[Flemish Brabant]]. The municipality comprises the towns of [[Houwaart]], [[Meensel-Kiezegem]], [[Sint-Joris-Winge]] and [[Tielt (Tielt-Winge)|Tielt]]. On [[January 1]] [[2005]] Tielt-Winge had a total population of 9,931. The total area is 44.16 [[square kilometre|km&sup2;]] which gives a [[population density]] of 224.90 inhabitants per km&sup2;.",
+    "ms": 657.0844170000782,
+    "bytes": 641728512
+   },
+   {
+    "a": "Cistercians",
+    "b": "Port-Royal",
+    "answer": "In all there are about 100 Cistercian monasteries and about 4700 monks, including lay brothers. There have always been a large number of Cistercian nuns; the first nunnery was founded at [[Tart]] in the diocese of [[Langres]], [[1125]]; at the period of their widest extension there are said to have been 900 nunneries, and the communities were very large. The [[nun]]s were devoted to contemplation and also did field-work. In [[Spain]] and France certain Cistercian [[abbess]]es had extraordinary privileges. Numerous reforms took place among the nuns. The best known of all Cistercian [[convent]]s was probably [[Port-Royal]], reformed by [[Ang\u00e9lique Arnaud]], and associated with the story of the [[Jansenism|Jansenist controversy]]. After all the troubles of the 19th century there still exist 100 Cistercian nunneries with 3000 nuns, choir and lay; of these, 15 nunneries with 900 nuns are Trappist.",
+    "ms": 334.171584001524,
+    "bytes": 293601280
+   },
+   {
+    "a": "Squid (disambiguation)",
+    "b": "Rocket Power",
+    "answer": "*the nickname for one of the characters on the ''[[Rocket Power]]'' cartoon show. ",
+    "ms": 774.7408750001341,
+    "bytes": 763363328
+   },
+   {
+    "a": "Burbank, Los Angeles County, California",
+    "b": "County",
+    "answer": "| [[County]]",
+    "ms": 501.47212500087335,
+    "bytes": 473956352
+   },
+   {
+    "a": "Mare Vaporum",
+    "b": "Latitude",
+    "answer": "![[Latitude]]",
+    "ms": 788.6548330006917,
+    "bytes": 763363328
+   },
+   {
+    "a": "Georges Perec",
+    "b": "University of Paris",
+    "answer": "He started writing reviews and essays for ''[[Nouvelle Revue Fran\u00e7aise]]'' and ''[[Les Lettres Nouvelles]]'', prominent [[literary]] [[publication]]s, while studying [[history]] and [[sociology]]  at the [[University of Paris|Sorbonne]]. In [[1958]]-59 Perec served in the army, and married Paulette Petras after being discharged. They spent one year (1960-1961) in Sfax (Tunisia), where Paulette worked as a teacher. ",
+    "ms": 302.7897909996682,
+    "bytes": 272629760
+   },
+   {
+    "a": "May Day",
+    "b": "Global",
+    "answer": "May Day is designated '''[[Labor Day|International Workers' Day]]'''. It is indeed an [[Global|international]] holiday in many countries, but not English-speaking countries such as the United States and the United Kingdom. In most of the world, except in the US, [[Labor Day]] is celebrated on the 1st of May in remembrance of the 1886 [[Haymarket Riot]]. The adoption of May Day by [[socialism|socialists]] (and later also the [[communism|communists]]) as their primary holiday cements official resistance to this holiday in the US. The US government has also attempted to create other holidays for the day of 1 May, in order to further discourage the celebration of May Day. [[Canada]], [[Australia]], and [[New Zealand]]  also celebrate [[Labour Day]] on different dates; that has to do with how the holiday originated in those countries. {{see|Loyalty Day|Law Day}}",
+    "ms": 151.76274999976158,
+    "bytes": 130023424
+   },
+   {
+    "a": "Sellafield",
+    "b": "Kraftwerk",
+    "answer": "German band [[Kraftwerk]] opened the song ''Radioactivity'' on their June [[2005]] [[live album]] ''[[Minimum-Maximum]]'' with an audio clip criticizing the Sellafield-2 reactor for radiation released into the atmosphere during typical operation and the dangers of reprocessing plutonium in regard to [[nuclear proliferation]]. However, it should be noted that that there is no reactor called \"Sellafield-2\" on the site and they may be referring to the [[Windscale]] piles or [[Calder Hall]].",
+    "ms": 818.4280409986968,
+    "bytes": 796917760
+   },
+   {
+    "a": "String",
+    "b": "Protein",
+    "answer": "* A string of [[amino acid]]s is called a [[peptide]] or [[protein]]",
+    "ms": 772.5403750009718,
+    "bytes": 734003200
+   },
+   {
+    "a": "Groupie",
+    "b": "Cameron Crowe",
+    "answer": "Perhaps the best-known work dealing with groupies is the [[2000]] [[Cameron Crowe]] movie, [[Almost Famous]].  Groupie is defined in that movie [http://www.dailyscript.com/scripts/almost_famous.html as follows:]  \"'Groupies' sleep with rock stars because they want to be near somebody famous.\"  Later, a character, looking at some groupies, says:  \"They don't even know what it is to be a fan.  You know, to truly love some silly little piece of music, or some band, so much that it hurts.\"",
+    "ms": 1042.7007079997566,
+    "bytes": 981467136
+   },
+   {
+    "a": "Remsen, Iowa",
+    "b": "Poverty line",
+    "answer": "The median income for a household in the city is $37,950, and the median income for a family is $48,250. Males have a median income of $32,841 versus $21,094 for females. The [[per capita income]] for the city is $17,465.  5.7% of the population and 3.3% of families are below the [[poverty line]].  Out of the total population, 6.3% of those under the age of 18 and 6.3% of those 65 and older are living below the poverty line.",
+    "ms": 543.8484999995126,
+    "bytes": 499122176
+   },
+   {
+    "a": "Slovenian",
+    "b": "Slovenians",
+    "answer": "* the '''[[Slovenians]]''' or '''Slovenes''', an ethnic group (Slovenian: ''Slovenci'', singular ''Slovenec'')",
+    "ms": 894.1377080009261,
+    "bytes": 851443712
+   },
+   {
+    "a": "Waterbury, Connecticut",
+    "b": "1900",
+    "answer": "|[[1900]] ",
+    "ms": 896.2930420002522,
+    "bytes": 876609536
+   },
+   {
+    "a": "Packet Switch Stream",
+    "b": "Telecommunications network",
+    "answer": "      <text xml:space=\"preserve\">In the UK, an [[X.25]]-based [[packet-switched]] [[telecommunications network|network]], provided by [[British Telecom]].",
+    "ms": 1008.4155829990777,
+    "bytes": 973078528
+   },
+   {
+    "a": "The Grave",
+    "b": "Lee Marvin",
+    "answer": "*[[Lee Marvin]], [[James Best]], [[Lee Van Cleef]], [[Strother Martin]]",
+    "ms": 690.7186250009545,
+    "bytes": 658505728
+   },
+   {
+    "a": "Longsword",
+    "b": "1854",
+    "answer": "Modern scholars often divide them into the [[German school of swordsmanship|German school]], beginning with   [[MS 3227a]] (ca. 1389, containing the system of [[Johannes Liechtenauer]]), followed by some 50 others, notably [[Hans Talhoffer]]'s illustrated manuscripts of the mid 15th century of the [[German school of swordsmanship|German school]], and the [[Italian school of swordsmanship|Italian school]], with [[Fiore dei Liberi]]'s ''[[Flos Duellatorum]]'' (1410) and [[Fillipo Vadi|Fillipo Vadi's]] ''[[De Arte Gladiatoria Dimicandi]]'' (1485). Both schools declined in the late 16th century, with the later Italian masters focusing on [[rapier]] fencing. The last known German manual to include longsword teaching was that of [[Jacob Sutor|Jakob Sutor]], published in [[1612]]. In Italy, spadone instruction lingered on in spite of the popularity of the rapier, at least into the mid-17th century (Alfieri's ''Lo Spadone'' of [[1653]]), with a late treatise of the \"two handed sword\" by one [[Giuseppe Colombani]], a dentist in [[Venice]] dating to [[1711]]. A tradition of teaching based on this may have survived into 19th and 20th century Italy [[stick fighting]], e.g. with  Giuseppe Cerri's ''Trattato teorico e pratico della scherma di bastone'' of [[1854]]. However, there can be no doubt that the heyday of the longsword was over by 1500. Only recently did publications of longswords training manuals resume, with works by [[Christian H. Tobler]] (2001, 2004) and Lindholm and Sv\u00e4rd (2003) for the German tradition and [[Guy Windsor]] (2004) for the Italian.",
+    "ms": 470.8807920014806,
+    "bytes": 415236096
+   },
+   {
+    "a": "Sanders County, Montana",
+    "b": "Census",
+    "answer": "As of the [[census]][[Geographic references#2|<sup>2</sup>]] of [[2000]], there are 10,227 people, 4,273 households, and 2,897 families residing in the county.  The [[population density]] is 1/km&sup2; (4/mi&sup2;).  There are 5,271 housing units at an average density of 1/km&sup2; (2/mi&sup2;).  The racial makeup of the county is 91.91% [[Race (U.S. census)|White]], 0.13% [[Race (U.S. census)|Black]] or [[Race (U.S. census)|African American]], 4.74% [[Race (U.S. census)|Native American]], 0.30% [[Race (U.S. census)|Asian]], 0.01% [[Race (U.S. census)|Pacific Islander]], 0.26% from [[race (U.S. census)|other races]], and 2.64% from two or more races.  1.55% of the population are [[Race (U.S. census)|Hispanic]] or [[Race (U.S. census)|Latino]] of any race.",
+    "ms": 484.53170799984946,
+    "bytes": 440401920
+   },
+   {
+    "a": "Paul de Man",
+    "b": "Yale school (deconstruction)",
+    "answer": "He completed his [[Ph.D.]] at [[Harvard]] in the late 1950s. He then taught at [[Cornell University]], [[Johns Hopkins University]], and the [[University of Zurich]], before ending up on the faculty in French and Comparative Literature at [[Yale University]], where he was considered part of the [[Yale school (deconstruction)|Yale School]] of deconstruction. At the time of his death from cancer he was [[Sterling Professor]] of the Humanities at Yale.",
+    "ms": 1038.717125000403,
+    "bytes": 973078528
+   },
+   {
+    "a": "De Stijl (album)",
+    "b": "De Stijl",
+    "answer": "\"[[De Stijl]]\" (pronounced ''duh-STILE''; Dutch pronunciation: [[International Phonetic Alphabet|IPA]] /d&#601; st&#603;il/) is the name of a Dutch art movement and means \"The Style\".  Lead singer Jack White had been an admirer of the movement for a long time, especially of [[Gerrit Rietveld]] who made [[furniture]] but also designed the [[Rietveld Schr\u00f6der House]], which Jack and Meg visited while they were on tour in [[The Netherlands]].",
+    "ms": 973.0834170004528,
+    "bytes": 939524096
+   },
+   {
+    "a": "F wave",
+    "b": "Volt",
+    "answer": "* ''amplitude'' ([[volt|&micro;V]]) - F wave height",
+    "ms": 82.02741599961882,
+    "bytes": 71303168
+   },
+   {
+    "a": "TV (disambiguation)",
+    "b": ".tv",
+    "answer": "*[[Tuvalu]] ([[ISO 3166-1 alpha-2]] [[country code]]; see [[.tv]])",
+    "ms": 222.93125000032887,
+    "bytes": 201326592
+   },
+   {
+    "a": "Penketh",
+    "b": "Tannery",
+    "answer": "Penketh was originally part of [[Prescot]] parish but became a chapelry and then a separate parish. It grew due to the crossing over the [[Mersey]] at [[Fidlers Ferry]] and the building of the [[Sankey Canal]]. The area was entirely rural and agricultural until well into the [[20th century]], though a [[tannery]] and [[shipyard]] were established in the 19th century.",
+    "ms": 1001.3107920003677,
+    "bytes": 952107008
+   },
+   {
+    "a": "Veendam",
+    "b": "Groningen (province)",
+    "answer": "  name=Veendam | province=[[Groningen (province)|Groningen]] | map=LocatieVeendam.png |",
+    "ms": 554.9053329996241,
+    "bytes": 511705088
+   },
+   {
+    "a": "F-15 Eagle",
+    "b": "Iraqi no-fly zones",
+    "answer": "They have since been deployed to support Operation Southern Watch, the patrolling of the [[Iraqi no-fly zones|No-Fly Zone]] in Southern Iraq; Operation Provide Comfort in Turkey; in support of NATO operations in Bosnia, and recent air expeditionary force deployments.",
+    "ms": 87.32108399999561,
+    "bytes": 75497472
+   },
+   {
+    "a": "Stars in Their Eyes",
+    "b": "ITV",
+    "answer": "      <text xml:space=\"preserve\">'''''Stars in Their Eyes''''' is a British television talent show in which contestants impersonate [[show business|showbiz]] stars.  It is made by [[Granada Television]] for [[ITV]]. The original format comes from Holland.",
+    "ms": 837.7650829988852,
+    "bytes": 809500672
+   },
+   {
+    "a": "Diggers (True Levellers)",
+    "b": "New Model Army",
+    "answer": "[[1649]] was a year of great social unrest in England. The Parliamentary victors of the [[English Civil War#The First English Civil War|First English Civil War]] failed to negotiate a constitutional settlement with the defeated King [[Charles I of England|Charles I]].  When members of Parliament and the [[Grandee]]s in the [[New Model Army]] were faced with Charles' perceived duplicity, they reluctantly tried and executed him.",
+    "ms": 983.7566249989322,
+    "bytes": 968884224
+   },
+   {
+    "a": "Project Coast",
+    "b": "1981",
+    "answer": "In the middle of the 1970s, South Africa became increasingly involved in Angola in operations against [[Cuba]]n and [[Angola]]n troops, backed by the [[Soviet Union]]. The South African government feared that the Cuban forces had access to battlefield chemical and biological weapons, and immediately began ramping up its own program, initially as a defensive measure and in order to research vaccines. As the years went on, however, research into offensive uses of the newly-found capability was increased. Finally, in [[1981]], then-president [[PW Botha]] ordered the South African Defence Force (SADF) to develop the technology to a point where it could be used effectively against South Africa's enemies. In response, the head of the SADF's South African Medical Service (SAMS) division, responsible for defensive CBW capabilities, hired Dr. Wouter Basson, a cardiologist, to visit a number of countries and report back on their respective CBW capabilities. He returned with the recommendation that South Africa's program be scaled up, and in 1983, Project Coast was formed, with Dr Basson at its head.",
+    "ms": 818.483417000607,
+    "bytes": 780140544
+   },
+   {
+    "a": "Phosphine",
+    "b": "Complex (chemistry)",
+    "answer": "Related to PH<sub>3</sub> is the class of compounds commonly called '''phosphines'''. These are alkyl or aryl derivatives of phosphine, just as [[amine]]s can be regarded as derivatives of [[ammonia]]. Common examples include [[triphenylphosphine]] ((C<sub>6</sub>H<sub>5</sub>)<sub>3</sub>P) and [[BINAP]], both used as phosphine [[ligand]]s in [[Complex (chemistry) |metal complexes]] such as [[Wilkinson's catalyst]]. Such phosphines are often present as co-[[catalyst]]s in reactions such as the [[Sonogashira coupling]]. Most of these phosphines, with the exception of [[triphenyl phosphine]], are made from pressurized, purified phosphine gas as described above.",
+    "ms": 939.3577080008981,
+    "bytes": 893386752
+   },
+   {
+    "a": "Grant Township, Cheboygan County, Michigan",
+    "b": "2000",
+    "answer": "      <text xml:space=\"preserve\">'''Grant Township''' is a [[civil township|township]] located in [[Cheboygan County, Michigan|Cheboygan County]] in the [[U.S. state]] of [[Michigan]].  As of the [[2000]] census, the township had a total population of 947.",
+    "ms": 529.2256669999915,
+    "bytes": 511705088
+   },
+   {
+    "a": "Honky tonk",
+    "b": "Steel guitar",
+    "answer": "In the last third of the [[20th century]] the term ''Honky Tonk'' started to sometimes be used to refer to what had previously been known as ''[[Hillbilly music]]''. More recently it has come to refer primarily to the primary sound in [[country music]], which developed among rural populations relocated to urban environments in the southern US in the late [[1800s]] and early [[1900s]].  Originally, it featured the [[guitar]], [[fiddle]], [[string bass]] and [[steel guitar]] (an importation from [[Music of Hawaii#Folk music|Hawaiian folk music]]).  The vocals were originally rough and nasal, like [[Hank Williams]], but later developed a clear and sharp sound with singers like [[George Jones]].  Lyrics tended to focus on rural life, with frequently tragic themes of lost love, adultery, loneliness and alcoholism.",
+    "ms": 705.6411250014207,
+    "bytes": 679477248
+   },
+   {
+    "a": "Decree",
+    "b": "Decree",
+    "answer": "The word [[decree]] (''d\u00e9cret'') is used as a legal term to describe the most important executive decisions from the [[President of France|President]] or [[Prime Minister of France]]. Those decisions must conform to the [[Constitution of France|Constitution]] and [[statute|statutes]] of France, and it is possible to sue for their cancellation in the [[Conseil d'\u00c9tat]].",
+    "ms": 1053.5823339996568,
+    "bytes": 994050048
+   },
+   {
+    "a": "Adrien Duport",
+    "b": "Louis XVI of France",
+    "answer": "Duport had formed with [[Antoine Pierre Joseph Marie Barnave|Barnave]] and [[Alexandre de Lameth]] a group known as the \"triumvirate,\" which was popular at first. But after the flight of King [[Louis XVI of France|Louis XVI]] to [[Varennes]], Duport tried to defend him; as member of the commission charged to question the king, he found excuses, and on [[July 14]] [[1791]] he opposed the formal accusation. Having separated himself from the [[Jacobin]]s, he joined the [[Feuillant]] party. After the Constituent Assembly, he became president of the criminal tribunal of Paris, but was arrested during the insurrection of [[10 August]], 1792. He escaped, probably with the complicity of [[Georges Danton]], returned to France after the 9th of [[Thermidor]] of the year II, left it in exile again after the republican ''[[coup d'\u00e9tat]]'' of the 18th of [[Fructidor]] of the year V, and died at [[Appenzell (town)|Appenzell]] in [[Switzerland]] in 1798.",
+    "ms": 960.9453329994722,
+    "bytes": 914358272
+   },
+   {
+    "a": "William E. Fairbairn",
+    "b": "Legion of Merit",
+    "answer": "He rose to the rank of [[lieutenant-colonel]] by the end of [[World War II]], and received the U.S. [[Legion of Merit]] at the request of [[William J. Donovan|\"Wild Bill\" Donovan]], founder of the U.S. [[Office of Strategic Services|O.S.S]].",
+    "ms": 1030.1819999986037,
+    "bytes": 994050048
+   },
+   {
+    "a": "Himalayan (cat)",
+    "b": "Cat breed",
+    "answer": "<p>The '''Himalayan''', also called colourpoint persian, is a [[cat breed|breed]] of [[cat]] with extremely long, fluffy [[fur]], and the blue eyes and the points of a [[Siamese (cat)|Siamese]]. Himalayan is the American term, while in Europe they are reffered to as colourpoint persians.",
+    "ms": 620.7148329995107,
+    "bytes": 603979776
+   },
+   {
+    "a": "Chicago Blitz",
+    "b": "United States Football League",
+    "answer": "'''Chicago Blitz''' was a professional [[American football]] team that played in the [[United States Football League]] in the mid 1980s.",
+    "ms": 944.8307090005983,
+    "bytes": 905969664
+   },
+   {
+    "a": "1733 in literature",
+    "b": "List of years in literature",
+    "answer": "      <text xml:space=\"preserve\">''See also:'' [[1732 in literature]], [[1733|other events of 1733]], [[1734 in literature]], [[list of years in literature]].",
+    "ms": 836.9798750009068,
+    "bytes": 809500672
+   },
+   {
+    "a": "Dye",
+    "b": "Mauveine",
+    "answer": "The first man-made [[organic compound|organic]] dye, [[mauveine]], was discovered by [[William Perkin|William Henry Perkin]] in [[1856]]. Many thousands of dyes have since been prepared and, because of vastly improved properties imparted upon the dyed materials, quickly replaced the traditional natural dyes. Dyes are now classified according to how they are used in the dyeing process.",
+    "ms": 57.32354099927761,
+    "bytes": 50331648
+   }
+  ],
+  "PATH": [
+   {
+    "a": "Carl Zeiss",
+    "b": "Elkhart, Illinois",
+    "answer": [
+     "Carl Zeiss",
+     "December 3",
+     "Illinois",
+     "Logan County, Illinois",
+     "Elkhart, Illinois"
+    ],
+    "ms": 16.06254199941759,
+    "bytes": 0
+   },
+   {
+    "a": "Carnival",
+    "b": "List of people by occupation",
+    "answer": [
+     "Carnival",
+     "Football (soccer)",
+     "List of football (soccer) players",
+     "List of people by occupation"
+    ],
+    "ms": 10.765499999251915,
+    "bytes": 0
+   },
+   {
+    "a": "Tairi",
+    "b": "Jet sprint boat racing",
+    "answer": [
+     "Tairi",
+     "M\u0101ori",
+     "Canoe",
+     "Boat",
+     "Jet sprint boat racing"
+    ],
+    "ms": 14.24554199911654,
+    "bytes": 0
+   },
+   {
+    "a": "Estill Springs, Tennessee",
+    "b": "Logan, West Virginia",
+    "answer": [
+     "Estill Springs, Tennessee",
+     "American Civil War",
+     "West Virginia",
+     "Logan County, West Virginia",
+     "Logan, West Virginia"
+    ],
+    "ms": 14.203500000803615,
+    "bytes": 0
+   },
+   {
+    "a": "Birkenhead",
+    "b": "Abercrombie",
+    "answer": [
+     "Birkenhead",
+     "Agriculture",
+     "Horse",
+     "Harness racing",
+     "Abercrombie"
+    ],
+    "ms": 14.514749998852494,
+    "bytes": 0
+   },
+   {
+    "a": "Timeline of United States revolutionary history (1760-1789)",
+    "b": "Horntown, Oklahoma",
+    "answer": [
+     "Timeline of United States revolutionary history (1760-1789)",
+     "June 2",
+     "1950",
+     "Wetumka, Oklahoma",
+     "Hughes County, Oklahoma",
+     "Horntown, Oklahoma"
+    ],
+    "ms": 18.35012500123412,
+    "bytes": 0
+   },
+   {
+    "a": "Windsor, South Carolina",
+    "b": "Frankish Alb",
+    "answer": [
+     "Windsor, South Carolina",
+     "Census",
+     "Germany",
+     "Bayreuth",
+     "Frankish Alb"
+    ],
+    "ms": 14.21729100002267,
+    "bytes": 0
+   },
+   {
+    "a": "List of waterfalls",
+    "b": "Jean-Michel Atlan",
+    "answer": [
+     "List of waterfalls",
+     "France",
+     "Paris",
+     "Cimeti\u00e8re du Montparnasse",
+     "Jean-Michel Atlan"
+    ],
+    "ms": 15.012583000498125,
+    "bytes": 0
+   },
+   {
+    "a": "FCO",
+    "b": "Poetry analysis",
+    "answer": [
+     "FCO",
+     "Foreign and Commonwealth Office",
+     "1968",
+     "April 14",
+     "Dictionary",
+     "Glossary",
+     "List of glossaries",
+     "List of topic lists",
+     "List of basic topic lists",
+     "List of basic literary topics",
+     "Poetry analysis"
+    ],
+    "ms": 36.14133299925015,
+    "bytes": 0
+   },
+   {
+    "a": "Marion, Ohio",
+    "b": "Grenadilla",
+    "answer": [
+     "Marion, Ohio",
+     "Gerry Mulligan",
+     "Clarinet",
+     "Grenadilla"
+    ],
+    "ms": 10.746750000180327,
+    "bytes": 0
+   },
+   {
+    "a": "Police state",
+    "b": "Typex",
+    "answer": [
+     "Police state",
+     "World War II",
+     "Enigma machine",
+     "Typex"
+    ],
+    "ms": 10.68762499926379,
+    "bytes": 0
+   },
+   {
+    "a": "Oral law",
+    "b": "Kerosene lamp",
+    "answer": [
+     "Oral law",
+     "Israel",
+     "Ancient Greece",
+     "Lamp",
+     "Kerosene lamp"
+    ],
+    "ms": 14.268958000684506,
+    "bytes": 0
+   },
+   {
+    "a": "Games started",
+    "b": "United States presidential election, 1880",
+    "answer": [
+     "Games started",
+     "Roger Clemens",
+     "2006",
+     "January 25",
+     "Virgin Islands",
+     "Politics of the U.S. Virgin Islands",
+     "United States presidential election",
+     "United States presidential election, 1880"
+    ],
+    "ms": 26.455666000401834,
+    "bytes": 0
+   },
+   {
+    "a": "Avaiki",
+    "b": "Joint product pricing",
+    "answer": [
+     "Avaiki",
+     "Cave",
+     "Ukraine",
+     "Hyperinflation",
+     "List of economics topics",
+     "Joint product pricing"
+    ],
+    "ms": 18.630374999702326,
+    "bytes": 0
+   },
+   {
+    "a": "Eusebius of Angers",
+    "b": "Grundy, Virginia",
+    "answer": [
+     "Eusebius of Angers",
+     "Reims",
+     "Virginia",
+     "Grundy, Virginia"
+    ],
+    "ms": 10.939540999970632,
+    "bytes": 0
+   },
+   {
+    "a": "Representationalism",
+    "b": "Freescale 68HC11",
+    "answer": [
+     "Representationalism",
+     "Psychology",
+     "Noam Chomsky",
+     "Compiler",
+     "GNU Compiler Collection",
+     "Freescale 68HC11"
+    ],
+    "ms": 18.50183399983507,
+    "bytes": 0
+   },
+   {
+    "a": "Sauk Village, Illinois",
+    "b": "Paul Hogan",
+    "answer": [
+     "Sauk Village, Illinois",
+     "Census",
+     "Denmark",
+     "Existentialism",
+     "Stock character",
+     "Paul Hogan"
+    ],
+    "ms": 18.274750000273343,
+    "bytes": 0
+   },
+   {
+    "a": "Nurseryfish",
+    "b": "Sepsis",
+    "answer": [
+     "Nurseryfish",
+     "Animal",
+     "Bacteria",
+     "Sepsis"
+    ],
+    "ms": 10.631040999214747,
+    "bytes": 0
+   },
+   {
+    "a": "Ancient Near East",
+    "b": "Wayne County",
+    "answer": [
+     "Ancient Near East",
+     "Greece",
+     "November 14",
+     "Huntington, West Virginia",
+     "Wayne County"
+    ],
+    "ms": 14.342959000714472,
+    "bytes": 0
+   },
+   {
+    "a": "IEEE 802.2",
+    "b": "Clarke County, Iowa",
+    "answer": [
+     "IEEE 802.2",
+     "Connectionless mode transmission",
+     "Bridge",
+     "Covered bridge",
+     "Madison County, Iowa",
+     "Clarke County, Iowa"
+    ],
+    "ms": 17.853125000328873,
+    "bytes": 0
+   },
+   {
+    "a": "USS Missouri (BB-11)",
+    "b": "The Duke (TV miniseries)",
+    "answer": [
+     "USS Missouri (BB-11)",
+     "1900",
+     "May 2",
+     "Stephen J. Cannell",
+     "The Duke (TV miniseries)"
+    ],
+    "ms": 14.453791998676024,
+    "bytes": 0
+   },
+   {
+    "a": "Rivea corymbosa",
+    "b": "Caesarea Palaestina",
+    "answer": [
+     "Rivea corymbosa",
+     "Spanish language",
+     "Literature",
+     "Procopius",
+     "Caesarea Palaestina"
+    ],
+    "ms": 14.511125000353786,
+    "bytes": 0
+   },
+   {
+    "a": "CS gas",
+    "b": "Economics",
+    "answer": [
+     "CS gas",
+     "Texas",
+     "Economics"
+    ],
+    "ms": 7.2848330000852,
+    "bytes": 0
+   },
+   {
+    "a": "General Abelardo L. Rodr\u00edguez International Airport",
+    "b": "Grendel",
+    "answer": [
+     "General Abelardo L. Rodr\u00edguez International Airport",
+     "Airport",
+     "England",
+     "Beowulf",
+     "Grendel"
+    ],
+    "ms": 14.228042000468122,
+    "bytes": 0
+   },
+   {
+    "a": "Tcl",
+    "b": "Case study",
+    "answer": [
+     "Tcl",
+     "C++",
+     "Research",
+     "Case study"
+    ],
+    "ms": 10.65333400038071,
+    "bytes": 0
+   },
+   {
+    "a": "Reeseville, Wisconsin",
+    "b": "Sououd-e-Melli",
+    "answer": [
+     "Reeseville, Wisconsin",
+     "Census",
+     "2002",
+     "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+     "List of national anthems",
+     "Sououd-e-Melli"
+    ],
+    "ms": 17.935874999238877,
+    "bytes": 0
+   },
+   {
+    "a": "The Rogue Song",
+    "b": "Edge of the Century",
+    "answer": [
+     "The Rogue Song",
+     "1930",
+     "February 18",
+     "Styx (band)",
+     "Edge of the Century"
+    ],
+    "ms": 14.601917000618414,
+    "bytes": 0
+   },
+   {
+    "a": "Lindsay Lohan",
+    "b": "Mauston, Wisconsin",
+    "answer": [
+     "Lindsay Lohan",
+     "2006",
+     "House of Keys",
+     "Douglas",
+     "Juneau County, Wisconsin",
+     "Mauston, Wisconsin"
+    ],
+    "ms": 18.654208000953076,
+    "bytes": 0
+   },
+   {
+    "a": "Los Angeles Xtreme",
+    "b": "Kupreanof, Alaska",
+    "answer": [
+     "Los Angeles Xtreme",
+     "Los Angeles, California",
+     "Alaska",
+     "Petersburg, Alaska",
+     "Wrangell-Petersburg Census Area, Alaska",
+     "Kupreanof, Alaska"
+    ],
+    "ms": 17.877207999845268,
+    "bytes": 0
+   },
+   {
+    "a": "Exmouth, Western Australia",
+    "b": "Metcalf, Illinois",
+    "answer": [
+     "Exmouth, Western Australia",
+     "Darwin, Northern Territory",
+     "2003",
+     "Illinois",
+     "Edgar County, Illinois",
+     "Metcalf, Illinois"
+    ],
+    "ms": 17.876042000352754,
+    "bytes": 0
+   },
+   {
+    "a": "Mud pot",
+    "b": "Parnell Township, Traverse County, Minnesota",
+    "answer": [
+     "Mud pot",
+     "Yellowstone National Park",
+     "Ulysses S. Grant",
+     "Grant County, Minnesota",
+     "Traverse County, Minnesota",
+     "Parnell Township, Traverse County, Minnesota"
+    ],
+    "ms": 17.98199999939243,
+    "bytes": 0
+   },
+   {
+    "a": "Rachel Corrie",
+    "b": "Juliaetta, Idaho",
+    "answer": [
+     "Rachel Corrie",
+     "Washington",
+     "Whitman County, Washington",
+     "Latah County, Idaho",
+     "Juliaetta, Idaho"
+    ],
+    "ms": 14.356790999954683,
+    "bytes": 0
+   },
+   {
+    "a": "Cassandra",
+    "b": "Gardiner (CDP), New York",
+    "answer": [
+     "Cassandra",
+     "Iliad",
+     "Paris",
+     "New York metropolitan area",
+     "Ulster County, New York",
+     "Gardiner (town), New York",
+     "Gardiner (CDP), New York"
+    ],
+    "ms": 21.592166000118596,
+    "bytes": 0
+   },
+   {
+    "a": "Piraeus",
+    "b": "1 E11 m\u00b2",
+    "answer": [
+     "Piraeus",
+     "1967",
+     "Pennsylvania",
+     "1 E11 m\u00b2"
+    ],
+    "ms": 12.922457999593462,
+    "bytes": 0
+   },
+   {
+    "a": "Kerchief",
+    "b": "Aliquippa, Pennsylvania",
+    "answer": [
+     "Kerchief",
+     "India",
+     "Petroleum",
+     "Pennsylvania",
+     "Aliquippa, Pennsylvania"
+    ],
+    "ms": 14.480792000540532,
+    "bytes": 0
+   },
+   {
+    "a": "William Lawrence Bragg",
+    "b": "Pedophilia",
+    "answer": [
+     "William Lawrence Bragg",
+     "Francis Crick",
+     "Taboo",
+     "Pedophilia"
+    ],
+    "ms": 10.912916999586741,
+    "bytes": 0
+   },
+   {
+    "a": "Cedar Point, Kansas",
+    "b": "Giambattista Vico",
+    "answer": [
+     "Cedar Point, Kansas",
+     "2000",
+     "June 23",
+     "Giambattista Vico"
+    ],
+    "ms": 10.931124999842723,
+    "bytes": 0
+   },
+   {
+    "a": "Columbus City, Iowa",
+    "b": "Tripoli, Lebanon",
+    "answer": [
+     "Columbus City, Iowa",
+     "2000",
+     "Lebanon",
+     "Tripoli, Lebanon"
+    ],
+    "ms": 10.711207998610917,
+    "bytes": 0
+   },
+   {
+    "a": "Communications in Vanuatu",
+    "b": "Hijra (South Asia)",
+    "answer": [
+     "Communications in Vanuatu",
+     "Television",
+     "Greek language",
+     "Byzantine Empire",
+     "Eunuch",
+     "Hijra (South Asia)"
+    ],
+    "ms": 20.490959001108422,
+    "bytes": 0
+   },
+   {
+    "a": "Washington Township, Michigan",
+    "b": "Holy Books of Thelema",
+    "answer": [
+     "Washington Township, Michigan",
+     "Washington Township, Gratiot County, Michigan",
+     "Marriage",
+     "God",
+     "Mysticism",
+     "Thelema",
+     "Holy Books of Thelema"
+    ],
+    "ms": 21.640417000526213,
+    "bytes": 0
+   },
+   {
+    "a": "1934 in film",
+    "b": "Hillsborough disaster",
+    "answer": [
+     "1934 in film",
+     "Bette Davis",
+     "1989",
+     "Hillsborough disaster"
+    ],
+    "ms": 11.58558300085133,
+    "bytes": 0
+   },
+   {
+    "a": "Satellite Beach, Florida",
+    "b": "Bressler-Enhaut-Oberlin, Pennsylvania",
+    "answer": [
+     "Satellite Beach, Florida",
+     "Florida",
+     "U.S. state",
+     "Harrisburg, Pennsylvania",
+     "Dauphin County, Pennsylvania",
+     "Bressler-Enhaut-Oberlin, Pennsylvania"
+    ],
+    "ms": 17.91270799913036,
+    "bytes": 0
+   },
+   {
+    "a": "KPMG",
+    "b": "Andrea Doria",
+    "answer": [
+     "KPMG",
+     "2002",
+     "November 25",
+     "Andrea Doria"
+    ],
+    "ms": 10.984374999679858,
+    "bytes": 0
+   },
+   {
+    "a": "Gussie Mueller",
+    "b": "St. Marys, Iowa",
+    "answer": [
+     "Gussie Mueller",
+     "California",
+     "Virgin Mary",
+     "Saint Mary's",
+     "St. Marys, Iowa"
+    ],
+    "ms": 14.335541000036756,
+    "bytes": 0
+   },
+   {
+    "a": "Monastery of Horezu",
+    "b": "Bindarri National Park",
+    "answer": [
+     "Monastery of Horezu",
+     "Romania",
+     "Greek language",
+     "Melbourne",
+     "Canberra",
+     "Kosciuszko National Park",
+     "Protected areas of New South Wales",
+     "Bindarri National Park"
+    ],
+    "ms": 27.66245900056674,
+    "bytes": 0
+   },
+   {
+    "a": "443 BC",
+    "b": "Arnulf of Metz",
+    "answer": [
+     "443 BC",
+     "Roman Republic",
+     "France",
+     "Carolingian",
+     "Arnulf of Metz"
+    ],
+    "ms": 14.0777500000695,
+    "bytes": 0
+   },
+   {
+    "a": "USS Indianapolis",
+    "b": "57 BC",
+    "answer": [
+     "USS Indianapolis",
+     "1980",
+     "South Korea",
+     "57 BC"
+    ],
+    "ms": 10.659125000529457,
+    "bytes": 0
+   },
+   {
+    "a": "Free Internet Lexicon and Encyclopedia",
+    "b": "Template",
+    "answer": [
+     "Free Internet Lexicon and Encyclopedia",
+     "Free software",
+     "OpenOffice.org",
+     "Template"
+    ],
+    "ms": 10.609874998408486,
+    "bytes": 0
+   },
+   {
+    "a": "Geography of the U.S. Virgin Islands",
+    "b": "Sex scandal",
+    "answer": [
+     "Geography of the U.S. Virgin Islands",
+     "Puerto Rico",
+     "2002",
+     "1963",
+     "Sex scandal"
+    ],
+    "ms": 14.708458998939022,
+    "bytes": 0
+   },
+   {
+    "a": "Maria de Lourdes Santiago",
+    "b": "Saskatoon Public School Division",
+    "answer": [
+     "Maria de Lourdes Santiago",
+     "November 2",
+     "2002",
+     "Ray Hnatyshyn",
+     "Saskatoon, Saskatchewan",
+     "Saskatoon Public School Division"
+    ],
+    "ms": 18.066708998958347,
+    "bytes": 0
+   },
+   {
+    "a": "Fremont Hills, Missouri",
+    "b": "Micrometeoroid",
+    "answer": [
+     "Fremont Hills, Missouri",
+     "2000",
+     "Earth",
+     "Planetary science",
+     "Micrometeoroid"
+    ],
+    "ms": 14.21229100014898,
+    "bytes": 0
+   },
+   {
+    "a": "European Youth Parliament",
+    "b": "Lost in the Andes",
+    "answer": [
+     "European Youth Parliament",
+     "1987",
+     "1901",
+     "Carl Barks",
+     "Lost in the Andes"
+    ],
+    "ms": 14.26158300091629,
+    "bytes": 0
+   },
+   {
+    "a": "Gene Wolfe",
+    "b": "Red-backed Shrike",
+    "answer": [
+     "Gene Wolfe",
+     "1999",
+     "Elizabeth II of the United Kingdom",
+     "Royal Standard",
+     "Shrike",
+     "Red-backed Shrike"
+    ],
+    "ms": 18.15549999992072,
+    "bytes": 0
+   },
+   {
+    "a": "USS Austin",
+    "b": "Bar (establishment)",
+    "answer": [
+     "USS Austin",
+     "Austin, Texas",
+     "Nightclub",
+     "Bar (establishment)"
+    ],
+    "ms": 10.839999999006977,
+    "bytes": 0
+   },
+   {
+    "a": "Barnes County, North Dakota",
+    "b": "Sino-British Joint Declaration",
+    "answer": [
+     "Barnes County, North Dakota",
+     "Per capita income",
+     "Hong Kong",
+     "Sino-British Joint Declaration"
+    ],
+    "ms": 11.250999999901978,
+    "bytes": 0
+   },
+   {
+    "a": "Epic of Gilgamesh",
+    "b": "Sugar substitute",
+    "answer": [
+     "Epic of Gilgamesh",
+     "Ur",
+     "Arabic language",
+     "Sugar",
+     "Sugar substitute"
+    ],
+    "ms": 14.245124999433756,
+    "bytes": 0
+   },
+   {
+    "a": "Timbuktu",
+    "b": "Juan Hernandez (author, playwright)",
+    "answer": null,
+    "ms": 6.047291000868427,
+    "bytes": 0
+   },
+   {
+    "a": "Guinea-Bissau",
+    "b": "Gram staining",
+    "answer": [
+     "Guinea-Bissau",
+     "Geography of Guinea-Bissau",
+     "Biodiversity",
+     "Bacteria",
+     "Gram staining"
+    ],
+    "ms": 14.75433399900794,
+    "bytes": 0
+   },
+   {
+    "a": "Ukrainian",
+    "b": "Otisville, Michigan",
+    "answer": [
+     "Ukrainian",
+     "Ukrainian language",
+     "1936",
+     "Michigan",
+     "List of cities, villages, and townships in Michigan",
+     "Otisville, Michigan"
+    ],
+    "ms": 18.663417000425397,
+    "bytes": 0
+   },
+   {
+    "a": "Nicolas Steno",
+    "b": "Lymphocyte",
+    "answer": [
+     "Nicolas Steno",
+     "November 26",
+     "Gold",
+     "Lymphocyte"
+    ],
+    "ms": 10.986750001393375,
+    "bytes": 0
+   },
+   {
+    "a": "Bakanambia",
+    "b": "Oryza",
+    "answer": [
+     "Bakanambia",
+     "Australia",
+     "2004",
+     "Rice",
+     "Oryza"
+    ],
+    "ms": 14.513166999677196,
+    "bytes": 0
+   },
+   {
+    "a": "Algansee Township, Michigan",
+    "b": "100 Series Shinkansen",
+    "answer": [
+     "Algansee Township, Michigan",
+     "Marriage",
+     "History of China",
+     "October 1",
+     "Shinkansen",
+     "100 Series Shinkansen"
+    ],
+    "ms": 18.629124999279156,
+    "bytes": 0
+   },
+   {
+    "a": "Central Gur languages",
+    "b": "Shoplifting",
+    "answer": [
+     "Central Gur languages",
+     "Burkina Faso",
+     "June 2",
+     "Shoplifting"
+    ],
+    "ms": 10.653082999851904,
+    "bytes": 0
+   },
+   {
+    "a": "Charles Harding Firth",
+    "b": "Breast cancer",
+    "answer": [
+     "Charles Harding Firth",
+     "Balliol College, Oxford",
+     "Patron saint",
+     "Breast cancer"
+    ],
+    "ms": 10.662083999704919,
+    "bytes": 0
+   },
+   {
+    "a": "Autocephaly",
+    "b": "Pelops",
+    "answer": [
+     "Autocephaly",
+     "Cyprus",
+     "French language",
+     "Greeks",
+     "Pelops"
+    ],
+    "ms": 14.55612500103598,
+    "bytes": 0
+   },
+   {
+    "a": "A Soldier's Story",
+    "b": "Johann Heinrich Voss",
+    "answer": [
+     "A Soldier's Story",
+     "Racism",
+     "2002",
+     "February 20",
+     "Johann Heinrich Voss"
+    ],
+    "ms": 14.71316700008174,
+    "bytes": 0
+   },
+   {
+    "a": "Yell County, Arkansas",
+    "b": "C\u00e9sar Award",
+    "answer": [
+     "Yell County, Arkansas",
+     "John Wayne",
+     "2003",
+     "Marie Trintignant",
+     "C\u00e9sar Award"
+    ],
+    "ms": 14.371749999554595,
+    "bytes": 0
+   },
+   {
+    "a": "Queensland tropical rain forests",
+    "b": "Flinders Ranges National Park",
+    "answer": [
+     "Queensland tropical rain forests",
+     "Australia",
+     "Matthew Flinders",
+     "Flinders Ranges National Park"
+    ],
+    "ms": 10.84945799993875,
+    "bytes": 0
+   },
+   {
+    "a": "Shellsburg, Iowa",
+    "b": "Parse tree",
+    "answer": [
+     "Shellsburg, Iowa",
+     "Census",
+     "Algorithm",
+     "Parsing",
+     "Parse tree"
+    ],
+    "ms": 14.277874999606865,
+    "bytes": 0
+   },
+   {
+    "a": "Tulare, South Dakota",
+    "b": "Serial communications",
+    "answer": [
+     "Tulare, South Dakota",
+     "United States Census Bureau",
+     "IBM",
+     "Modem",
+     "Serial communications"
+    ],
+    "ms": 14.376000000993372,
+    "bytes": 0
+   },
+   {
+    "a": "Empress Jito",
+    "b": "Jewel of Four Souls",
+    "answer": [
+     "Empress Jito",
+     "Japan",
+     "Manga",
+     "InuYasha",
+     "Naraku",
+     "Jewel of Four Souls"
+    ],
+    "ms": 17.610834000151954,
+    "bytes": 0
+   },
+   {
+    "a": "New Chapel Hill, Texas",
+    "b": "Otero County, New Mexico",
+    "answer": [
+     "New Chapel Hill, Texas",
+     "Marriage",
+     "Ancient Egypt",
+     "Turquoise",
+     "Otero County, New Mexico"
+    ],
+    "ms": 14.139040998998098,
+    "bytes": 0
+   },
+   {
+    "a": "Volcanic cone",
+    "b": "The Dixie Cups",
+    "answer": [
+     "Volcanic cone",
+     "Arizona",
+     "2002",
+     "Peggy Lee",
+     "Jerry Leiber and Mike Stoller",
+     "The Dixie Cups"
+    ],
+    "ms": 18.85112499985553,
+    "bytes": 0
+   },
+   {
+    "a": "Beekman, New York",
+    "b": "George Younger, 4th Viscount Younger of Leckie",
+    "answer": [
+     "Beekman, New York",
+     "1788",
+     "January 26",
+     "George Younger, 4th Viscount Younger of Leckie"
+    ],
+    "ms": 11.145833999762544,
+    "bytes": 0
+   },
+   {
+    "a": "Kleene's recursion theorem",
+    "b": "Minor prophet",
+    "answer": [
+     "Kleene's recursion theorem",
+     "Stephen Cole Kleene",
+     "1963",
+     "Bible",
+     "Book of Obadiah",
+     "Minor prophet"
+    ],
+    "ms": 18.815792000168585,
+    "bytes": 0
+   },
+   {
+    "a": "Marie Alfred Cornu",
+    "b": "Faunal stage",
+    "answer": [
+     "Marie Alfred Cornu",
+     "Light",
+     "Time",
+     "Faunal stage"
+    ],
+    "ms": 10.91616600024281,
+    "bytes": 0
+   },
+   {
+    "a": "Guided ray",
+    "b": "House of Councillors",
+    "answer": [
+     "Guided ray",
+     "Core",
+     "Education",
+     "Japan",
+     "House of Councillors"
+    ],
+    "ms": 14.974874999097665,
+    "bytes": 0
+   },
+   {
+    "a": "Armenian alphabet",
+    "b": "Amymone",
+    "answer": [
+     "Armenian alphabet",
+     "Ottoman Empire",
+     "Zeus",
+     "Poseidon",
+     "Amymone"
+    ],
+    "ms": 14.246917000491521,
+    "bytes": 0
+   },
+   {
+    "a": "Get\u00falio Vargas",
+    "b": "Upper St. Clair, Pennsylvania",
+    "answer": [
+     "Get\u00falio Vargas",
+     "1954",
+     "Pittsburgh, Pennsylvania",
+     "Allegheny County, Pennsylvania",
+     "Upper St. Clair, Pennsylvania"
+    ],
+    "ms": 14.750624999578577,
+    "bytes": 0
+   },
+   {
+    "a": "Lynndyl, Utah",
+    "b": "Tetlin, Alaska",
+    "answer": [
+     "Lynndyl, Utah",
+     "Census",
+     "2006",
+     "Alaska",
+     "Delta Junction, Alaska",
+     "Southeast Fairbanks Census Area, Alaska",
+     "Tetlin, Alaska"
+    ],
+    "ms": 22.04370900108188,
+    "bytes": 0
+   },
+   {
+    "a": "Sigmund Freud",
+    "b": "Latin American music",
+    "answer": [
+     "Sigmund Freud",
+     "1970s",
+     "Led Zeppelin",
+     "Latin American music"
+    ],
+    "ms": 11.187041000084719,
+    "bytes": 0
+   },
+   {
+    "a": "Buttermilk",
+    "b": "Mary Kay Letourneau",
+    "answer": [
+     "Buttermilk",
+     "Supermarket",
+     "1930",
+     "January 30",
+     "Mary Kay Letourneau"
+    ],
+    "ms": 14.53462499921443,
+    "bytes": 0
+   },
+   {
+    "a": "Amboise",
+    "b": "Speedy Gonzales",
+    "answer": [
+     "Amboise",
+     "2001",
+     "1937",
+     "Daffy Duck",
+     "Speedy Gonzales"
+    ],
+    "ms": 14.507166999464971,
+    "bytes": 0
+   },
+   {
+    "a": "China, Texas",
+    "b": "Highcolour",
+    "answer": [
+     "China, Texas",
+     "Square mile",
+     "Orders of magnitude (area)",
+     "Pixel",
+     "Highcolour"
+    ],
+    "ms": 14.310124999610707,
+    "bytes": 0
+   },
+   {
+    "a": "Electric chair",
+    "b": "Summerhill Township, Pennsylvania",
+    "answer": null,
+    "ms": 6.163792000734247,
+    "bytes": 0
+   },
+   {
+    "a": "Mulberry, Florida",
+    "b": "TLS",
+    "answer": [
+     "Mulberry, Florida",
+     "2004",
+     "G8",
+     "International Olympic Committee",
+     "List of IOC country codes",
+     "TLS"
+    ],
+    "ms": 18.357625000135158,
+    "bytes": 0
+   },
+   {
+    "a": "New London, Wisconsin",
+    "b": "Black Bart",
+    "answer": [
+     "New London, Wisconsin",
+     "2000",
+     "November 3",
+     "Black Bart"
+    ],
+    "ms": 10.850833999938914,
+    "bytes": 0
+   },
+   {
+    "a": "Institutional Mode of Representation",
+    "b": "Short, Oklahoma",
+    "answer": [
+     "Institutional Mode of Representation",
+     "Avant-garde",
+     "Graffiti",
+     "2004",
+     "Timothy McVeigh",
+     "Muldrow, Oklahoma",
+     "Sequoyah County, Oklahoma",
+     "Short, Oklahoma"
+    ],
+    "ms": 25.557374998243176,
+    "bytes": 0
+   },
+   {
+    "a": "Decoder",
+    "b": "Schoolly D",
+    "answer": [
+     "Decoder",
+     "Endec",
+     "UTF-8",
+     "New Jersey",
+     "Aqua Teen Hunger Force",
+     "Schoolly D"
+    ],
+    "ms": 18.592915999761317,
+    "bytes": 0
+   },
+   {
+    "a": "Buxton (disambiguation)",
+    "b": "Meridian, Oklahoma",
+    "answer": [
+     "Buxton (disambiguation)",
+     "United Kingdom",
+     "Earth",
+     "Meridian",
+     "Meridian, Oklahoma"
+    ],
+    "ms": 14.760792000743095,
+    "bytes": 0
+   },
+   {
+    "a": "Gallia",
+    "b": "\u00c9cole Centrale Paris",
+    "answer": [
+     "Gallia",
+     "Asteroid",
+     "2002",
+     "1959",
+     "Boris Vian",
+     "\u00c9cole Centrale Paris"
+    ],
+    "ms": 19.92195800085028,
+    "bytes": 0
+   },
+   {
+    "a": "Wagtail",
+    "b": "Natural gas",
+    "answer": [
+     "Wagtail",
+     "Australia",
+     "United Kingdom",
+     "Natural gas"
+    ],
+    "ms": 10.861041999305598,
+    "bytes": 0
+   },
+   {
+    "a": "Lake City, South Carolina",
+    "b": "Nankai University",
+    "answer": [
+     "Lake City, South Carolina",
+     "Square mile",
+     "Orders of magnitude (area)",
+     "Tianjin",
+     "Nankai University"
+    ],
+    "ms": 14.455292001002817,
+    "bytes": 0
+   },
+   {
+    "a": "Statcoulomb",
+    "b": "Cornetto",
+    "answer": [
+     "Statcoulomb",
+     "Electromagnetism",
+     "Frequency",
+     "Tempo",
+     "Italian musical terms",
+     "Cornetto"
+    ],
+    "ms": 18.20120800039149,
+    "bytes": 0
+   },
+   {
+    "a": "Prut River",
+    "b": "Plan 9 from Outer Space",
+    "answer": [
+     "Prut River",
+     "Ukrainian language",
+     "1930s",
+     "Bela Lugosi",
+     "Plan 9 from Outer Space"
+    ],
+    "ms": 14.430499999434687,
+    "bytes": 0
+   },
+   {
+    "a": "No Rest for the Wicked (Ozzy)",
+    "b": "R\u00e5de",
+    "answer": [
+     "No Rest for the Wicked (Ozzy)",
+     "August 22",
+     "Norway",
+     "\u00d8stfold",
+     "R\u00e5de"
+    ],
+    "ms": 14.37274999989313,
+    "bytes": 0
+   },
+   {
+    "a": "Cato the Elder",
+    "b": "Barada, Nebraska",
+    "answer": [
+     "Cato the Elder",
+     "Athens",
+     "1967",
+     "Nebraska",
+     "List of counties in Nebraska",
+     "Richardson County, Nebraska",
+     "Barada, Nebraska"
+    ],
+    "ms": 21.70079099960276,
+    "bytes": 0
+   },
+   {
+    "a": "Beetlejuice",
+    "b": "Boromir",
+    "answer": [
+     "Beetlejuice",
+     "1952",
+     "September 22",
+     "Frodo Baggins",
+     "Boromir"
+    ],
+    "ms": 14.729417000125977,
+    "bytes": 0
+   },
+   {
+    "a": "Lynn Crosbie",
+    "b": "Heflin, Louisiana",
+    "answer": [
+     "Lynn Crosbie",
+     "Canada",
+     "Louisiana",
+     "List of parishes of Louisiana",
+     "Webster Parish, Louisiana",
+     "Heflin, Louisiana"
+    ],
+    "ms": 18.44462500048394,
+    "bytes": 0
+   },
+   {
+    "a": "Five Pillars of Islam",
+    "b": "Flag of Thailand",
+    "answer": [
+     "Five Pillars of Islam",
+     "Arabic language",
+     "Europe",
+     "Flag",
+     "Flag of Thailand"
+    ],
+    "ms": 14.09520800007158,
+    "bytes": 0
+   }
+  ]
+ }
+}

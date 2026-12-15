@@ -1,0 +1,19 @@
+COMPLETE FUSED ARCHITECTURE vs ZIP vs RAW 1 GB (sealed 2026-12-15 18:33 IST, before any run).
+Owner: "use fused relations and test complete fused architecture vs zip vs 1gb file raw and information".
+Same 300 questions as ask_own/ask_hybrid (RELATED 100, LINE 100, PATH 100). Method: ask_arch.py docstring.
+Change declared now: PATH is a FORWARD chain only (A links ... links C) for every arm; backward chains no longer count.
+FluidGraph's 625 MB db is not used; fused paths use the 8.9 MB fused relations inside fused9.db.
+Predictions:
+ P1 every arm: RELATED and LINE 100 right, 0 wrong.
+ P2 RAW and ZIP PATH: a chain for every question that has one, 0 wrong (exhaustive search).
+ P3 FUSED PATH: >= 95 right, 0 wrong.
+ P4 one-page questions: FUSED faster per question than RAW and ZIP (neither has an index).
+ P5 whole file back: all three bit-exact; ZIP faster than FUSED.
+Stated, not predicted: storage FUSED 394.3 MB, ZIP 322.6 MB, RAW 1,000 MB.
+ask_arch.py sha256 70eb35908bbb0f660fc5ddf39ed82b9eecda3092e18390cd860999d6cb36558f
+
+RESULT (15 Dec): all three arms bit-exact on the whole 1 GB (sha 159b8535...).
+ FUSED 394.3 MB: RELATED 100/0/0 0.07 ms 4 KB; LINE 100/0/0 0.08 ms 6 KB; PATH 91/0/9 17 ms 776 KB (+0.6 s load); whole 6.4 s; RAM 42/47/251 MB
+ ZIP   322.6 MB: RELATED 100/0/0 575 ms 555 MB; LINE 100/0/0 613 ms; PATH 98/0/2 15 ms (+8.3 s full unzip+parse); whole 1.2 s; RAM 73/75/609 MB
+ RAW  1000.0 MB: RELATED 100/0/0 112 ms 562 MB; LINE 100/0/0 117 ms; PATH 98/0/2 15 ms (+7.3 s full parse); whole 0.3 s (OS cache); RAM 156/156/687 MB
+ 2 PATH questions have no forward chain at all. P1 holds, P2 holds (98/98), P3 FAILS (91 < 95; 0 wrong holds), P4 holds, P5 holds.

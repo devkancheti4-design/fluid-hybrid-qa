@@ -1,0 +1,11 @@
+fused {"one_page_peak_MB": 41.69728, "whole_s": 6.443778991699219, "whole_bytes": 1000000000, "whole_sha": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc", "whole_peak_MB": 47.448064, "path_load_s": 0.6195511817932129, "path_peak_MB": 250.789888}
+raw {"one_page_peak_MB": 155.877376, "whole_s": 0.34077906608581543, "whole_bytes": 1000000000, "whole_sha": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc", "whole_peak_MB": 155.910144, "path_load_s": 7.329674005508423, "path_peak_MB": 686.948352}
+zip {"one_page_peak_MB": 73.449472, "whole_s": 1.178767204284668, "whole_bytes": 1000000000, "whole_sha": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc", "whole_peak_MB": 75.497472, "path_load_s": 8.330937147140503, "path_peak_MB": 608.796672}
+PATH questions with no forward chain at all (raw's exhaustive search): 2
+arm     storage | RELATED right/wrong/dk  ms   | LINE right/wrong/dk  ms      | PATH right/wrong/dk  ms (+load s)  | whole 1 GB back
+fused   394.3 MB | 100/0/0       0.07 ms       4 KB | 100/0/0       0.08 ms       6 KB |  91/0/9      17.03 ms     776 KB (+0.6 s) | 6.4 s, bit-exact
+       peak RAM: one page 42 MB, whole file 47 MB, paths 251 MB
+zip     322.6 MB | 100/0/0     574.50 ms  555242 KB | 100/0/0     613.31 ms  589006 KB |  98/0/2      15.18 ms       0 KB (+8.3 s) | 1.2 s, bit-exact
+       peak RAM: one page 73 MB, whole file 75 MB, paths 609 MB
+raw    1000.0 MB | 100/0/0     111.88 ms  562037 KB | 100/0/0     116.84 ms  594620 KB |  98/0/2      14.75 ms       0 KB (+7.3 s) | 0.3 s, bit-exact
+       peak RAM: one page 156 MB, whole file 156 MB, paths 687 MB

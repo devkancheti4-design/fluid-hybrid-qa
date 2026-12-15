@@ -1,0 +1,8 @@
+{"open_s": 0.11627388000488281, "one_page_peak_MB": 135.364608, "whole_s": 6.138079881668091, "whole_bytes": 1000000000, "whole_sha": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc", "path_load_s": 0.06015205383300781, "path_peak_MB": 239.828992, "all_pages": 243427, "all_avg_ms": 0.031603346499591276, "all_avg_KB": 4.108007739486581, "all_total_s": 7.901789903640747, "all_bit_exact": true, "dup_titles": 0, "all_peak_MB": 1247.281152}
+                storage | RELATED r/w/dk  ms         | LINE r/w/dk  ms            | PATH r/w/dk  ms (+load)        | whole 1 GB
+THIN (chosen)   283.5 MB | 100/0/0       0.06 ms | 100/0/0       0.07 ms |  91/0/9      16.90 ms (+0.2 s) | 6.1 s bit-exact
+fused           394.3 MB | 100/0/0       0.07 ms | 100/0/0       0.08 ms |  91/0/9      17.03 ms (+0.6 s) | 6.4 s bit-exact
+zip             322.6 MB | 100/0/0     574.50 ms | 100/0/0     613.31 ms |  98/0/2      15.18 ms (+8.3 s) | 1.2 s bit-exact
+raw            1000.0 MB | 100/0/0     111.88 ms | 100/0/0     116.84 ms |  98/0/2      14.75 ms (+7.3 s) | 0.3 s bit-exact
+THIN peak RAM: one page 135 MB, paths 240 MB, all pages 1247 MB (holds the 1 GB output)
+ALL PAGES one by one, by title, random order: 243427 asked, 0.032 ms and 4.1 KB per page, 7.9 s total, rebuilt enwik9 bit-exact: True (0 pages share a title with an earlier page, asked by position)

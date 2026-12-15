@@ -1,0 +1,9 @@
+  practice 1000 (1 s)
+  practice 2000 (1 s)
+  practice 3000 (2 s)
+  practice 4000 (2 s)
+practice: 4000 questions, 57 words, 2 s
+words 57, rows 47: yes 31, no 9, don't know 7
+[authoring trace removed: the law was authored on a private integer program-synthesis engine]
+ANSWER = ((((((((1 | ((((x)) + (((x)) << 2)) >> 3)) - ((((x)) >> 1) | (((x)) & (((x)) >> 3))))) & (~(-((((x)) >> 4) & 1)))) + ((((1 | ((((x)) + 3) >> 4)) + ((-((((x)) >> 1) & 1)) | (-((((x)) >> 3) & 1))))) & (-((((x)) >> 4) & 1))))) & (~(-(((x) >> 5) & 1)))) + ((((((x) - 2) >> 5) + (((x) - 2) >> 5))) & (-(((x) >> 5) & 1))))
+FITS: exact on all 47 rows

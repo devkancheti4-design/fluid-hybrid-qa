@@ -1,0 +1,9 @@
+memory: 200 questions in 8 calls, 0 texts capped at 40000 characters
+OPUS memory call 1/8: 25 answers, $0.09, 20 s, 7,382 input tokens
+OPUS memory call 2/8: 50 answers, $0.15, 40 s, 11,321 input tokens
+OPUS memory call 3/8: 75 answers, $0.19, 52 s, 15,204 input tokens
+OPUS memory call 4/8: 100 answers, $0.24, 71 s, 19,230 input tokens
+OPUS memory call 5/8: 125 answers, $0.28, 85 s, 23,170 input tokens
+OPUS memory call 6/8: 150 answers, $0.33, 100 s, 27,213 input tokens
+OPUS memory call 7/8: 175 answers, $0.37, 114 s, 31,165 input tokens
+OPUS memory call 8/8: 200 answers, $0.41, 128 s, 35,088 input tokens

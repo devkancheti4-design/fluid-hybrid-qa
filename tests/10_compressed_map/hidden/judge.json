@@ -1,0 +1,10231 @@
+{
+ "res": {
+  "law": [
+   44,
+   146,
+   10
+  ],
+  "table": [
+   46,
+   145,
+   9
+  ],
+  "f1 top alone": [
+   118,
+   41,
+   41
+  ],
+  "f3 top alone": [
+   105,
+   53,
+   42
+  ],
+  "random": [
+   0,
+   35,
+   165
+  ]
+ },
+ "rows": [
+  {
+   "page": "Encaustic painting",
+   "truth": "Fayum mummy portraits",
+   "options": [
+    "Dmitri Shostakovich",
+    "Amedeo Modigliani",
+    "Fayum mummy portraits",
+    "Poland",
+    "Tupac Shakur"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    30,
+    2,
+    2
+   ],
+   "law": "Fayum mummy portraits"
+  },
+  {
+   "page": "Duopoly",
+   "truth": "Norfolk, Virginia",
+   "options": [
+    "South Carolina",
+    "National Rifle Association",
+    "Black (people)",
+    "Norfolk, Virginia",
+    "Compi\u00e8gne"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    0,
+    2
+   ],
+   "law": "Norfolk, Virginia"
+  },
+  {
+   "page": "National Republican Party (United States)",
+   "truth": "List of political parties in the United States",
+   "options": [
+    "List of political parties in the United States",
+    "John Tyler",
+    "Harvard College",
+    "United States presidential election, 1904",
+    "Vietnam War"
+   ],
+   "evidence": [
+    [
+     2,
+     0,
+     1,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    18,
+    2,
+    13,
+    1,
+    1
+   ],
+   "law": "List of political parties in the United States"
+  },
+  {
+   "page": "Reidland, Kentucky",
+   "truth": "Per capita income",
+   "options": [
+    "Qur'an",
+    "Kerala",
+    "Per capita income",
+    "Bangladesh",
+    "Belgium"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    0,
+    2,
+    2
+   ],
+   "law": "Per capita income"
+  },
+  {
+   "page": "Heron, Montana",
+   "truth": "Census",
+   "options": [
+    "Judaism",
+    "Census",
+    "World War I",
+    "Spain",
+    "Montana"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    0,
+    2,
+    2,
+    14
+   ],
+   "law": "Census"
+  },
+  {
+   "page": "B-18 Bolo",
+   "truth": "B-17 Flying Fortress",
+   "options": [
+    "Fighter aircraft",
+    "CCF",
+    "B-17 Flying Fortress",
+    "F-5 Freedom Fighter",
+    "Soviet submarine K-19"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     2,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    31,
+    5,
+    1
+   ],
+   "law": "B-17 Flying Fortress"
+  },
+  {
+   "page": "Religious terrorism",
+   "truth": "Algeria",
+   "options": [
+    "Nova Scotia",
+    "3rd century",
+    "Algeria",
+    "Royal anthem",
+    "Ukiah, California"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    3,
+    33,
+    1,
+    1
+   ],
+   "law": null
+  },
+  {
+   "page": "Pigeon intelligence",
+   "truth": "Mammal",
+   "options": [
+    "Basic taste",
+    "Jurassic",
+    "Charadriiformes",
+    "Mammal",
+    "Piciformes"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    1,
+    3,
+    1
+   ],
+   "law": null
+  },
+  {
+   "page": "Ethylene",
+   "truth": "Dipole",
+   "options": [
+    "Kevlar",
+    "Empedocles",
+    "J. B. S. Haldane",
+    "IG Farben",
+    "Dipole"
+   ],
+   "evidence": [
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    1,
+    1,
+    2,
+    0
+   ],
+   "law": "Dipole"
+  },
+  {
+   "page": "Immanuel",
+   "truth": "Immanuel Kant",
+   "options": [
+    "Hyksos",
+    "18th century",
+    "Christian art",
+    "Vietnamese language",
+    "Immanuel Kant"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    0
+   ],
+   "law": "Immanuel Kant"
+  },
+  {
+   "page": "Dovber of Mezeritch",
+   "truth": "Hebrew language",
+   "options": [
+    "Ethiopia",
+    "Hebrew language",
+    "613 mitzvot",
+    "Ezekiel",
+    "Georgia (country)"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     7,
+     3,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    15,
+    1,
+    1,
+    1
+   ],
+   "law": "Hebrew language"
+  },
+  {
+   "page": "Sylvia Pankhurst",
+   "truth": "Manchester",
+   "options": [
+    "Manchester",
+    "Communications in Ethiopia",
+    "Mass media",
+    "Great Rift Valley",
+    "Yuri Gagarin"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    46,
+    2,
+    2,
+    2,
+    2
+   ],
+   "law": "Manchester"
+  },
+  {
+   "page": "Alton, Illinois",
+   "truth": "Madison County, Illinois",
+   "options": [
+    "Madison County, Illinois",
+    "Dizzy Gillespie",
+    "Thailand",
+    "Tripoli",
+    "Serfdom"
+   ],
+   "evidence": [
+    [
+     0,
+     2,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    28,
+    5,
+    3,
+    1,
+    1
+   ],
+   "law": "Madison County, Illinois"
+  },
+  {
+   "page": "Ardipithecus",
+   "truth": "Primate",
+   "options": [
+    "Primate",
+    "Kenyanthropus platyops",
+    "Pleistocene",
+    "Mya (unit)",
+    "Neogene"
+   ],
+   "evidence": [
+    [
+     4,
+     3,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    15,
+    5,
+    1,
+    5,
+    1
+   ],
+   "law": "Primate"
+  },
+  {
+   "page": "Bulacan",
+   "truth": "Agriculture",
+   "options": [
+    "Agriculture",
+    "British overseas territories",
+    "Seine",
+    "Alveolar consonant",
+    "Ancient Greece"
+   ],
+   "evidence": [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    32,
+    2,
+    2,
+    14,
+    2
+   ],
+   "law": "Agriculture"
+  },
+  {
+   "page": "Shafer Township, Minnesota",
+   "truth": "Marriage",
+   "options": [
+    "Bornholm",
+    "Ireland",
+    "Foot (unit of length)",
+    "United States dollar",
+    "Marriage"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    14
+   ],
+   "law": null
+  },
+  {
+   "page": "Outlook, Montana",
+   "truth": "Square mile",
+   "options": [
+    "Islam",
+    "Square mile",
+    "1600s",
+    "Bond (disambiguation)",
+    "Costa Rica"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    0,
+    2,
+    2,
+    2
+   ],
+   "law": "Square mile"
+  },
+  {
+   "page": "Terminal adapter",
+   "truth": "Router",
+   "options": [
+    "10BASE-FP",
+    "American Airlines",
+    "Coaxial cable",
+    "Router",
+    "100BASE-TX"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    3,
+    0,
+    1
+   ],
+   "law": "Router"
+  },
+  {
+   "page": "Knippa, Texas",
+   "truth": "Marriage",
+   "options": [
+    "Java (island)",
+    "Quebec",
+    "Egypt",
+    "Hong Kong",
+    "Marriage"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    14
+   ],
+   "law": null
+  },
+  {
+   "page": "Parkman, Maine",
+   "truth": "Per capita income",
+   "options": [
+    "Religious aspects of marriage",
+    "Islam",
+    "Christianity",
+    "Imperial unit",
+    "Per capita income"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    0
+   ],
+   "law": "Per capita income"
+  },
+  {
+   "page": "Nicholas Staggins",
+   "truth": "Composer",
+   "options": [
+    "Declaration of Breda",
+    "Alexander Pope",
+    "Oxbridge",
+    "Population",
+    "Composer"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    0
+   ],
+   "law": "Composer"
+  },
+  {
+   "page": "Universal Zulu Nation",
+   "truth": "God",
+   "options": [
+    "Temple",
+    "21st century",
+    "Hafiz",
+    "God",
+    "Computer algebra system"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    1,
+    35,
+    1
+   ],
+   "law": "God"
+  },
+  {
+   "page": "Oscar class submarine",
+   "truth": "United States Navy",
+   "options": [
+    "Czechoslovakia",
+    "Latvia",
+    "Arctic",
+    "Great Purge",
+    "United States Navy"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    1,
+    1,
+    15
+   ],
+   "law": "United States Navy"
+  },
+  {
+   "page": "Boredom",
+   "truth": "Clinical depression",
+   "options": [
+    "Edmund Wilson",
+    "Douglas McGregor",
+    "Aleksandr Pushkin",
+    "Jew",
+    "Clinical depression"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    1,
+    1,
+    3
+   ],
+   "law": null
+  },
+  {
+   "page": "Pierson, Michigan",
+   "truth": "Population density",
+   "options": [
+    "Greenville, Michigan",
+    "Germany",
+    "Russian SFSR",
+    "Miss Piggy",
+    "Population density"
+   ],
+   "evidence": [
+    [
+     1,
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    13,
+    3,
+    1,
+    1,
+    0
+   ],
+   "law": "Population density"
+  },
+  {
+   "page": "Anmitsu",
+   "truth": "Dango",
+   "options": [
+    "East China Sea",
+    "Dango",
+    "Cake",
+    "History of Japan",
+    "Indonesia"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    12,
+    2,
+    2,
+    2
+   ],
+   "law": "Dango"
+  },
+  {
+   "page": "In Through the Out Door",
+   "truth": "The Song Remains the Same (album)",
+   "options": [
+    "Labour Day",
+    "Foreign relations of Sweden",
+    "Wings (band)",
+    "Human Development Index",
+    "The Song Remains the Same (album)"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     1,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    1,
+    1,
+    31
+   ],
+   "law": "The Song Remains the Same (album)"
+  },
+  {
+   "page": "Garland County, Arkansas",
+   "truth": "Fountain Lake, Arkansas",
+   "options": [
+    "Gaeltacht",
+    "Middle Ages",
+    "Fountain Lake, Arkansas",
+    "El Dorado, Arkansas",
+    "Hendrix College"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    3,
+    16,
+    1,
+    1
+   ],
+   "law": "Fountain Lake, Arkansas"
+  },
+  {
+   "page": "Finale notation program",
+   "truth": "Adobe Photoshop",
+   "options": [
+    "Mary, the mother of Jesus",
+    "Adobe Photoshop",
+    "Stigmata",
+    "Commodore PET",
+    "Resurrection of Jesus"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    32,
+    2,
+    2,
+    2
+   ],
+   "law": "Adobe Photoshop"
+  },
+  {
+   "page": "Sydney underground railways",
+   "truth": "Castle Hill, New South Wales",
+   "options": [
+    "Russia",
+    "Castle Hill, New South Wales",
+    "Alice's Adventures in Wonderland",
+    "Marie-Jos\u00e9 Perec",
+    "World War II"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    0,
+    2,
+    2,
+    14
+   ],
+   "law": "Castle Hill, New South Wales"
+  },
+  {
+   "page": "Chickasaw",
+   "truth": "Pork",
+   "options": [
+    "Army",
+    "Resident Commissioner of Puerto Rico",
+    "Pork",
+    "Black Hawk War",
+    "Lafayette, Louisiana"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    0,
+    14,
+    2
+   ],
+   "law": "Pork"
+  },
+  {
+   "page": "Pietas",
+   "truth": "Virtue",
+   "options": [
+    "Hungarian language",
+    "Virtue",
+    "Democratic Republic of the Congo",
+    "Aventine Hill",
+    "9th millennium BC"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    0,
+    2,
+    2,
+    2
+   ],
+   "law": "Virtue"
+  },
+  {
+   "page": "Warp spasm",
+   "truth": "Ireland",
+   "options": [
+    "Daniel O'Connell",
+    "Athens",
+    "W.T. Cosgrave",
+    "Ireland",
+    "Oedipus"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    1,
+    3,
+    1
+   ],
+   "law": null
+  },
+  {
+   "page": "Porcelain",
+   "truth": "Kiln",
+   "options": [
+    "12th century",
+    "French National Assembly",
+    "X-ray",
+    "German language",
+    "Kiln"
+   ],
+   "evidence": [
+    [
+     2,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    13,
+    1,
+    1,
+    3,
+    0
+   ],
+   "law": "Kiln"
+  },
+  {
+   "page": "Speex",
+   "truth": "Real-time Transport Protocol",
+   "options": [
+    "SuperH",
+    "Real-time Transport Protocol",
+    "MP2 (format)",
+    "United States Code",
+    "Bill Gates"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     3,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    15,
+    1,
+    1
+   ],
+   "law": "MP2 (format)"
+  },
+  {
+   "page": "Ramen",
+   "truth": "Sake",
+   "options": [
+    "Sake",
+    "Military history of the United Kingdom during World War II",
+    "Japan",
+    "161 BC",
+    "Gazpacho"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     33,
+     4,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    47,
+    1,
+    5
+   ],
+   "law": "Japan"
+  },
+  {
+   "page": "Tumwater, Washington",
+   "truth": "Census",
+   "options": [
+    "Grand Ronde, Oregon",
+    "New Jersey",
+    "Tacoma, Washington",
+    "Yelm, Washington",
+    "Census"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     3,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    14,
+    6,
+    0
+   ],
+   "law": "Census"
+  },
+  {
+   "page": "Ba\u010dka Palanka",
+   "truth": "Serbia and Montenegro",
+   "options": [
+    "Josip Broz Tito",
+    "Hungary",
+    "Serbia and Montenegro",
+    "Glagolitic alphabet",
+    "Vlade Divac"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     9,
+     1,
+     0,
+     0
+    ],
+    [
+     9,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    6,
+    14,
+    1,
+    1
+   ],
+   "law": null
+  },
+  {
+   "page": "Consubstantiation",
+   "truth": "England",
+   "options": [
+    "Siberia",
+    "Siddur",
+    "Messiah",
+    "England",
+    "Europe"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     1,
+     0,
+     0
+    ],
+    [
+     3,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    9,
+    1,
+    10,
+    10
+   ],
+   "law": null
+  },
+  {
+   "page": "Pawnee, Illinois",
+   "truth": "Sangamon County, Illinois",
+   "options": [
+    "Crawford County, Illinois",
+    "Pike County, Illinois",
+    "Charmed",
+    "Chicago Cubs",
+    "Sangamon County, Illinois"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     1,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    1,
+    1,
+    19
+   ],
+   "law": "Sangamon County, Illinois"
+  },
+  {
+   "page": "Polk, Nebraska",
+   "truth": "Square mile",
+   "options": [
+    "Square mile",
+    "United States Marshals Service",
+    "1666 census of New France",
+    "Wastewater",
+    "Merrick County, Nebraska"
+   ],
+   "evidence": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    0,
+    2,
+    2,
+    2,
+    14
+   ],
+   "law": "Square mile"
+  },
+  {
+   "page": "Paul Zenon",
+   "truth": "Magic (illusion)",
+   "options": [
+    "Uniform Resource Locator",
+    "X",
+    "Rotherhithe",
+    "Human Genome Project",
+    "Magic (illusion)"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    14
+   ],
+   "law": null
+  },
+  {
+   "page": "Wien's displacement law",
+   "truth": "White",
+   "options": [
+    "White",
+    "Molecule",
+    "Cold fusion",
+    "Gravitational radiation",
+    "Spacetime"
+   ],
+   "evidence": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    0,
+    2,
+    2,
+    2,
+    2
+   ],
+   "law": "White"
+  },
+  {
+   "page": "General Snozzie",
+   "truth": "Huey, Dewey and Louie",
+   "options": [
+    "Academy Award for Animated Short Film",
+    "List of fictional apes",
+    "Bill Finger",
+    "Huey, Dewey and Louie",
+    "The Simpsons"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    1,
+    11,
+    9
+   ],
+   "law": "Huey, Dewey and Louie"
+  },
+  {
+   "page": "Skj\u00e5k",
+   "truth": "Stranda",
+   "options": [
+    "Rogaland",
+    "Stranda",
+    "Nubians",
+    "Christianity",
+    "Norwegian language"
+   ],
+   "evidence": [
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    0,
+    1,
+    1,
+    15
+   ],
+   "law": "Stranda"
+  },
+  {
+   "page": "United States Congressional Delegations from Hawaii",
+   "truth": "Daniel Akaka",
+   "options": [
+    "SAT",
+    "Republican Party (United States)",
+    "President of the United States",
+    "Daniel Akaka",
+    "African American"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "law": null
+  },
+  {
+   "page": "Braxton, Mississippi",
+   "truth": "Census",
+   "options": [
+    "Census",
+    "Republic of Ireland",
+    "Bangladesh",
+    "Common-law marriage",
+    "Informal economy"
+   ],
+   "evidence": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    0,
+    2,
+    2,
+    2,
+    2
+   ],
+   "law": "Census"
+  },
+  {
+   "page": "Hodges Township, Minnesota",
+   "truth": "Population density",
+   "options": [
+    "Population density",
+    "Kingdom of Israel",
+    "Congress",
+    "Mormon",
+    "Costa Rica"
+   ],
+   "evidence": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    0,
+    1,
+    2,
+    2,
+    1
+   ],
+   "law": "Population density"
+  },
+  {
+   "page": "Amniote",
+   "truth": "Mammal",
+   "options": [
+    "Charles Darwin",
+    "Anguidae",
+    "Mammal",
+    "Great Tit",
+    "Gymnophthalmidae"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    63,
+    1,
+    1
+   ],
+   "law": "Mammal"
+  },
+  {
+   "page": "Gush Dan",
+   "truth": "Rishon LeZion",
+   "options": [
+    "David",
+    "Babylon",
+    "Dayton, Ohio",
+    "Rishon LeZion",
+    "Asia"
+   ],
+   "evidence": [
+    [
+     3,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     3,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    10,
+    1,
+    9,
+    26,
+    9
+   ],
+   "law": "Rishon LeZion"
+  },
+  {
+   "page": "Chios",
+   "truth": "Mastic",
+   "options": [
+    "Bupalus",
+    "Justin I",
+    "Virgin Islands",
+    "Mastic",
+    "Russian language"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    26,
+    2,
+    10,
+    16,
+    10
+   ],
+   "law": "Mastic"
+  },
+  {
+   "page": "Nayarit",
+   "truth": "Municipality",
+   "options": [
+    "Hawaii",
+    "Oceania",
+    "Municipality",
+    "Los Angeles, California",
+    "Taiwan"
+   ],
+   "evidence": [
+    [
+     1,
+     3,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0
+    ],
+    [
+     4,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    13,
+    5,
+    7,
+    1,
+    5
+   ],
+   "law": null
+  },
+  {
+   "page": "Ambridge (The Archers)",
+   "truth": "Cult radio",
+   "options": [
+    "Russian language",
+    "Postal code",
+    "History of England",
+    "Norman Conquest of England",
+    "Cult radio"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    0
+   ],
+   "law": "Cult radio"
+  },
+  {
+   "page": "Age of the Earth",
+   "truth": "Origin belief",
+   "options": [
+    "Dmitri Shostakovich",
+    "List of mnemonics for star classification",
+    "Origin belief",
+    "Premier of Western Australia",
+    "Walter Gropius"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    10,
+    8,
+    2,
+    2
+   ],
+   "law": "Origin belief"
+  },
+  {
+   "page": "Regin",
+   "truth": "Europe",
+   "options": [
+    "HIV",
+    "Europe",
+    "Sleipnir",
+    "Yule",
+    "\u00c1satr\u00fa"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    6,
+    14,
+    5,
+    5
+   ],
+   "law": null
+  },
+  {
+   "page": "Riverdale Park, Maryland",
+   "truth": "Census",
+   "options": [
+    "Hillcrest Heights, Maryland",
+    "Idaho",
+    "United States Department of Commerce",
+    "Greece",
+    "Census"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    14,
+    2,
+    2,
+    2,
+    0
+   ],
+   "law": "Census"
+  },
+  {
+   "page": "Kagawa Prefecture",
+   "truth": "Tokushima Prefecture",
+   "options": [
+    "Mount Fuji",
+    "Old French",
+    "Franklin D. Roosevelt",
+    "Sea of Japan",
+    "Tokushima Prefecture"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     5,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    12
+   ],
+   "law": "Tokushima Prefecture"
+  },
+  {
+   "page": "Seagraves, Texas",
+   "truth": "Square mile",
+   "options": [
+    "21st century",
+    "Square mile",
+    "Maine",
+    "Lagos",
+    "Norway"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    0,
+    1,
+    1,
+    3
+   ],
+   "law": "Square mile"
+  },
+  {
+   "page": "Ninnekah, Oklahoma",
+   "truth": "Grady County, Oklahoma",
+   "options": [
+    "Kerala",
+    "Handfasting",
+    "Imperial unit",
+    "Grady County, Oklahoma",
+    "Social Security (United States)"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    16,
+    2
+   ],
+   "law": "Grady County, Oklahoma"
+  },
+  {
+   "page": "London Township, Minnesota",
+   "truth": "Per capita income",
+   "options": [
+    "Nunda Township, Minnesota",
+    "Per capita income",
+    "Ireland",
+    "Nuclear family",
+    "Earth"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    14,
+    0,
+    2,
+    2,
+    2
+   ],
+   "law": "Per capita income"
+  },
+  {
+   "page": "Esprit Fl\u00e9chier",
+   "truth": "Jacques Paul Migne",
+   "options": [
+    "Netherlands",
+    "Alexander Hamilton",
+    "War of the Spanish Succession",
+    "Jacques Paul Migne",
+    "Caesura"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    0,
+    2
+   ],
+   "law": "Jacques Paul Migne"
+  },
+  {
+   "page": "Lafayette",
+   "truth": "American Revolution",
+   "options": [
+    "American Revolution",
+    "Charles W. Nash",
+    "Pennsylvania",
+    "Southeastern Conference",
+    "Fayette County, Ohio"
+   ],
+   "evidence": [
+    [
+     3,
+     4,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    15,
+    1,
+    33,
+    1,
+    5
+   ],
+   "law": "American Revolution"
+  },
+  {
+   "page": "Amiri Baraka",
+   "truth": "State University of New York",
+   "options": [
+    "Simile",
+    "Broadway (New York City)",
+    "New Jersey Devils",
+    "Lebanon",
+    "State University of New York"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    11,
+    1,
+    9
+   ],
+   "law": "New Jersey Devils"
+  },
+  {
+   "page": "Polydora",
+   "truth": "Antigone",
+   "options": [
+    "Stargate SG-1",
+    "Andromache",
+    "Mythology",
+    "Antigone",
+    "Mithras"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "law": null
+  },
+  {
+   "page": "Abortion debate",
+   "truth": "Gamete",
+   "options": [
+    "Books of Kings",
+    "List of religions",
+    "Maurice Ravel",
+    "Trinity",
+    "Gamete"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    1,
+    3,
+    0
+   ],
+   "law": "Gamete"
+  },
+  {
+   "page": "Nursing",
+   "truth": "Nun",
+   "options": [
+    "Paul I of Russia",
+    "Son",
+    "Dominican Republic",
+    "Chinese art",
+    "Nun"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    0
+   ],
+   "law": "Nun"
+  },
+  {
+   "page": "Pandulph",
+   "truth": "England",
+   "options": [
+    "Roman Senate",
+    "Pope",
+    "England",
+    "Thomas Becket",
+    "Poitevin"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    2,
+    34,
+    1,
+    1
+   ],
+   "law": "England"
+  },
+  {
+   "page": "Coal Hill, Arkansas",
+   "truth": "Johnson County, Arkansas",
+   "options": [
+    "European Union",
+    "M\u00f8n",
+    "Monogamy",
+    "Herman Hollerith",
+    "Johnson County, Arkansas"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    16
+   ],
+   "law": "Johnson County, Arkansas"
+  },
+  {
+   "page": "Bowling Green, Missouri",
+   "truth": "Square mile",
+   "options": [
+    "Alimony",
+    "Divorce",
+    "Asia",
+    "Jewish view of marriage",
+    "Square mile"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    0
+   ],
+   "law": "Square mile"
+  },
+  {
+   "page": "Transportation in Colombia",
+   "truth": "Transportation in Peru",
+   "options": [
+    "Lake Maracaibo",
+    "Peru",
+    "Transportation in Peru",
+    "Francis Drake",
+    "South America"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     3,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     1
+    ]
+   ],
+   "words": [
+    5,
+    6,
+    14,
+    1,
+    38
+   ],
+   "law": "South America"
+  },
+  {
+   "page": "Signature",
+   "truth": "Autograph",
+   "options": [
+    "Consumer Reports",
+    "Killer application",
+    "Simplified Chinese character",
+    "The Osbournes",
+    "Autograph"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    16
+   ],
+   "law": "Autograph"
+  },
+  {
+   "page": "Iran Air",
+   "truth": "Fokker",
+   "options": [
+    "Military of the United Arab Emirates",
+    "Indochina",
+    "Fokker",
+    "Safavids",
+    "Cyprus Airways"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     11,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    5,
+    3,
+    13
+   ],
+   "law": null
+  },
+  {
+   "page": "Riley Township, St. Clair County, Michigan",
+   "truth": "Marriage",
+   "options": [
+    "Cairo",
+    "Marriage",
+    "Berlin Township, St. Clair County, Michigan",
+    "United States Code",
+    "Gospel of Luke"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    10,
+    10,
+    2,
+    2
+   ],
+   "law": null
+  },
+  {
+   "page": "History of the United States (1865-1918)",
+   "truth": "Monopoly",
+   "options": [
+    "Horace Porter",
+    "HTV",
+    "Dardanelles",
+    "Monopoly",
+    "Alexander Fleming"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    3,
+    0,
+    1
+   ],
+   "law": "Monopoly"
+  },
+  {
+   "page": "Lingotto",
+   "truth": "2006 Winter Olympics",
+   "options": [
+    "Helen Hayes",
+    "2006 Winter Olympics",
+    "Population",
+    "Robertson Davies",
+    "Uganda"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    14,
+    2,
+    2,
+    2
+   ],
+   "law": null
+  },
+  {
+   "page": "Camera",
+   "truth": "Shutter speed",
+   "options": [
+    "Shutter speed",
+    "Tallinn",
+    "Labour Party (UK)",
+    "The Times",
+    "April"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    14,
+    2,
+    2,
+    2,
+    2
+   ],
+   "law": null
+  },
+  {
+   "page": "Dick Smothers",
+   "truth": "Smothers Brothers",
+   "options": [
+    "Chris Rock",
+    "20th century",
+    "Charles de Gaulle",
+    "Black Panther Party",
+    "Smothers Brothers"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "words": [
+    10,
+    2,
+    2,
+    2,
+    58
+   ],
+   "law": "Smothers Brothers"
+  },
+  {
+   "page": "Apple Valley, California",
+   "truth": "Square mile",
+   "options": [
+    "The Clash",
+    "Square mile",
+    "United States Department of Energy",
+    "Fergus Falls, Minnesota",
+    "Fairbanks Ranch, California"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    0,
+    2,
+    2,
+    2
+   ],
+   "law": "Square mile"
+  },
+  {
+   "page": "ITunes Music Store",
+   "truth": "Canada",
+   "options": [
+    "14th century",
+    "Canada",
+    "Dortmund",
+    "Walt Disney World Resort",
+    "Prime Minister of Australia"
+   ],
+   "evidence": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     23,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    15,
+    1,
+    1,
+    1
+   ],
+   "law": "Canada"
+  },
+  {
+   "page": "Spanish Inquisition",
+   "truth": "Auto de fe",
+   "options": [
+    "Manfred of Sicily",
+    "Pazzi",
+    "Rudy Giuliani",
+    "Auto de fe",
+    "Names given to the Spanish language"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    10,
+    2,
+    26,
+    2
+   ],
+   "law": "Auto de fe"
+  },
+  {
+   "page": "Camille Jordan (politician)",
+   "truth": "Coup d'\u00e9tat",
+   "options": [
+    "Sophie Marceau",
+    "Alfred the Great",
+    "Coup d'\u00e9tat",
+    "Alps",
+    "Graub\u00fcnden"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    0,
+    3,
+    1
+   ],
+   "law": "Coup d'\u00e9tat"
+  },
+  {
+   "page": "Daugava",
+   "truth": "Latvia",
+   "options": [
+    "Thailand",
+    "Latvia",
+    "American River",
+    "Cuban Missile Crisis",
+    "Siberia"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     7,
+     16,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    63,
+    1,
+    1,
+    5
+   ],
+   "law": "Latvia"
+  },
+  {
+   "page": "Rich Township, Michigan",
+   "truth": "Census",
+   "options": [
+    "Census",
+    "Muslim",
+    "United Kingdom",
+    "Antarctica",
+    "Bond (disambiguation)"
+   ],
+   "evidence": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    0,
+    1,
+    3,
+    1,
+    1
+   ],
+   "law": "Census"
+  },
+  {
+   "page": "Oakwood, Cuyahoga County, Ohio",
+   "truth": "Square mile",
+   "options": [
+    "Ohio",
+    "Saladin",
+    "Square mile",
+    "Qur'an",
+    "Brook Park, Ohio"
+   ],
+   "evidence": [
+    [
+     1,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    14,
+    2,
+    0,
+    2,
+    6
+   ],
+   "law": "Square mile"
+  },
+  {
+   "page": "Porter, Maine",
+   "truth": "Square mile",
+   "options": [
+    "Nova Scotia",
+    "Japan",
+    "Square mile",
+    "Denmark, Maine",
+    "White wedding"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    0,
+    14,
+    2
+   ],
+   "law": "Square mile"
+  },
+  {
+   "page": "Rescue and recovery effort after the September 11, 2001 attacks",
+   "truth": "New York City Fire Department",
+   "options": [
+    "The Baltimore Sun",
+    "New York City Fire Department",
+    "New York City Transit Police",
+    "Centennial Olympic Park bombing",
+    "Radio Row"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    0,
+    2,
+    2,
+    2
+   ],
+   "law": "New York City Fire Department"
+  },
+  {
+   "page": "Centripetal force",
+   "truth": "Latin",
+   "options": [
+    "V-2 rocket",
+    "Leonhard Euler",
+    "Mathematics",
+    "Latin",
+    "Sun"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "law": null
+  },
+  {
+   "page": "Central Somers, Connecticut",
+   "truth": "Marriage",
+   "options": [
+    "Switzerland",
+    "Kingdom of Israel",
+    "Enfield, Connecticut",
+    "Marriage",
+    "Hershey, Pennsylvania"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "law": null
+  },
+  {
+   "page": "Michael Nyman",
+   "truth": "Carlo Goldoni",
+   "options": [
+    "Pitch (music)",
+    "Carlo Goldoni",
+    "Maurice Maeterlinck",
+    "Pl\u00e1cido Domingo",
+    "The Mikado"
+   ],
+   "evidence": [
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    0,
+    1,
+    1,
+    15
+   ],
+   "law": "Carlo Goldoni"
+  },
+  {
+   "page": "Ribot (horse)",
+   "truth": "Thoroughbred",
+   "options": [
+    "Population density",
+    "North East England",
+    "North West England",
+    "British Afro-Caribbean community",
+    "Thoroughbred"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    14
+   ],
+   "law": null
+  },
+  {
+   "page": "Costa Rica",
+   "truth": "Americas",
+   "options": [
+    "Santiago de Cuba",
+    "Ukraine",
+    "Joseph Stalin",
+    "Americas",
+    "1896 Summer Olympics"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     60,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     7,
+     22,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    13,
+    5,
+    39,
+    5
+   ],
+   "law": "Americas"
+  },
+  {
+   "page": "Suspense",
+   "truth": "Joseph Cotten",
+   "options": [
+    "Dublin",
+    "Konrad Adenauer",
+    "Joseph Cotten",
+    "Charles Laughton",
+    "James Cagney"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    2,
+    1,
+    2
+   ],
+   "law": null
+  },
+  {
+   "page": "Long-distance trails in the United States",
+   "truth": "Long Trail",
+   "options": [
+    "Druid Hills, Georgia",
+    "Religious Society of Friends",
+    "St. John's, Newfoundland and Labrador",
+    "Monticello, Florida",
+    "Long Trail"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    2,
+    1,
+    2
+   ],
+   "law": null
+  },
+  {
+   "page": "Somerville",
+   "truth": "English language",
+   "options": [
+    "Red Line (MBTA)",
+    "Summerville, Georgia",
+    "Cincinnati, Ohio",
+    "English language",
+    "African American"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    14,
+    2,
+    0,
+    2
+   ],
+   "law": "English language"
+  },
+  {
+   "page": "List of Indian reservations in the United States",
+   "truth": "Passamaquoddy Pleasant Point Reservation",
+   "options": [
+    "United States House of Representatives",
+    "Stephen Harper",
+    "Puerto Rico",
+    "Canadian Football League",
+    "Passamaquoddy Pleasant Point Reservation"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    10,
+    2,
+    10,
+    2,
+    0
+   ],
+   "law": "Passamaquoddy Pleasant Point Reservation"
+  },
+  {
+   "page": "Electronic design automation",
+   "truth": "System-on-a-chip",
+   "options": [
+    "Wire bonding",
+    "System-on-a-chip",
+    "Kyoto Prefecture",
+    "National Hockey League",
+    "Finite element analysis"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    9,
+    1,
+    1,
+    3,
+    9
+   ],
+   "law": null
+  },
+  {
+   "page": "Ronald Reagan",
+   "truth": "Reagan Democrat",
+   "options": [
+    "Muhammad Zia-ul-Haq",
+    "Palatine, Illinois",
+    "Jordan River",
+    "Reagan Democrat",
+    "Samaria"
+   ],
+   "evidence": [
+    [
+     1,
+     3,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    13,
+    5,
+    7,
+    21,
+    1
+   ],
+   "law": "Reagan Democrat"
+  },
+  {
+   "page": "Guido Cardinal Bentivoglio",
+   "truth": "Cardinal (Catholicism)",
+   "options": [
+    "Jacques Chirac",
+    "1 E13 m\u00b2",
+    "Venice",
+    "Cardinal (Catholicism)",
+    "17th century"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    35,
+    1,
+    1
+   ],
+   "law": "Venice"
+  },
+  {
+   "page": "Kamal Jumblatt",
+   "truth": "Nationalism",
+   "options": [
+    "Education in Canada",
+    "Five-Year Plan",
+    "Freeview",
+    "Nationalism",
+    "Fan (aficionado)"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    0,
+    2
+   ],
+   "law": "Nationalism"
+  },
+  {
+   "page": "SM",
+   "truth": "Stagecraft",
+   "options": [
+    "Kyrgyzstan",
+    "Interview with the Vampire",
+    "Zambia",
+    "Stagecraft",
+    "Finland"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    0,
+    2
+   ],
+   "law": "Stagecraft"
+  },
+  {
+   "page": "William Mitchell Ramsay",
+   "truth": "Encyclop\u00e6dia Britannica",
+   "options": [
+    "Encyclop\u00e6dia Britannica",
+    "Arriva",
+    "Colin Dexter",
+    "Byzantine architecture",
+    "Persian Empire"
+   ],
+   "evidence": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    0,
+    2,
+    2,
+    2,
+    2
+   ],
+   "law": "Encyclop\u00e6dia Britannica"
+  },
+  {
+   "page": "Rolette, North Dakota",
+   "truth": "Census",
+   "options": [
+    "Greece",
+    "Cairo",
+    "Mail-order bride",
+    "Morganatic marriage",
+    "Census"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    0
+   ],
+   "law": "Census"
+  },
+  {
+   "page": "Sonoluminescence",
+   "truth": "Helium",
+   "options": [
+    "Wales",
+    "Helium",
+    "Pyrite",
+    "Audio signal processing",
+    "Hartford, Connecticut"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "law": null
+  },
+  {
+   "page": "Intelligentsia",
+   "truth": "Russia",
+   "options": [
+    "Republics of the Soviet Union",
+    "Bulgarian language",
+    "Russia",
+    "Russian SFSR",
+    "French language"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     11,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     2,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    55,
+    1,
+    13
+   ],
+   "law": null
+  },
+  {
+   "page": "Wallace Beery",
+   "truth": "Joan Crawford",
+   "options": [
+    "John Gilbert",
+    "Ronald Colman",
+    "Joan Crawford",
+    "The Royal Family of Broadway",
+    "Giancarlo Giannini"
+   ],
+   "evidence": [
+    [
+     1,
+     3,
+     0,
+     0
+    ],
+    [
+     1,
+     3,
+     0,
+     0
+    ],
+    [
+     2,
+     5,
+     1,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    5,
+    5,
+    30,
+    6,
+    5
+   ],
+   "law": "Joan Crawford"
+  },
+  {
+   "page": "Dan Quayle",
+   "truth": "Ross Perot",
+   "options": [
+    "Miss Congeniality",
+    "List of occupations",
+    "They Think It's All Over",
+    "Age of Enlightenment",
+    "Ross Perot"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     6,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    5,
+    1,
+    1,
+    1,
+    15
+   ],
+   "law": "Ross Perot"
+  },
+  {
+   "page": "East Grand Rapids, Michigan",
+   "truth": "Census",
+   "options": [
+    "Sweden",
+    "Millard Fillmore",
+    "Census",
+    "Andrew Jackson",
+    "Calvin Coolidge"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    0,
+    2,
+    2
+   ],
+   "law": "Census"
+  },
+  {
+   "page": "Leroy, Wisconsin",
+   "truth": "United States Census Bureau",
+   "options": [
+    "Iceland",
+    "United States Census Bureau",
+    "Shields, Dodge County, Wisconsin",
+    "Africa",
+    "Brownsville, Wisconsin"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    11,
+    9,
+    1,
+    9
+   ],
+   "law": "United States Census Bureau"
+  },
+  {
+   "page": "Nick Raynsford",
+   "truth": "London",
+   "options": [
+    "London",
+    "Maastricht Treaty",
+    "Hosni Mubarak",
+    "Marc Warren",
+    "The Sun (newspaper)"
+   ],
+   "evidence": [
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    15,
+    1,
+    1,
+    1,
+    1
+   ],
+   "law": "London"
+  },
+  {
+   "page": "Vernon, Wisconsin",
+   "truth": "Geographic references",
+   "options": [
+    "Netherlands",
+    "5th century BC",
+    "Works Progress Administration",
+    "Geographic references",
+    "Dalriada"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    14,
+    2
+   ],
+   "law": null
+  },
+  {
+   "page": "Cope, South Carolina",
+   "truth": "Census",
+   "options": [
+    "Connecticut",
+    "Purchasing power",
+    "Census",
+    "Anthropology",
+    "Livingston, South Carolina"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    0,
+    2,
+    14
+   ],
+   "law": "Census"
+  },
+  {
+   "page": "William Hogarth",
+   "truth": "Richard Boyle, 3rd Earl of Burlington",
+   "options": [
+    "3rd century",
+    "The Lost Weekend",
+    "1903 in literature",
+    "Canada",
+    "Richard Boyle, 3rd Earl of Burlington"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    1,
+    14,
+    6
+   ],
+   "law": null
+  },
+  {
+   "page": "Dunning, Nebraska",
+   "truth": "Marriage",
+   "options": [
+    "Hong Kong",
+    "Egypt",
+    "Java (island)",
+    "Marriage",
+    "Foot (unit of length)"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    14,
+    2
+   ],
+   "law": null
+  },
+  {
+   "page": "Gabriel Tarde",
+   "truth": "Propaganda",
+   "options": [
+    "Spanish language",
+    "Grenoble",
+    "Propaganda",
+    "Pierre Bourdieu",
+    "University of Paris"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    10,
+    2,
+    24,
+    10,
+    10
+   ],
+   "law": "Propaganda"
+  },
+  {
+   "page": "Fisher Ames",
+   "truth": "Harvard College",
+   "options": [
+    "Alexander Hamilton",
+    "Delaware",
+    "The New York Times",
+    "Harvard College",
+    "Americans with Disabilities Act of 1990"
+   ],
+   "evidence": [
+    [
+     4,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    11,
+    9,
+    1,
+    1,
+    1
+   ],
+   "law": "Alexander Hamilton"
+  },
+  {
+   "page": "Rise of the Triad",
+   "truth": "Christmas",
+   "options": [
+    "Commodore 1581",
+    "Antigua and Barbuda",
+    "Christmas",
+    "Steve Jobs",
+    "Flat rate"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    3,
+    1,
+    1
+   ],
+   "law": null
+  },
+  {
+   "page": "Legio XIII Gemina",
+   "truth": "Augustus",
+   "options": [
+    "Teleorman County",
+    "Boto\u015fani County",
+    "Brigadier General",
+    "Communist Romania",
+    "Augustus"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     12,
+     3,
+     0,
+     1
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    5,
+    1,
+    47
+   ],
+   "law": "Augustus"
+  },
+  {
+   "page": "Miami Vice",
+   "truth": "Heat (film)",
+   "options": [
+    "Heat (film)",
+    "1960s",
+    "Isla Mujeres",
+    "Russell Crowe",
+    "Dublin"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     6,
+     9,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    5,
+    15,
+    1,
+    5,
+    1
+   ],
+   "law": "1960s"
+  },
+  {
+   "page": "North Marysville, Washington",
+   "truth": "Snohomish County, Washington",
+   "options": [
+    "William I of England",
+    "Middle Ages",
+    "Kingdom of Jerusalem",
+    "Snohomish County, Washington",
+    "Lagos"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    3,
+    1,
+    16,
+    1
+   ],
+   "law": "Snohomish County, Washington"
+  },
+  {
+   "page": "Michigan Center, Michigan",
+   "truth": "United States Census Bureau",
+   "options": [
+    "General Motors",
+    "Coney Island",
+    "Athens",
+    "United States Census Bureau",
+    "Topeka, Kansas"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    5,
+    1,
+    15,
+    1
+   ],
+   "law": "United States Census Bureau"
+  },
+  {
+   "page": "Jadis",
+   "truth": "1997 in music",
+   "options": [
+    "Porgy and Bess",
+    "B'z",
+    "1997 in music",
+    "Thick as a Brick",
+    "Adrenalize"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    14,
+    2
+   ],
+   "law": null
+  },
+  {
+   "page": "Community college",
+   "truth": "Doctorate",
+   "options": [
+    "Doctorate",
+    "Quebec sovereignty movement",
+    "Special Air Service",
+    "Minnesota Wild",
+    "China"
+   ],
+   "evidence": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     1
+    ]
+   ],
+   "words": [
+    3,
+    1,
+    1,
+    1,
+    45
+   ],
+   "law": "China"
+  },
+  {
+   "page": "Kingsbury",
+   "truth": "London",
+   "options": [
+    "London",
+    "Folkestone",
+    "English literature",
+    "Kosovo",
+    "Enigma Variations"
+   ],
+   "evidence": [
+    [
+     7,
+     3,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    47,
+    1,
+    1,
+    1,
+    1
+   ],
+   "law": "London"
+  },
+  {
+   "page": "Biddeford, Maine",
+   "truth": "Arundel, Maine",
+   "options": [
+    "Arundel, Maine",
+    "US Airways Express",
+    "Basketball",
+    "William I of England",
+    "Intolerable Acts"
+   ],
+   "evidence": [
+    [
+     1,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    14,
+    2,
+    2,
+    2,
+    2
+   ],
+   "law": null
+  },
+  {
+   "page": "Plains, Georgia",
+   "truth": "Square mile",
+   "options": [
+    "Libya",
+    "Square mile",
+    "Edmund Muskie",
+    "Canada",
+    "Quebec"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    9,
+    0,
+    9,
+    3,
+    1
+   ],
+   "law": "Square mile"
+  },
+  {
+   "page": "Clear Lake, Indiana",
+   "truth": "United States Census Bureau",
+   "options": [
+    "Merrillville, Indiana",
+    "Crawford County, Indiana",
+    "Poland",
+    "Kentucky",
+    "United States Census Bureau"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    3,
+    1,
+    1
+   ],
+   "law": null
+  },
+  {
+   "page": "Law and Government of Missouri",
+   "truth": "Supreme Court of the United States",
+   "options": [
+    "South Dakota",
+    "Portland, Maine",
+    "Oakview, Missouri",
+    "Supreme Court of the United States",
+    "Valley Park, Missouri"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    0,
+    2
+   ],
+   "law": "Supreme Court of the United States"
+  },
+  {
+   "page": "Geat",
+   "truth": "Origins for Beowulf and Hr\u00f3lf Kraki",
+   "options": [
+    "Svenska Dagbladet",
+    "Gulf of Bothnia",
+    "Persian Empire",
+    "Origins for Beowulf and Hr\u00f3lf Kraki",
+    "Visby"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     1,
+     0,
+     0
+    ],
+    [
+     3,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    10,
+    10,
+    1
+   ],
+   "law": null
+  },
+  {
+   "page": "Charles Fran\u00e7ois Dumouriez",
+   "truth": "Jacobin Club",
+   "options": [
+    "Cimeti\u00e8re du Montparnasse",
+    "\u00c9tienne Charles de Lom\u00e9nie de Brienne",
+    "Jacobin Club",
+    "Olivenza",
+    "Virginia"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     6,
+     3,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    5,
+    15,
+    1,
+    1
+   ],
+   "law": "Jacobin Club"
+  },
+  {
+   "page": "Chipset",
+   "truth": "Integrated circuit",
+   "options": [
+    "Inuit",
+    "Liam Gallagher",
+    "VIA C3",
+    "Integrated circuit",
+    "Computer magazine"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    14,
+    0,
+    2
+   ],
+   "law": "Integrated circuit"
+  },
+  {
+   "page": "Tekamah, Nebraska",
+   "truth": "Burt County, Nebraska",
+   "options": [
+    "Kerala",
+    "1600s",
+    "Napoleon I of France",
+    "Wales",
+    "Burt County, Nebraska"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    16
+   ],
+   "law": "Burt County, Nebraska"
+  },
+  {
+   "page": "Madonna (entertainer)",
+   "truth": "Rochester Hills, Michigan",
+   "options": [
+    "Paul Taylor",
+    "London Internet Exchange",
+    "Tishrei",
+    "South Ossetia",
+    "Rochester Hills, Michigan"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    16
+   ],
+   "law": "Rochester Hills, Michigan"
+  },
+  {
+   "page": "Whiteman Air Force Base",
+   "truth": "Missouri",
+   "options": [
+    "Cairo Conference",
+    "San Marino",
+    "London",
+    "Missouri",
+    "1600s"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     3,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    1,
+    15,
+    1
+   ],
+   "law": "Missouri"
+  },
+  {
+   "page": "De Montfort University",
+   "truth": "Open University",
+   "options": [
+    "Crusade",
+    "Yorkshire",
+    "Nottingham",
+    "Indian cuisine",
+    "Open University"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    9,
+    2,
+    9,
+    10
+   ],
+   "law": null
+  },
+  {
+   "page": "Styria (state)",
+   "truth": "States of Austria",
+   "options": [
+    "United States House of Representatives",
+    "States of Austria",
+    "Johannes Kepler",
+    "Nearctic",
+    "Charlemagne"
+   ],
+   "evidence": [
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     10,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     4,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    63,
+    5,
+    1,
+    5
+   ],
+   "law": "States of Austria"
+  },
+  {
+   "page": "Richard K. Sutherland",
+   "truth": "World War II",
+   "options": [
+    "Cuba Gooding, Jr.",
+    "Allies",
+    "World War II",
+    "Wachapreague, Virginia",
+    "Kawasaki, Kanagawa"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     14,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    15,
+    1,
+    1
+   ],
+   "law": "World War II"
+  },
+  {
+   "page": "Waterville, Wisconsin",
+   "truth": "Marriage",
+   "options": [
+    "Marriage",
+    "Frankfort, Pepin County, Wisconsin",
+    "United States Constitution",
+    "Asia",
+    "List of countries by population density"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    10,
+    10,
+    2,
+    2,
+    2
+   ],
+   "law": null
+  },
+  {
+   "page": "Thomas and Olga de Hartmann",
+   "truth": "Views from the Real World",
+   "options": [
+    "Mount Elbrus",
+    "Centre Georges Pompidou",
+    "Sochi",
+    "Views from the Real World",
+    "A Midsummer Night's Dream"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    10,
+    10,
+    2
+   ],
+   "law": null
+  },
+  {
+   "page": "List of Test cricket records",
+   "truth": "Mark Taylor (cricketer)",
+   "options": [
+    "Pope John Paul II",
+    "Sydney",
+    "Mark Taylor (cricketer)",
+    "Order of the British Empire",
+    "Auckland"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "law": null
+  },
+  {
+   "page": "Robert Simpson (store founder)",
+   "truth": "Cat",
+   "options": [
+    "David I of Scotland",
+    "Oakville, Ontario",
+    "Scottish Green Party",
+    "Maine",
+    "Cat"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    0
+   ],
+   "law": "Cat"
+  },
+  {
+   "page": "Stalag 17",
+   "truth": "Academy Award for Best Supporting Actor",
+   "options": [
+    "Lilies of the Field",
+    "Academy Award for Best Supporting Actor",
+    "Gloria Swanson",
+    "IBM",
+    "Hitachi, Ltd."
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     4,
+     1,
+     0
+    ],
+    [
+     2,
+     3,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    5,
+    30,
+    6,
+    1,
+    1
+   ],
+   "law": "Academy Award for Best Supporting Actor"
+  },
+  {
+   "page": "Limburg (Belgium)",
+   "truth": "Hechtel-Eksel",
+   "options": [
+    "Berlin Conference",
+    "Horst aan de Maas",
+    "Gooik",
+    "Hechtel-Eksel",
+    "Treaty of London, 1839"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    6,
+    10,
+    24,
+    6
+   ],
+   "law": "Hechtel-Eksel"
+  },
+  {
+   "page": "Phil Zimmermann",
+   "truth": "Cryptography",
+   "options": [
+    "NSFNet",
+    "DirecTV",
+    "History of the Internet",
+    "Cryptography",
+    "Informatics"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    28,
+    2
+   ],
+   "law": "Cryptography"
+  },
+  {
+   "page": "American Popular Revolutionary Alliance",
+   "truth": "Bolivia",
+   "options": [
+    "Argentina",
+    "Japanese",
+    "Economic geography",
+    "Sandinista National Liberation Front",
+    "Bolivia"
+   ],
+   "evidence": [
+    [
+     5,
+     6,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     4,
+     3,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    15,
+    1,
+    1,
+    5,
+    5
+   ],
+   "law": "Argentina"
+  },
+  {
+   "page": "Duplain Township, Michigan",
+   "truth": "Census",
+   "options": [
+    "Articles of Confederation",
+    "Census",
+    "Australia",
+    "Grosse Pointe Farms, Michigan",
+    "Richmond, Virginia"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    0,
+    2,
+    2,
+    2
+   ],
+   "law": "Census"
+  },
+  {
+   "page": "Safford, Arizona",
+   "truth": "Graham County, Arizona",
+   "options": [
+    "Carrie Fisher",
+    "Graham County, Arizona",
+    "World War I",
+    "United States Senate",
+    "1 E-1 m\u00b2"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    16,
+    2,
+    2,
+    2
+   ],
+   "law": "Graham County, Arizona"
+  },
+  {
+   "page": "Pedro Bay, Alaska",
+   "truth": "Lake and Peninsula Borough, Alaska",
+   "options": [
+    "European Union",
+    "Gross domestic product",
+    "Augustine of Hippo",
+    "21st century",
+    "Lake and Peninsula Borough, Alaska"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    16
+   ],
+   "law": "Lake and Peninsula Borough, Alaska"
+  },
+  {
+   "page": "Norberg Municipality",
+   "truth": "Mining",
+   "options": [
+    "Mining",
+    "19th century",
+    "Finland",
+    "Carbon",
+    "Kalmar County"
+   ],
+   "evidence": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    0,
+    2,
+    2,
+    2,
+    2
+   ],
+   "law": "Mining"
+  },
+  {
+   "page": "Tatooine",
+   "truth": "Han Solo",
+   "options": [
+    "Han Solo",
+    "Antarctica",
+    "Michael Stackpole",
+    "1960s",
+    "Shanghai"
+   ],
+   "evidence": [
+    [
+     8,
+     16,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    31,
+    1,
+    1,
+    1,
+    5
+   ],
+   "law": "Han Solo"
+  },
+  {
+   "page": "History of the Gambia",
+   "truth": "Commonwealth of Nations",
+   "options": [
+    "French language",
+    "John I Tzimisces",
+    "Constitution of Sweden",
+    "Azores",
+    "Commonwealth of Nations"
+   ],
+   "evidence": [
+    [
+     6,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    1,
+    1,
+    1,
+    2
+   ],
+   "law": null
+  },
+  {
+   "page": "Lycaon",
+   "truth": "Laothoe",
+   "options": [
+    "1 E8 m\u00b2",
+    "Nemesis (mythology)",
+    "William Cowper",
+    "Golden Fleece",
+    "Laothoe"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    14,
+    2,
+    6,
+    22
+   ],
+   "law": "Laothoe"
+  },
+  {
+   "page": "Sydney Harbour Bridge",
+   "truth": "Hell Gate Bridge",
+   "options": [
+    "Hell Gate Bridge",
+    "Karachi",
+    "The Age",
+    "Tang Dynasty",
+    "Old Norse language"
+   ],
+   "evidence": [
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    16,
+    2,
+    14,
+    2,
+    2
+   ],
+   "law": "Hell Gate Bridge"
+  },
+  {
+   "page": "Chris Robinson",
+   "truth": "Goldie Hawn",
+   "options": [
+    "Goldie Hawn",
+    "Alan Freed",
+    "Dutch language",
+    "UPN",
+    "February"
+   ],
+   "evidence": [
+    [
+     2,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    15,
+    1,
+    1,
+    1,
+    5
+   ],
+   "law": "Goldie Hawn"
+  },
+  {
+   "page": "Rosemount, Minnesota",
+   "truth": "Square mile",
+   "options": [
+    "Pittsburg, California",
+    "Judaism",
+    "Delhi",
+    "Han Dynasty",
+    "Square mile"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    0
+   ],
+   "law": "Square mile"
+  },
+  {
+   "page": "Coulee Dam, Washington",
+   "truth": "Square mile",
+   "options": [
+    "Mount Rainier",
+    "Square mile",
+    "Benton County, Washington",
+    "Electric City, Washington",
+    "Interstate 5"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    0,
+    10,
+    10,
+    2
+   ],
+   "law": "Square mile"
+  },
+  {
+   "page": "West Memphis 3",
+   "truth": "Homicide",
+   "options": [
+    "St. Anger",
+    "Homicide",
+    "Generation X",
+    "Psychology",
+    "Discharge"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    0,
+    2,
+    34,
+    2
+   ],
+   "law": "Homicide"
+  },
+  {
+   "page": "State Line City, Indiana",
+   "truth": "United States Census Bureau",
+   "options": [
+    "Soviet Union",
+    "United States Census Bureau",
+    "Monogamy",
+    "Morganatic marriage",
+    "God"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "law": null
+  },
+  {
+   "page": "ITER",
+   "truth": "Greenpeace",
+   "options": [
+    "Greenpeace",
+    "Hindu",
+    "Galicia (Spain)",
+    "Korea",
+    "Leonid Brezhnev"
+   ],
+   "evidence": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    44,
+    1,
+    1,
+    35,
+    1
+   ],
+   "law": null
+  },
+  {
+   "page": "Panama Lewis",
+   "truth": "Aaron Pryor",
+   "options": [
+    "Floyd Patterson",
+    "New Year's Eve",
+    "Aaron Pryor",
+    "Annie Lennox",
+    "Kurtis Blow"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    12,
+    2,
+    2
+   ],
+   "law": "Aaron Pryor"
+  },
+  {
+   "page": "Register",
+   "truth": "Register, Georgia",
+   "options": [
+    "Register, Georgia",
+    "Finnish language",
+    "Japan",
+    "Electric light",
+    "Latin alphabet"
+   ],
+   "evidence": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    0,
+    2,
+    2,
+    2,
+    2
+   ],
+   "law": "Register, Georgia"
+  },
+  {
+   "page": "Nicholson Township, Wyoming County, Pennsylvania",
+   "truth": "United States Census Bureau",
+   "options": [
+    "21st century",
+    "United States Census Bureau",
+    "United States dollar",
+    "East Timor",
+    "Nuclear family"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    15,
+    1,
+    1,
+    1
+   ],
+   "law": "United States Census Bureau"
+  },
+  {
+   "page": "Paul McCartney",
+   "truth": "Bass guitar",
+   "options": [
+    "Clarinet",
+    "Northern Ireland",
+    "King's College London",
+    "Bass guitar",
+    "Pablo Honey"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     11,
+     6,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     1,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    15,
+    1,
+    21,
+    5
+   ],
+   "law": null
+  },
+  {
+   "page": "2003 QQ47",
+   "truth": "Torino Scale",
+   "options": [
+    "Torino Scale",
+    "Office for National Statistics",
+    "Star Trek",
+    "Philippines",
+    "Apollo 15"
+   ],
+   "evidence": [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    32,
+    2,
+    2,
+    2,
+    2
+   ],
+   "law": "Torino Scale"
+  },
+  {
+   "page": "Marshall County, Tennessee",
+   "truth": "Geographic references",
+   "options": [
+    "Engagement",
+    "Costa Rica",
+    "Otto von Bismarck",
+    "Geographic references",
+    "Grand Canyon National Park"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    12,
+    2
+   ],
+   "law": "Geographic references"
+  },
+  {
+   "page": "Pederasty",
+   "truth": "Marsilio Ficino",
+   "options": [
+    "Celtic F.C.",
+    "Sturm und Drang",
+    "World Economic Forum",
+    "Alexander the Great",
+    "Marsilio Ficino"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     14,
+     3,
+     1,
+     0
+    ],
+    [
+     3,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    1,
+    31,
+    5
+   ],
+   "law": "Alexander the Great"
+  },
+  {
+   "page": "Thomas Hood",
+   "truth": "John Clare",
+   "options": [
+    "Thames Gateway",
+    "Hesiod",
+    "Hampstead",
+    "John Clare",
+    "Sex Pistols"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    12,
+    2
+   ],
+   "law": "John Clare"
+  },
+  {
+   "page": "Hove Mobile Park, North Dakota",
+   "truth": "Population density",
+   "options": [
+    "United States Marshals Service",
+    "Preston",
+    "Los Angeles Times",
+    "Population density",
+    "American English"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    0,
+    2
+   ],
+   "law": "Population density"
+  },
+  {
+   "page": "Gavrila Romanovich Derzhavin",
+   "truth": "Catherine II of Russia",
+   "options": [
+    "Pliny the Elder",
+    "Black Sea",
+    "Russian Revolution of 1917",
+    "Catherine II of Russia",
+    "NKVD"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    0,
+    2
+   ],
+   "law": "Catherine II of Russia"
+  },
+  {
+   "page": "Easley, South Carolina",
+   "truth": "Marriage",
+   "options": [
+    "Mormon",
+    "Marriage",
+    "Euro",
+    "William I of England",
+    "World War II"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    15,
+    1,
+    1,
+    1
+   ],
+   "law": "Marriage"
+  },
+  {
+   "page": "Port Angeles, Washington",
+   "truth": "Population density",
+   "options": [
+    "Justinian I",
+    "Kerala",
+    "Population density",
+    "Finland",
+    "Islam"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    0,
+    2,
+    2
+   ],
+   "law": "Population density"
+  },
+  {
+   "page": "Clarke County, Alabama",
+   "truth": "Alabama",
+   "options": [
+    "Chinese language",
+    "Lansing, Michigan",
+    "William Tecumseh Sherman",
+    "Alabama",
+    "FIPS state code"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     3,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    1,
+    47,
+    1
+   ],
+   "law": "Alabama"
+  },
+  {
+   "page": "Football at the 1904 Summer Olympics",
+   "truth": "Tom Taylor",
+   "options": [
+    "Johnson, Oklahoma",
+    "Tom Taylor",
+    "Louisiana Purchase Exposition",
+    "Habitat '67",
+    "Montreal"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    0,
+    15,
+    1,
+    1
+   ],
+   "law": "Tom Taylor"
+  },
+  {
+   "page": "Ira Flatow",
+   "truth": "Talk of the Nation - Science Friday",
+   "options": [
+    "List of medical abbreviations",
+    "Sweden",
+    "Talk of the Nation - Science Friday",
+    "Switzerland",
+    "Washington, D.C."
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    2,
+    29,
+    1,
+    6
+   ],
+   "law": "Talk of the Nation - Science Friday"
+  },
+  {
+   "page": "Pope Anterus",
+   "truth": "Pope",
+   "options": [
+    "Philip the Arab",
+    "Pope",
+    "Tourist destinations of Sardinia",
+    "Antipope John XXIII",
+    "Giuseppe Garibaldi"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    9,
+    43,
+    1,
+    9,
+    1
+   ],
+   "law": "Pope"
+  },
+  {
+   "page": "Maringouin, Louisiana",
+   "truth": "Population density",
+   "options": [
+    "United Kingdom",
+    "Population density",
+    "Annulment",
+    "Same-sex marriage",
+    "Grosse Tete, Louisiana"
+   ],
+   "evidence": [
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    3,
+    0,
+    1,
+    1,
+    13
+   ],
+   "law": "Population density"
+  },
+  {
+   "page": "Agusan del Norte",
+   "truth": "Surigao del Sur",
+   "options": [
+    "Batanes",
+    "Las Pi\u00f1as City",
+    "Europe",
+    "Surigao del Sur",
+    "Brunei"
+   ],
+   "evidence": [
+    [
+     2,
+     5,
+     0,
+     0
+    ],
+    [
+     1,
+     3,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     7,
+     10,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    5,
+    5,
+    1,
+    31,
+    1
+   ],
+   "law": "Surigao del Sur"
+  },
+  {
+   "page": "Leando, Iowa",
+   "truth": "Population density",
+   "options": [
+    "IBM",
+    "Christianity",
+    "Rutgers University",
+    "South Korea",
+    "Population density"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    2,
+    0
+   ],
+   "law": "Population density"
+  },
+  {
+   "page": "History of Poland",
+   "truth": "Baltic Sea",
+   "options": [
+    "Russian Revolution of 1917",
+    "Bauhaus",
+    "Baltic Sea",
+    "Londoner",
+    "AK-47"
+   ],
+   "evidence": [
+    [
+     7,
+     3,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     22,
+     5,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    5,
+    1,
+    15,
+    1,
+    1
+   ],
+   "law": "Baltic Sea"
+  },
+  {
+   "page": "Steeplechase",
+   "truth": "Bedlam",
+   "options": [
+    "BBC",
+    "Sahara",
+    "Bedlam",
+    "Miami tribe",
+    "Pacific Ocean"
+   ],
+   "evidence": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    3,
+    1,
+    0,
+    1,
+    1
+   ],
+   "law": "Bedlam"
+  },
+  {
+   "page": "Powersville, Missouri",
+   "truth": "Square mile",
+   "options": [
+    "Square mile",
+    "Napoleon I of France",
+    "United States Department of Commerce",
+    "American Revolutionary War",
+    "IBM"
+   ],
+   "evidence": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    0,
+    2,
+    2,
+    14,
+    2
+   ],
+   "law": "Square mile"
+  },
+  {
+   "page": "Tom Stoppard",
+   "truth": "Radio",
+   "options": [
+    "Russian Revolution of 1917",
+    "University of Edinburgh",
+    "Transportation in Russia",
+    "H. G. Wells",
+    "Radio"
+   ],
+   "evidence": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    3,
+    1,
+    1,
+    1,
+    0
+   ],
+   "law": "Radio"
+  },
+  {
+   "page": "Powers Township, Minnesota",
+   "truth": "Cass County, Minnesota",
+   "options": [
+    "Cass County, Minnesota",
+    "Generation",
+    "White wedding",
+    "Herman Hollerith",
+    "Athens"
+   ],
+   "evidence": [
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    16,
+    2,
+    2,
+    2,
+    2
+   ],
+   "law": "Cass County, Minnesota"
+  },
+  {
+   "page": "1260s",
+   "truth": "Mathematics",
+   "options": [
+    "Devon",
+    "Omar Sharif",
+    "Theodosius I",
+    "Alexander I of Yugoslavia",
+    "Mathematics"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    1,
+    3,
+    1,
+    1
+   ],
+   "law": null
+  },
+  {
+   "page": "Worthington, Massachusetts",
+   "truth": "United States Census Bureau",
+   "options": [
+    "University of Massachusetts Amherst",
+    "Polyandry",
+    "United States Census Bureau",
+    "Java (island)",
+    "Smith College"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    9,
+    1,
+    11,
+    1,
+    9
+   ],
+   "law": "United States Census Bureau"
+  },
+  {
+   "page": "Appleton City, Missouri",
+   "truth": "United States Census Bureau",
+   "options": [
+    "United States Census Bureau",
+    "Russia",
+    "Religious aspects of marriage",
+    "Germany",
+    "Adultery"
+   ],
+   "evidence": [
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    14,
+    2,
+    1,
+    2,
+    1
+   ],
+   "law": null
+  },
+  {
+   "page": "Wheeler, Texas",
+   "truth": "Poverty line",
+   "options": [
+    "Napoleon I of France",
+    "Poverty line",
+    "United States Department of Commerce",
+    "United Kingdom",
+    "Lagos"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    0,
+    1,
+    3,
+    1
+   ],
+   "law": "Poverty line"
+  },
+  {
+   "page": "Rush, New York",
+   "truth": "Per capita income",
+   "options": [
+    "Rhode Island",
+    "Asia",
+    "Per capita income",
+    "Java (island)",
+    "Virgin"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    0,
+    2,
+    2
+   ],
+   "law": "Per capita income"
+  },
+  {
+   "page": "Cambridge, Iowa",
+   "truth": "Story County, Iowa",
+   "options": [
+    "Belgium",
+    "Story County, Iowa",
+    "Miss Piggy",
+    "Germany",
+    "Kingdom of Israel"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    16,
+    1,
+    3,
+    1
+   ],
+   "law": "Story County, Iowa"
+  },
+  {
+   "page": "GSU",
+   "truth": "Grambling, Louisiana",
+   "options": [
+    "Lookout Mountain, Georgia",
+    "Separation of powers",
+    "Midnight in the Garden of Good and Evil",
+    "Grambling, Louisiana",
+    "Young Harris, Georgia"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    0,
+    2
+   ],
+   "law": "Grambling, Louisiana"
+  },
+  {
+   "page": "Maritimes",
+   "truth": "New Brunswick",
+   "options": [
+    "Ojibwa",
+    "New Brunswick",
+    "Biddeford, Maine",
+    "List of Nova Scotia premiers",
+    "Edward German"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     35,
+     13,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    47,
+    1,
+    5,
+    1
+   ],
+   "law": "New Brunswick"
+  },
+  {
+   "page": "Irwinton, Georgia",
+   "truth": "Per capita income",
+   "options": [
+    "Church",
+    "IBM",
+    "Alaska",
+    "Per capita income",
+    "European Union"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    0,
+    2
+   ],
+   "law": "Per capita income"
+  },
+  {
+   "page": "Bonnie Canino",
+   "truth": "Knockout",
+   "options": [
+    "Nation of Islam",
+    "Knockout",
+    "Coconut Creek, Florida",
+    "Wilton Manors, Florida",
+    "Jackie Gleason"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    0,
+    2,
+    14,
+    2
+   ],
+   "law": "Knockout"
+  },
+  {
+   "page": "28th century BC",
+   "truth": "27th century BC",
+   "options": [
+    "Omar Sharif",
+    "1300s BC",
+    "Antarctica",
+    "27th century BC",
+    "Zagazig"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    30,
+    2
+   ],
+   "law": "27th century BC"
+  },
+  {
+   "page": "Ron Burton",
+   "truth": "Northwestern University",
+   "options": [
+    "Cincinnati Bengals",
+    "United States Marine Corps",
+    "Louisiana State University",
+    "Canadian Football League",
+    "Northwestern University"
+   ],
+   "evidence": [
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "words": [
+    2,
+    1,
+    1,
+    2,
+    32
+   ],
+   "law": "Northwestern University"
+  },
+  {
+   "page": "Devi",
+   "truth": "Tiger",
+   "options": [
+    "Tiger",
+    "Kali Yuga",
+    "Assyrian people",
+    "Jainism",
+    "Vegetarianism"
+   ],
+   "evidence": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    0,
+    5,
+    1,
+    15,
+    5
+   ],
+   "law": "Tiger"
+  },
+  {
+   "page": "Hawthorne, New York",
+   "truth": "Per capita income",
+   "options": [
+    "Taiwan",
+    "Thornwood, New York",
+    "Religious aspects of marriage",
+    "Vermont",
+    "Per capita income"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    15,
+    1,
+    1,
+    0
+   ],
+   "law": "Per capita income"
+  },
+  {
+   "page": "Oldsmar, Florida",
+   "truth": "Square mile",
+   "options": [
+    "Polygamy",
+    "Square mile",
+    "Russia",
+    "France",
+    "Belleair Shore, Florida"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    0,
+    2,
+    2,
+    13
+   ],
+   "law": "Square mile"
+  },
+  {
+   "page": "Big stick diplomacy",
+   "truth": "Western Hemisphere",
+   "options": [
+    "University of California, Santa Barbara",
+    "Western Hemisphere",
+    "United States House of Representatives",
+    "Scrooge McDuck",
+    "Colombia"
+   ],
+   "evidence": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    9,
+    1,
+    9,
+    9,
+    3
+   ],
+   "law": null
+  },
+  {
+   "page": "Sung Wong Toi",
+   "truth": "Kai Tak Airport",
+   "options": [
+    "Operation Compass",
+    "Mongolia",
+    "Maginot Line",
+    "Kai Tak Airport",
+    "Communism"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    2,
+    2,
+    2,
+    30,
+    2
+   ],
+   "law": "Kai Tak Airport"
+  },
+  {
+   "page": "List of basic critical theory topics",
+   "truth": "Late capitalism",
+   "options": [
+    "Jonah",
+    "University of California, San Diego",
+    "Late capitalism",
+    "Victorian era",
+    "John Gay"
+   ],
+   "evidence": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "words": [
+    1,
+    3,
+    0,
+    1,
+    1
+   ],
+   "law": "Late capitalism"
+  }
+ ]
+}

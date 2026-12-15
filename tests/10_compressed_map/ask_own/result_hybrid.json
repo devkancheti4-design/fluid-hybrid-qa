@@ -1,0 +1,3180 @@
+{
+ "res": {
+  "RELATED": {
+   "asked": 100,
+   "right": 100,
+   "wrong": 0,
+   "dont_know": 0,
+   "avg_ms": 0.5339958700824354,
+   "avg_pieces": 0.76
+  },
+  "LINE": {
+   "asked": 100,
+   "right": 100,
+   "wrong": 0,
+   "dont_know": 0,
+   "avg_ms": 0.33159711994812824,
+   "avg_pieces": 1.0
+  },
+  "PATH": {
+   "asked": 100,
+   "right": 90,
+   "wrong": 0,
+   "dont_know": 10,
+   "avg_ms": 1267.3465866499828,
+   "avg_pieces": 20.43
+  }
+ },
+ "rows": {
+  "RELATED": [
+   {
+    "q": "does Brandonville, Pennsylvania relate to United States Census Bureau?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 1.0556659999565454,
+    "pieces": 0
+   },
+   {
+    "q": "does Lorenzo di Pierfrancesco de' Medici relate to Null space?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 1.0061249995487742,
+    "pieces": 1
+   },
+   {
+    "q": "does Augusta Township, Michigan relate to Michigan?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.573416999031906,
+    "pieces": 0
+   },
+   {
+    "q": "does Naevius Sutorius Macro relate to Empanda?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.6141249996289844,
+    "pieces": 1
+   },
+   {
+    "q": "does Alfred Thayer Mahan relate to Commander?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.7687090001127217,
+    "pieces": 0
+   },
+   {
+    "q": "does Anderson, Burnett County, Wisconsin relate to Bennington, New York?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 1.063083998815273,
+    "pieces": 1
+   },
+   {
+    "q": "does Moran Township, Minnesota relate to Square mile?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.5769580002379371,
+    "pieces": 1
+   },
+   {
+    "q": "does North Fork Village, Ohio relate to Stake?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 1.1304170002404135,
+    "pieces": 1
+   },
+   {
+    "q": "does Three great nobles relate to Meiji Restoration?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 1.4595840002584737,
+    "pieces": 0
+   },
+   {
+    "q": "does Spring Grove, Illinois relate to Harajuku?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.6945419991097879,
+    "pieces": 1
+   },
+   {
+    "q": "does Chiral anomaly relate to John Stewart Bell?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.5669580004905583,
+    "pieces": 0
+   },
+   {
+    "q": "does Regional Bus and Rail Company of Canton Ticino relate to 1523?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.4394170009618392,
+    "pieces": 1
+   },
+   {
+    "q": "does Holland, Ohio relate to Marriage?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.4171250002400484,
+    "pieces": 0
+   },
+   {
+    "q": "does Ferrite relate to Extension?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.3555830007826444,
+    "pieces": 1
+   },
+   {
+    "q": "does Marshall Township, Michigan relate to United States Census Bureau?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.37112499921931885,
+    "pieces": 0
+   },
+   {
+    "q": "does Carol I of Romania relate to United States presidential election, 1988?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.6377089994202834,
+    "pieces": 1
+   },
+   {
+    "q": "does Heikkala Lake, Minnesota relate to 2000?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.5126249998284038,
+    "pieces": 1
+   },
+   {
+    "q": "does Charadriidae relate to Red Lick, Texas?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.5125420011609094,
+    "pieces": 1
+   },
+   {
+    "q": "does Hattie McDaniel relate to Los Angeles, California?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.29895800071244594,
+    "pieces": 0
+   },
+   {
+    "q": "does Tokeland, Washington relate to Brabant?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.3648750007414492,
+    "pieces": 1
+   },
+   {
+    "q": "does Krakatoa relate to Sanskrit?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.5409999994299142,
+    "pieces": 0
+   },
+   {
+    "q": "does 212 BC relate to Society of Composers, Authors, and Music Publishers of Canada?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.4879589996562572,
+    "pieces": 1
+   },
+   {
+    "q": "does Boston Herald relate to Federal Communications Commission?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.5090410013508517,
+    "pieces": 0
+   },
+   {
+    "q": "does Nablus relate to Substantia nigra?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.6891249995533144,
+    "pieces": 1
+   },
+   {
+    "q": "does Atkinson, Maine relate to Population density?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.3215420001652092,
+    "pieces": 1
+   },
+   {
+    "q": "does Otta relate to Sint-Niklaas?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.4731249991891673,
+    "pieces": 1
+   },
+   {
+    "q": "does Points of sail relate to Vector (spatial)?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.6030000004102476,
+    "pieces": 1
+   },
+   {
+    "q": "does XML Metadata Interchange relate to Amadeus?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.618332998783444,
+    "pieces": 1
+   },
+   {
+    "q": "does SQLite relate to Database transaction?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.7517500016547274,
+    "pieces": 1
+   },
+   {
+    "q": "does Otto Jespersen relate to Mule?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.6096249999245629,
+    "pieces": 1
+   },
+   {
+    "q": "does Texas Revolution relate to December 11?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 1.0302919999958249,
+    "pieces": 1
+   },
+   {
+    "q": "does Underground (film) relate to IAR 80?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.5272500002320157,
+    "pieces": 1
+   },
+   {
+    "q": "does Selbstopfer relate to Heinkel He 111?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.38412499998230487,
+    "pieces": 0
+   },
+   {
+    "q": "does South Atlantic League relate to Gilda Radner?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.5024579986638855,
+    "pieces": 1
+   },
+   {
+    "q": "does USS Charleston (C-2) relate to 1890?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.6194590005179634,
+    "pieces": 1
+   },
+   {
+    "q": "does Exeter, Maine relate to Saumagen?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.4006669987575151,
+    "pieces": 1
+   },
+   {
+    "q": "does Jeffersonville, New York relate to 2005?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.38712500099791214,
+    "pieces": 1
+   },
+   {
+    "q": "does Candlemas relate to UNIVAC 1102?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.7148339991545072,
+    "pieces": 1
+   },
+   {
+    "q": "does QwaQwa relate to Afrikaans?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.236917001529946,
+    "pieces": 0
+   },
+   {
+    "q": "does Bauerfield International Airport relate to Albrecht von Wallenstein?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.4653330015571555,
+    "pieces": 1
+   },
+   {
+    "q": "does 40s BC relate to Gaius Cassius Longinus?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.49504100024932995,
+    "pieces": 0
+   },
+   {
+    "q": "does Erich H\u00fcckel relate to Aframomum melegueta?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.44999999954598024,
+    "pieces": 1
+   },
+   {
+    "q": "does Arbre du T\u00e9n\u00e9r\u00e9 relate to Sacred?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.4713750004157191,
+    "pieces": 1
+   },
+   {
+    "q": "does Neutronium relate to Jo Guest?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.6263750001380686,
+    "pieces": 1
+   },
+   {
+    "q": "does Ocean Township, Monmouth County, New Jersey relate to Census?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.5104579995531822,
+    "pieces": 1
+   },
+   {
+    "q": "does The Right to Be Lazy relate to Elkhart, Illinois?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.38579200008825865,
+    "pieces": 1
+   },
+   {
+    "q": "does War of 1812 relate to June 18?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 1.4177909997670213,
+    "pieces": 1
+   },
+   {
+    "q": "does Jacob Neusner relate to Labyrinth seal?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 1.1417909990996122,
+    "pieces": 1
+   },
+   {
+    "q": "does Combined Locks, Wisconsin relate to Square mile?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.3194999990228098,
+    "pieces": 1
+   },
+   {
+    "q": "does Port (computing) relate to Scalpel?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.5110839992994443,
+    "pieces": 1
+   },
+   {
+    "q": "does Onslow County, North Carolina relate to Half Moon, North Carolina?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.4619589999492746,
+    "pieces": 0
+   },
+   {
+    "q": "does Ledyard, Iowa relate to V\u00e4nern?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.504915999044897,
+    "pieces": 1
+   },
+   {
+    "q": "does J\u0113kabpils District relate to Lithuania?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.4850000004807953,
+    "pieces": 0
+   },
+   {
+    "q": "does Empanda relate to Robert Blake (admiral)?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.36970899964217097,
+    "pieces": 1
+   },
+   {
+    "q": "does Hermann Hoth relate to 1948?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.5153749989403877,
+    "pieces": 1
+   },
+   {
+    "q": "does Cascade, Wisconsin relate to Bluescreen?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.521333999131457,
+    "pieces": 1
+   },
+   {
+    "q": "does Sunset relate to Equator?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.505582998812315,
+    "pieces": 1
+   },
+   {
+    "q": "does Falkland Islands relate to Colin Dexter?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.7997920001798775,
+    "pieces": 1
+   },
+   {
+    "q": "does John MacLean relate to British Columbia?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.5184169986023335,
+    "pieces": 0
+   },
+   {
+    "q": "does Christopher Wren relate to Boeing 737?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.6287079995672684,
+    "pieces": 1
+   },
+   {
+    "q": "does Philadelphia Stars relate to United States Football League?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.4598340001393808,
+    "pieces": 0
+   },
+   {
+    "q": "does Tu Matauenga relate to CONELRAD?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.4671660008170875,
+    "pieces": 1
+   },
+   {
+    "q": "does Tobyhanna Township, Pennsylvania relate to Marriage?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.1737910006340826,
+    "pieces": 0
+   },
+   {
+    "q": "does IDM relate to Menasha (town), Wisconsin?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.43075000030512456,
+    "pieces": 1
+   },
+   {
+    "q": "does Constantine Township, Michigan relate to 2000?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.30087500090303365,
+    "pieces": 1
+   },
+   {
+    "q": "does Libertarian survivalist relate to Offside (rugby)?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.38545799907296896,
+    "pieces": 1
+   },
+   {
+    "q": "does CD-ROM relate to Personal computer?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.7751670000288868,
+    "pieces": 1
+   },
+   {
+    "q": "does PCAA relate to Pioneer Valley?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.5318750008882489,
+    "pieces": 1
+   },
+   {
+    "q": "does Dannebrog, Nebraska relate to Poverty line?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.5455000009533251,
+    "pieces": 1
+   },
+   {
+    "q": "does Lower Oder Valley National Park relate to Livingston Parish, Louisiana?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.5380000002332963,
+    "pieces": 1
+   },
+   {
+    "q": "does List of colleges and universities starting with I relate to Iran?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.3252080005040625,
+    "pieces": 0
+   },
+   {
+    "q": "does Pap smear relate to Leopold II of Belgium?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.49575000048207585,
+    "pieces": 1
+   },
+   {
+    "q": "does Amrish Puri relate to 2005?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.4124590013816487,
+    "pieces": 1
+   },
+   {
+    "q": "does VISOR relate to East Kilbride?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.5030829997849651,
+    "pieces": 1
+   },
+   {
+    "q": "does Herdt relate to 1940?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.3175000001647277,
+    "pieces": 1
+   },
+   {
+    "q": "does Pope Sergius III relate to When Father Was Away on Business?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.39104200004658196,
+    "pieces": 1
+   },
+   {
+    "q": "does Cleveland, England relate to January 11?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.5304580008669291,
+    "pieces": 1
+   },
+   {
+    "q": "does \u00c9tienne Baluze relate to John Pentland Mahaffy?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.5079589991510147,
+    "pieces": 1
+   },
+   {
+    "q": "does Germanite relate to Sulfide?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.4719160006061429,
+    "pieces": 1
+   },
+   {
+    "q": "does Rond\u00f4nia relate to The Importance of Being Earnest?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.5994590010232059,
+    "pieces": 1
+   },
+   {
+    "q": "does Goodnight Scrub National Park relate to Brisbane?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.35833400033880025,
+    "pieces": 0
+   },
+   {
+    "q": "does 956 relate to Ram Swarup?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.5055830006313045,
+    "pieces": 1
+   },
+   {
+    "q": "does South Gull Lake, Michigan relate to Census-designated place?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.30374999914783984,
+    "pieces": 0
+   },
+   {
+    "q": "does Athos relate to The Yardbirds?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.33479200101282913,
+    "pieces": 1
+   },
+   {
+    "q": "does Goldendale, Washington relate to Marriage?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.2210830007243203,
+    "pieces": 0
+   },
+   {
+    "q": "does Military of the Czech Republic relate to United States Secretary of Homeland Security?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.5285420011205133,
+    "pieces": 1
+   },
+   {
+    "q": "does Heritage relate to Inheritance?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.21795900102006271,
+    "pieces": 0
+   },
+   {
+    "q": "does Dillonvale, Jefferson County, Ohio relate to Rolling, Wisconsin?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.3547910000634147,
+    "pieces": 1
+   },
+   {
+    "q": "does Kolob Arch relate to Sandstone?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.5222500003583264,
+    "pieces": 1
+   },
+   {
+    "q": "does Compatibilism and incompatibilism relate to Pelham, New York?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.5671250000887085,
+    "pieces": 1
+   },
+   {
+    "q": "does Falling relate to Weight?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.44279099893174134,
+    "pieces": 1
+   },
+   {
+    "q": "does Smithton, Pennsylvania relate to Jane Addams?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.2819580004143063,
+    "pieces": 1
+   },
+   {
+    "q": "does Phrenic nerve relate to Angina?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.5077080004411982,
+    "pieces": 1
+   },
+   {
+    "q": "does Schumann relate to Saint Patrick's Day?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.37708399941038806,
+    "pieces": 1
+   },
+   {
+    "q": "does Mae Hong Son Province relate to Salween River?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.547542000276735,
+    "pieces": 0
+   },
+   {
+    "q": "does H\u014dnaunau-N\u0101po'opo'o, Hawai'i relate to Ernst Johann von Biron?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.4767080008605262,
+    "pieces": 1
+   },
+   {
+    "q": "does Grayson Perry relate to Pottery?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.2835830000549322,
+    "pieces": 1
+   },
+   {
+    "q": "does Lake Wildwood, California relate to Charles Clarke?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.504208999700495,
+    "pieces": 1
+   },
+   {
+    "q": "does Frederick Christian, Elector of Saxony relate to 1722?",
+    "answer": true,
+    "truth": true,
+    "right": true,
+    "ms": 0.39129100150603335,
+    "pieces": 1
+   },
+   {
+    "q": "does Irem (company) relate to Mr. Magoo's Christmas Carol?",
+    "answer": false,
+    "truth": false,
+    "right": true,
+    "ms": 0.576750000618631,
+    "pieces": 1
+   }
+  ],
+  "LINE": [
+   {
+    "q": "show the line where List of Biosphere Reserves in the United Kingdom relates to World Network of Biosphere Reserves",
+    "answer": "*[[World Network of Biosphere Reserves]]",
+    "right": true,
+    "dk": false,
+    "ms": 0.2836250005202601,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Charleston, Tennessee relates to Square mile",
+    "answer": "According to the [[United States Census Bureau]], the city has a total area of 2.7 [[square kilometer|km&sup2;]] (1.0 [[square mile|mi&sup2;]]).  2.5 km&sup2; (1.0 mi&sup2;) of it is land and 0.2 km&sup2; (0.1 mi&sup2;) of it is water.  The total area is 5.77% water.",
+    "right": true,
+    "dk": false,
+    "ms": 0.28320899946265854,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Offenbach relates to Rhineland-Palatinate",
+    "answer": "* The municipality and ''Verwaltungsgememeinschaft'' [[Offenbach, Rhineland-Palatinate|Offenbach]] (Queich) in the district [[Suedliche Weinstrasse|S\u00fcdliche Weinstra\u00dfe]], [[Rhineland-Palatinate]]",
+    "right": true,
+    "dk": false,
+    "ms": 0.32441700022900477,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where GCUBO relates to Spain",
+    "answer": "or \"'''G'''ranada '''G'''NU/Linux user '''G'''roup\") is a [[Spain|Spanish]] nonprofit association promoting [[free software]] in the [[Andalucia|Andalusian]] province of [[Granada]]. It is considered the official [[Linux User Group]] in the city of Granada, analogous to [[Hispalinux]] in the whole country.",
+    "right": true,
+    "dk": false,
+    "ms": 0.263916999756475,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where John Owen (theologian) relates to William Lilly",
+    "answer": "During his eight years of official Oxford life Owen showed himself a firm disciplinarian, thorough in his methods, though, as [[John Locke]] testifies, the Aristotelian traditions in education underwent no change. With [[Philip Nye]] he unmasked the popular [[astrologer]], [[William Lilly]], and in spite of his share in condemning two [[Quaker]]esses to be whipped for disturbing the peace, his rule was not intolerant. [[Anglican]] services were conducted here and there, and at Christ Church itself the Anglican chaplain remained in the college. While little encouragement was given to a spirit of free inquiry, Puritanism at Oxford was not simply an attempt to force education and culture into \"the leaden moulds of Calvinistic theology.\"  Owen, unlike many of his contemporaries, was more interested in the [[New Testament]] than in the [[Old Testament|Old]]. During his Oxford years he wrote ''Justitia Divina'' (1653), an exposition of the [[dogma]] that God cannot forgive sin without an atonement; Communion with God (1657), which has been called a \"piece of wise-drawn mysticism\"; ''Doctrine of the Saints' Perseverance'' (1654), his final attack on Arminianism; ''Vindiciae Evangelicae'', a treatise written by order of the Council of State against [[Socinianism]] as expounded by [[John Biddle]]; ''On the Mortification of Sin in Believers'' (1656), an introspective and analytic work; Schism (1657), one of the most readable of all his writings; Of Temptation (1658), an attempt to recall [[Puritanism]] to its cardinal spiritual attitude from the jarring anarchy of [[sectarianism]] and the pharisaism which had followed on popularity and threatened to destroy the early simplicity.",
+    "right": true,
+    "dk": false,
+    "ms": 0.34587499976623803,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Timeline of U.S. attack on Afghanistan in November 2001 relates to United States Marine Corps",
+    "answer": "U.S. [[United States Marine Corps|Marine]]s landed in force by [[helicopter]] at an airbase south of [[Kandahar]] and began preparing it for fixed wing aircraft. They also occupied the main road between Kandahar and Pakistan.",
+    "right": true,
+    "dk": false,
+    "ms": 0.27645800037134904,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Minority government relates to 1968",
+    "answer": "An alternative arrangement is a looser alliance of parties, exemplified with  [[Sweden]]. There the long governing Social-Democrats have governed with more or, mostly, less formal support from other parties; in the mid-[[20th century]] from Agrarians, after [[1968]] from Communists, and more recently from Greens and ex-Communists, and have thus been able to retain executive power and (in practice) legislative initiative.  This is also common in Canada where parties can rarely cooperate enough to form a coalition, but will have loose agreements. Minority governments ruled Canada from 1921 to 1930, 1957 to 1958, 1962 to 1968, 1972 to 1974, 1979 to 1980.  Most recently, in [[2004]], the [[Liberal Party of Canada|Liberals]] were elected into a minority government; it lasted to the end of [[2005]], when on [[28 November]] it lost a [[vote of no confidence]] and was dissolved the following day. However, on [[23 January]] [[2006]], Canadians elected a second straight minority government (albeit with the [[Conservative Party of Canada|Conservatives]] leading it this time around).",
+    "right": true,
+    "dk": false,
+    "ms": 0.4113750001124572,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Hannibal (village), New York relates to Population density",
+    "answer": "As of the [[census]]{{GR|2}} of [[2000]], there are 542 people, 213 households, and 138 families residing in the village.  The [[population density]] is 183.6/km&sup2; (476.5/mi&sup2;).  There are 235 housing units at an average density of 79.6/km&sup2; (206.6/mi&sup2;).  The racial makeup of the village is 98.89% [[White (U.S. Census)|White]]), 0.55% [[African American (U.S. Census)|Black]] or [[Race (U.S. Census)|African American]], 0.37% [[Native American (U.S. Census)|Native American]], 0.00% [[Asian (U.S. Census)|Asian]], 0.00% [[Pacific Islander (U.S. Census)|Pacific Islander]], 0.00% from [[Race (U.S. Census)|other races]], and 0.18% from two or more races.  0.55% of the population are [[Hispanic (U.S. Census)|Hispanic]] or [[Latino (U.S. Census)|Latino]] of any race.",
+    "right": true,
+    "dk": false,
+    "ms": 0.2789999998640269,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where East Coventry Township, Pennsylvania relates to Marriage",
+    "answer": "There are 1,649 households out of which 32.7% have children under the age of 18 living with them, 66.5% are [[Marriage|married couples]] living together, 6.8% have a female householder with no husband present, and 24.4% are non-families. 20.4% of all households are made up of individuals and 9.2% have someone living alone who is 65 years of age or older.  The average household size is 2.64 and the average family size is 3.05.",
+    "right": true,
+    "dk": false,
+    "ms": 0.37533300019276794,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Stephenville, Texas relates to Marriage",
+    "answer": "There are 5,906 households out of which 26.0% have children under the age of 18 living with them, 42.9% are [[Marriage|married couples]] living together, 8.1% have a female householder with no husband present, and 45.9% are non-families. 35.0% of all households are made up of individuals and 12.0% have someone living alone who is 65 years of age or older.  The average household size is 2.24 and the average family size is 2.97.",
+    "right": true,
+    "dk": false,
+    "ms": 0.3920839990314562,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Nickle Resolution relates to 1867",
+    "answer": "Shortly after the end of a year of celebrations marking the [[centenary]] of Canada's nationhood, begun with the creation of the [[Dominion of Canada]] in [[1867]], the policies enunciated in 1919 by the Nickle Resolution were reaffirmed when, in [[1968]], [[Prime Minister of Canada|Prime Minister]] [[Lester B. Pearson]]'s government published \"''Regulations respecting the acceptance and wearing by Canadians of [[Commonwealth of Nations|Commonwealth]] and foreign orders, decorations and medals''\". ",
+    "right": true,
+    "dk": false,
+    "ms": 0.8253329997387482,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Jungfraubahn relates to February 21",
+    "answer": "Starting from approximately [[1860]] there were many different plans for a mountain railway on the [[Jungfrau]], which failed due to financial problems. In [[1894]], the industrialist [[Adolf Guyer-Zeller]] received a concession for a rack railway, which began from the railway station of the [[Wengernalpbahn]] (WAB) at [[Kleine Scheidegg]], with a long tunnel through the [[Eiger]] and [[M\u00f6nch]] up to the summit of the Jungfrau. In [[1896]] construction began.  The construction work preceded briskly. In [[1898]] the Jungfraubahn opened as far as the [[Eigergletscher]] station, at the foot of the [[Eiger]]. But it wasn't until [[February 21]], [[1912]], sixteen years after works commenced, when the tunneling crew finally broke through the glacier in Jungfraujoch. The station at Junfraujoch was inaugurated on [[August 1]], [[1912]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.3377089997229632,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Military of Morocco relates to Morocco",
+    "answer": "*[[Morocco]]",
+    "right": true,
+    "dk": false,
+    "ms": 0.4309999985707691,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Connersville, Indiana relates to Square mile",
+    "answer": "According to the [[United States Census Bureau]], the city has a total area of 21.1 [[square kilometer|km&sup2;]] (8.1 [[square mile|mi&sup2;]]).  21.1 km&sup2; (8.1 mi&sup2;) of it is land and 0.12% is water.",
+    "right": true,
+    "dk": false,
+    "ms": 0.25529100093990564,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where South Cle Elum, Washington relates to Census",
+    "answer": "As of the [[census]]{{GR|2}} of [[2000]], there are 457 people, 185 households, and 123 families residing in the town.  The [[population density]] is 420.1/km&sup2; (1,089.5/mi&sup2;).  There are 210 housing units at an average density of 193.1/km&sup2; (500.6/mi&sup2;).  The racial makeup of the town is 94.09% [[White (U.S. Census)|White]], 0.00% [[African American (U.S. Census)|African American]], 1.31% [[Native American (U.S. Census)|Native American]], 0.22% [[Asian (U.S. Census)|Asian]], 0.00% [[Pacific Islander (U.S. Census)|Pacific Islander]], 2.41% from [[Race (U.S. Census)|other races]], and 1.97% from two or more races.  4.38% of the population are [[Hispanic (U.S. Census)|Hispanic]] or [[Latino (U.S. Census)|Latino]] of any race.",
+    "right": true,
+    "dk": false,
+    "ms": 0.03600000127335079,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Homyel relates to Chernobyl",
+    "answer": "'''Homiel''', or '''Homel''', ([[Belarusian language|Cyrillic]] '''\u0413\u043e\u0301\u043c\u0435\u043b\u044c'''; [[Russian language|Russian]]: ''\u0413\u043e\u0301\u043c\u0435\u043b\u044c'', [[transliteration]]: ''G\u00f3mel<nowiki>'</nowiki>'') is the second-largest city of [[Belarus]] and the main city of [[Homiel Province]]. It has a population of 481,000 ([[2005]] estimate). Homiel is situated in the southeastern part of the country, on the right bank of [[So\u017e]] river, close to the border to [[Ukraine]] and to [[Chernobyl]] nuclear power plant. The coordinates of the centre of Gomel are {{coor d|52.4|N|30.9|E|region:by}}.",
+    "right": true,
+    "dk": false,
+    "ms": 0.17699999989417847,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Euphoria Morning relates to 1997",
+    "answer": "\"Can't Change Me\" was nominated for \"Best Male Rock Vocal Performance\" at the 2000 [[Grammy]] Awards.  \"Wave Goodbye\" was written as a tribute to [[Jeff Buckley]], who drowned in [[1997]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.32233400088443886,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Group cohomology relates to Abelian group",
+    "answer": "A general paradigm in group theory is that a group ''G'' should be studied via its [[group representation]]s. A slight generalization of those representations are the ''G''-modules: a ''G''-module is an [[abelian group]] ''M'' together with a [[group action]] of ''G'' on ''M'', with every element of ''G'' acting as an automorphism of ''M''. In the sequel we will write ''G'' multiplicatively and ''M'' additively.",
+    "right": true,
+    "dk": false,
+    "ms": 0.4757090009661624,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where African hip hop relates to Senegal",
+    "answer": "In [[1985]] hip-hop reached [[Senegal]], a [[French language|French]]-speaking country in [[West Africa]]. Some of the first Senegalese rappers were M.C. Lida, M.C. Solaar, and Positive Black Soul, who mixed rap with Mbalax, a type of music that has been played in West Africa for centuries. During the late 1980s-early 1990s rap started to escalate all over Africa. Each region had a new type of style of hip-hop. Rap elements are also found in [[Kwaito]], a new genre based on [[house music]] which developed in [[South Africa]] in the 1990s.",
+    "right": true,
+    "dk": false,
+    "ms": 0.2766250017884886,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where History of Croatia relates to 1868",
+    "answer": "Following [[the Revolutions of 1848 in Habsburg areas]] and the creation of the dual monarchy of [[Austria-Hungary]], Croatia lost its domestic autonomy, despite the contributions of its ban [[Josip Jela\u010di\u0107|Jela\u010di\u0107]] in quenching the Hungarian rebellion. Croatian autonomy was restored in [[1868]] with the Hungarian\u2013Croatian Settlement which wasn't particularly favorable for the Croatians.",
+    "right": true,
+    "dk": false,
+    "ms": 0.4567500000121072,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where USS Indianapolis (SSN-697) relates to Los Angeles class submarine",
+    "answer": "'''USS ''Indianapolis'' (SSN-697)''', a [[Los Angeles class submarine|''Los Angeles''-class submarine]], was the second ship of the [[United States Navy]] to be named for [[Indianapolis, Indiana]]. The contract to build her was awarded to the [[Electric Boat]] Division of [[General Dynamics]] Corporation in [[Groton, Connecticut]] on [[24 January]] [[1972]] and her keel was laid down on [[19 October]] [[1974]].  She was [[ship naming and launching|launched]] on [[30 July]] [[1977]] sponsored by Mrs. William G. Bray, and [[ship commissioning|commissioned]] on [[5 January]] [[1980]], with Commander Harry P. Salmon, Jr., in command.",
+    "right": true,
+    "dk": false,
+    "ms": 0.44966600034967996,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where On-hook relates to Telephone",
+    "answer": "# The condition that exists when a [[telephone]] or other [[user]] instrument is not in use, ''i.e.'', when idle waiting for a call. Note:  on-hook originally referred to the storage of an idle telephone receiver, ''i.e.'', separate [[earpiece]], on a switchhook. The weight of the receiver depresses the spring loaded switchhook thereby disconnecting the idle instrument from the [[telephone line]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.37254100061545614,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Acadia National Park relates to January 19",
+    "answer": "The park was created as '''Sieur de Monts National Monument''' on [[July 8]], [[1916]], administered by the [[National Park Service]]. On [[February 26]], [[1919]], it became a [[U.S. national park|national park]], with the name '''Lafayette National Park''' in honor of the [[Marquis de Lafayette]], an influential French supporter of the [[American Revolution]]. The park's name was changed to '''Acadia National Park''' on [[January 19]], [[1929]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.42050000047311187,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Harveys Lake, Pennsylvania relates to Population density",
+    "answer": "As of the [[census]]{{GR|2}} of [[2000]], there are 2,888 people, 1,185 households, and 791 families residing in the borough.  The [[population density]] is 208.4/km&sup2; (540.1/mi&sup2;).  There are 1,735 housing units at an average density of 125.2/km&sup2; (324.5/mi&sup2;).  The racial makeup of the borough is 98.10% [[White (U.S. Census)|White]], 0.14% [[African American (U.S. Census)|African American]], 0.31% [[Native American (U.S. Census)|Native American]], 0.38% [[Asian (U.S. Census)|Asian]], 0.03% [[Pacific Islander (U.S. Census)|Pacific Islander]], 0.31% from [[Race (U.S. Census)|other races]], and 0.73% from two or more races.  0.76% of the population are [[Hispanic (U.S. Census)|Hispanic]] or [[Latino (U.S. Census)|Latino]] of any race.",
+    "right": true,
+    "dk": false,
+    "ms": 0.27762500030803494,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where MusicBrainz relates to GNU General Public License",
+    "answer": "MusicBrainz's core data (artists, tracks, albums, etc) is in the [[public domain]], and additional content including moderation data is placed under the [[Open Audio License]] (which is a [[Creative Commons]] non-commercial share-and-share-alike license). The server software is covered by the [[GNU General Public License]]. However, MusicBrainz uses a binary version of the Relatable TRM server, of which the source code is proprietary. The MusicBrainz client [[software library]], ''TunePimp'', is licensed under the [[GNU Lesser General Public License]], which allows use of the code in proprietary software products.",
+    "right": true,
+    "dk": false,
+    "ms": 0.40016700040723663,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where St Benet's Hall, Oxford relates to United Kingdom",
+    "answer": "      <text xml:space=\"preserve\">'''St Benet's Hall''' is a [[Permanent Private Hall]] at the [[University of Oxford]] in the [[United Kingdom]]. It is a [[Benedictine]] establishment, which concentrates on allowing Catholic students, specifically monks, to study as undergraduates within the university.",
+    "right": true,
+    "dk": false,
+    "ms": 0.16845800018927548,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Persian people relates to Canada",
+    "answer": "[[Canada]]:<br> &nbsp;&nbsp;  88,000 [http://www12.statcan.ca/english/census01/products/highlight/ETO/Table1.cfm?Lang=E&T=501&GV=1&GID=0]<br>",
+    "right": true,
+    "dk": false,
+    "ms": 0.44645799971476663,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Echo sounding relates to Temperature",
+    "answer": "Most charted [[ocean]] depths use an average or standard sound speed. Where greater accuracy is required average and even seasonal standards may be applied to ocean regions. For high accuracy depths, usually restricted to special purpose or scientific surveys, a sensor may be lowered to observe the factors ([[temperature]], [[pressure]] and [[salinity]]) used to calculate [[sound speed]] and thus determine the actual sound speed in the local water column.",
+    "right": true,
+    "dk": false,
+    "ms": 0.4080830003658775,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Glottal stop relates to Prefix",
+    "answer": "In [[Dutch language|Dutch]], the glottal stop is not phonemic, but it is inserted in multi-[[morpheme|morphemic]] words before morphemes that begin with a vowel, for example ''beamen'' (\"to endorse\"), where the glottal stop is inserted after the [[prefix]] \"be-\".",
+    "right": true,
+    "dk": false,
+    "ms": 0.4825409996556118,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Estonian language relates to Germanic languages",
+    "answer": "Although the Estonian and [[English language]]s are of completely different origins (leaving out the highly controversial [[Nostratic]] and [[Proto-World language]] theories), one can identify many similar words in the two languages. This is primarily due to the fact that the Estonian language has borrowed nearly one third of its vocabulary from [[Germanic languages]], including about 15% of the total number of word roots in modern Estonian which were borrowed from [[Middle Low German]] (Low Saxon) during the period of [[History_of_Estonia#The_Middle_Ages|German rule]] in Estonia.",
+    "right": true,
+    "dk": false,
+    "ms": 0.504249999721651,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where The Bob Newhart Show relates to NBC",
+    "answer": "The first was a [[comedy]] [[variety show]] which ran from [[1961]] to [[1962]] on [[NBC]].  The second, more well-known program, was a [[situation comedy]] which aired on [[CBS]] from [[1972]] through [[1978]].  Neither is to be confused with the series ''[[Newhart]]'' or ''[[Bob (television)|Bob]]'', other series starring [[Bob Newhart]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.3280420005467022,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where San Remo conference relates to Balfour Declaration, 1917",
+    "answer": "The conference broadly reaffirmed the terms of the Anglo-French [[Sykes-Picot Agreement]] of [[16 May]] [[1916]] for the region's partition and the [[Balfour Declaration, 1917|Balfour Declaration]] of [[2 November]] [[1917]], under which the British government had undertaken to favour the establishment of a Jewish national home in Palestine without prejudice to the civil and religious rights of existing non-Jewish communities in Palestine, or the rights and political status enjoyed by Jews in any other country. The conference's decisions were embodied in the stillborn [[Treaty of S\u00e8vres]] (Section VII, Art 94-97). As Turkey rejected this treaty, the conference's decisions were only finally confirmed by the Council of the [[League of Nations]] on [[24 July]] [[1922]] and the 1924 [[Treaty of Lausanne]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.2793750009004725,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Minot, Maine relates to Marriage",
+    "answer": "There are 794 households out of which 41.6% have children under the age of 18 living with them, 69.6% are [[Marriage|married couples]] living together, 7.2% have a female householder with no husband present, and 18.6% are non-families. 12.2% of all households are made up of individuals and 5.3% have someone living alone who is 65 years of age or older.  The average household size is 2.82 and the average family size is 3.03.",
+    "right": true,
+    "dk": false,
+    "ms": 0.14566600111720618,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Glen Carbon, Illinois relates to United States Census Bureau",
+    "answer": "According to the [[United States Census Bureau]], the village has a total area of 19.3 [[square kilometer|km&sup2;]] (7.5 [[square mile|mi&sup2;]]).  19.2 km&sup2; (7.4 mi&sup2;) of it is land and 0.1 km&sup2; (0.04 mi&sup2;) of it is water.  The total area is 0.54% water.",
+    "right": true,
+    "dk": false,
+    "ms": 0.2580839991424,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Good Friday relates to Easter",
+    "answer": "|date=Friday immediately preceding [[Easter]] Sunday",
+    "right": true,
+    "dk": false,
+    "ms": 0.4545419997157296,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Charles Carroll of Carrollton relates to Catholicism",
+    "answer": "'''Charles Carroll of Carrollton''' ([[September 19]] [[1737]]&ndash;[[November 14]] [[1832]]) was a lawyer and politician from [[Maryland]] who was a delegate to the [[Continental Congress]] and later a [[United States]] [[United States Senate|Senator]]. He was the last surviving and only [[Catholicism|Catholic]] signer of the [[United States Declaration of Independence|Declaration of Independence]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.2278339998156298,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Mikhail Tarielovich Loris-Melikov relates to Administration",
+    "answer": "Count '''Mikhail Tarielovich Loris-Melikov''' (\u0433\u0440\u0430\u0444 \u041c\u0438\u0445\u0430\u0438\u043b \u0422\u0430\u0440\u0438\u0435\u043b\u043e\u0432\u0438\u0447 \u041b\u043e\u0440\u0438\u0441-\u041c\u0435\u043b\u0438\u043a\u043e\u0432) ([[1825]]? -  [[1888]]), [[Russia]]n [[statesman]], General of the Cavalry, [[Adjutant General]] of the [[Svita]], son of an [[Armenian people|Armenia]]n merchant, was born at [[Tbilisi | Tiflis]] in 1825 or 1826, and educated in [[St Petersburg]], first in the Lazarev School of Oriental Languages, and afterwards in the Guards' Cadet Institute. He joined a [[hussar]] regiment, and four years afterwards (1847) he was sent to the [[Caucasus]], where he remained for more than twenty years, and made for himself during troublous times the reputation of a distinguished cavalry officer and an able [[administration | administrator]]. In the latter capacity, though a keen soldier, he aimed always at preparing the warlike and turbulent population committed to his charge for the transition from military to normal civil administration, and in this work his favourite instrument was the schoolmaster. ",
+    "right": true,
+    "dk": false,
+    "ms": 0.30116699963400606,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Armenian Secret Army for the Liberation of Armenia relates to April 25",
+    "answer": "Hagop Hagopian was assassinated in his [[Athens]] home on [[April 25]], [[1988]] by a Turkish agent,(Tarakchian died of [[cancer]] in 1980) and the group fell into inactivity and internal schisms, associating more closely with the [[Kurdistan Workers Party|PKK]] {{fact}}. The ASALA was passified successfuly by a series of attacks by the [[Mill\u00ee \u0130stihbarat Te\u015fkil\u00e2t\u0131|Turkish National Intelligence Organization]] (''MIT''), some carried out by [[Abdullah \u00c7atl\u0131]], leader of the ultra-nationalist [[Grey Wolves]], which worked in cooperation with the MIT and with [[Gladio]] \"stay-behind\" NATO secret paramilitary organizations {{ref|Mondediplomatique}}.",
+    "right": true,
+    "dk": false,
+    "ms": 0.3311669988761423,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Pulp magazine relates to Wood pulp",
+    "answer": "The name \"pulp\" comes from the cheap [[wood pulp]] paper on which such magazines were printed. Magazines printed on better paper and usually offering family-oriented content were often called \"glossies\" or \"slicks\". Pulps were the successor to the \"[[penny dreadful]]s\", \"[[dime novel]]s\", and short fiction magazines of the [[1800s|nineteenth century]]. Although many respected writers wrote for pulps, the magazines are perhaps best remembered for their fast-paced, lurid, [[sensationalism|sensational]] and [[exploitation fiction|exploitative stories]] and thrilling cover art. Modern [[comic book]]s are sometimes considered a descendent of \"hero pulps\"; pulp magazines often featured illustrated novel-length stories of heroic characters such as [[the Shadow]], [[Doc Savage]], and [[the Phantom Detective]]. However the pulps were aimed more at adult readers whereas comic books have traditionally been written for children and adolescents.",
+    "right": true,
+    "dk": false,
+    "ms": 0.285916999928304,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Northern Crusades relates to 1227",
+    "answer": "* [[Estonians]], [[Latgalians]] and [[Livonians]] (by the [[German people|Germans]] and [[Danes]], [[1193]]&ndash;[[1227]]), ",
+    "right": true,
+    "dk": false,
+    "ms": 0.34820899963960983,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Dover, Florida relates to United States Census Bureau",
+    "answer": "According to the [[United States Census Bureau]], the community has a total area of 6.8 [[square kilometer|km&sup2;]] (2.6 [[square mile|mi&sup2;]]).  6.8 km&sup2; (2.6 mi&sup2;) of it is land and 0.1 km&sup2; (0.04 mi&sup2;) of it is water.  The total area is 1.14% water.",
+    "right": true,
+    "dk": false,
+    "ms": 0.28104099874326494,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Giles Gilbert Scott relates to 1928",
+    "answer": "*Church of St Michael, [[Ashford, Surrey]] ([[1928]]; uncompleted)",
+    "right": true,
+    "dk": false,
+    "ms": 0.21679200108337682,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Window (computing) relates to Windows XP",
+    "answer": "[[Image:Windows XP GUI.JPG|thumb|250px|An example of a graphical user interface in [[Windows XP]], with the ''My Music'' window displayed]]",
+    "right": true,
+    "dk": false,
+    "ms": 0.4239169993525138,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Abida relates to Arab",
+    "answer": "and apparently the chief of an [[Arab]] tribe.",
+    "right": true,
+    "dk": false,
+    "ms": 0.3635829998529516,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where John Glen Wardrop relates to Nash equilibrium",
+    "answer": "The concepts are related to the idea of [[Nash equilibrium]] in [[game theory]] developed separately. However in transportation networks, there are many players, making the analysis more difficult than in games with small numbers of players.",
+    "right": true,
+    "dk": false,
+    "ms": 0.29400000130408444,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where West Frankfort, Illinois relates to Square mile",
+    "answer": "According to the [[United States Census Bureau]], the city has a total area of 12.3 [[square kilometer|km&sup2;]] (4.8 [[square mile|mi&sup2;]]).  12.3 km&sup2; (4.8 mi&sup2;) of it is land and 0.21% is water.",
+    "right": true,
+    "dk": false,
+    "ms": 0.23462500030291267,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Sean McMullen relates to 2005",
+    "answer": "      <text xml:space=\"preserve\">[[Image:Sean McMullen 2005.JPG|thumb|200px|At the [[63rd World Science Fiction Convention]] in [[Glasgow]], August [[2005]]]]",
+    "right": true,
+    "dk": false,
+    "ms": 0.2930829996330431,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Word (disambiguation) relates to Microsoft Word",
+    "answer": "*In computer applications,  a shortened named for [[Microsoft Word]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.3991670000687009,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where JOHNNIAC relates to John von Neumann",
+    "answer": "The '''JOHNNIAC''' or '''''John''' (v. '''N'''eumann) '''I'''ntegrator and '''A'''utomatic '''C'''omputer'', an early computer built by [[RAND]], was based on the [[IAS machine|IAS]] architecture developed by [[John von Neumann]] and named in his honor. As with all computers of its era, it was a one of a kind machine that could not exchange programs with other computers (even other [[IAS machine]]s).",
+    "right": true,
+    "dk": false,
+    "ms": 0.34120900090783834,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Aurora, South Dakota relates to Square mile",
+    "answer": "According to the [[United States Census Bureau]], the town has a total area of 1.2 [[square kilometer|km&sup2;]] (0.5 [[square mile|mi&sup2;]]).  1.2 km&sup2; (0.5 mi&sup2;) of it is land and none of the area is covered with water.",
+    "right": true,
+    "dk": false,
+    "ms": 0.24979200134112034,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Palikir relates to Capital",
+    "answer": "      <text xml:space=\"preserve\">'''Palikir''' (population approx. 9,900) is the [[capital]] of the [[Federated States of Micronesia]]. It is located on the [[island]] of [[Pohnpei]]. Palikir is located at 6&deg;55' North, 158&deg;9' East (6.91667, 158.15). [http://earth-info.nga.mil/gns/html/cntry_files.html]",
+    "right": true,
+    "dk": false,
+    "ms": 0.24870800007192884,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Pauls Valley, Oklahoma relates to Per capita income",
+    "answer": "The median income for a household in the city is $26,654, and the median income for a family is $32,348. Males have a median income of $27,014 versus $18,965 for females. The [[per capita income]] for the city is $15,553.  20.7% of the population and 12.9% of families are below the [[poverty line]].  Out of the total population, 23.0% of those under the age of 18 and 17.7% of those 65 and older are living below the poverty line.",
+    "right": true,
+    "dk": false,
+    "ms": 0.26950000028591603,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Bergelmir relates to Ymir",
+    "answer": "      <text xml:space=\"preserve\">In [[Norse mythology]], '''Bergelmir''' was a son of [[Thrudgelmir]]. He and his wife were the only [[frost giant]]s to survive the deluge of Bergelmir's grandfather's ([[Ymir]]) blood. They crawled into a hollow tree trunk and survived, then founded a new race of frost giants.",
+    "right": true,
+    "dk": false,
+    "ms": 0.27270799910183996,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Sams\u00f8 relates to Ballad",
+    "answer": "On this island, [[Saxo Grammaticus]] relates that there was a legendary battle when the Swedish champion [[Hjalmar]] and his friend [[Orvar-Odd]] fought against the twelve sons of the Swedish beserker [[Arngrim]]. This battle was once famous, since it also figures in [[Faroese]] [[ballad]]s, in [[Orvar-Odd]]'s saga and in [[Hervarar saga]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.2934160002041608,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where 867 relates to 9th century",
+    "answer": "| align=\"center\" | <small>'''[[Centuries]]:'''</small> <br> [[8th century]] - '''[[9th century]]''' - [[10th century]]",
+    "right": true,
+    "dk": false,
+    "ms": 0.29295899912540335,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where 695 relates to 670s",
+    "answer": "| align=\"center\" colspan=2 | <small>'''[[Decades]]:'''</small> <br>  [[660s]] [[670s]] [[680s]] - '''[[690s]]''' - [[700s]] [[710s]] [[720s]]",
+    "right": true,
+    "dk": false,
+    "ms": 0.2888330000132555,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Paola relates to Venezuela",
+    "answer": "**[[Venezuela]]",
+    "right": true,
+    "dk": false,
+    "ms": 0.2517499997338746,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Bucks Fizz relates to Cocktail",
+    "answer": "*A [[bucks fizz (cocktail)|bucks fizz]] [[cocktail]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.2290840002387995,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where 8.3 relates to Windows 95",
+    "answer": "      <text xml:space=\"preserve\">'''8.3''' is a common shorthand for the limits on [[filename]] length imposed by the [[File Allocation Table|FAT]] [[file system]] used by [[DOS]] and versions of [[Microsoft Windows]] prior to [[Windows 95]] and [[Windows NT]] 3.5.  Similar file naming schemes have also existed on earlier [[CP/M]] and on some [[Data General]] and [[Digital Equipment Corporation]] [[minicomputer]] operating systems.",
+    "right": true,
+    "dk": false,
+    "ms": 0.28383300013956614,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Reform Party of Canada relates to Conservative Party of Canada",
+    "answer": "The creation of the Canadian Alliance, and its eventual merger in 2003 with the [[Progressive Conservative Party of Canada|Progressive Conservative Party]] to form the new [[Conservative Party of Canada]], alienated some of the old Reform populists, leading to the creation of a new \"Reform Association of Canada\".",
+    "right": true,
+    "dk": false,
+    "ms": 0.4934169992338866,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where L'extentialisme est un humanisme relates to Existence",
+    "answer": "In his text, Sartre says that the key defining point of Existentialism is that the [[existence]] of a person comes chronologically before his or her [[essence]]. In simple terms, this means that, although that person exists, there is nothing to dictate that person's character, goals in life, and so on. Only the person themselves can define their essence:",
+    "right": true,
+    "dk": false,
+    "ms": 0.4154170001129387,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Diable Tonnere relates to Thunder",
+    "answer": "      <text xml:space=\"preserve\">In [[Haiti]]an [[Voodoo|Vodun]], '''Diable Tonnere''' is a [[loa]] ([[deity]]) who presides over [[thunder]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.5177909988560714,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Sonia Johnson relates to Ronald Reagan",
+    "answer": "Johnson's excommunication coincided with her divorce from Rick Johnson. They were parents of four but Rick was involved in an [[affair]] with another woman and successfully asked for a [[collaborative divorce]]. In the [[U.S. presidential election, 1984|1984 elections]], she became the [[Citizens Party (United States)|U.S. Citizens Party]] national candidate for the position of [[President of the United States]]. The election was won by incumbent President [[Ronald Reagan]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.3026249996764818,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Tielt-Winge relates to Flemish Brabant",
+    "answer": "      <text xml:space=\"preserve\">'''Tielt-Winge''' is a [[municipality]] located in the [[Belgium|Belgian]] province of [[Flemish Brabant]]. The municipality comprises the towns of [[Houwaart]], [[Meensel-Kiezegem]], [[Sint-Joris-Winge]] and [[Tielt (Tielt-Winge)|Tielt]]. On [[January 1]] [[2005]] Tielt-Winge had a total population of 9,931. The total area is 44.16 [[square kilometre|km&sup2;]] which gives a [[population density]] of 224.90 inhabitants per km&sup2;.",
+    "right": true,
+    "dk": false,
+    "ms": 0.28420799935702235,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Cistercians relates to Port-Royal",
+    "answer": "In all there are about 100 Cistercian monasteries and about 4700 monks, including lay brothers. There have always been a large number of Cistercian nuns; the first nunnery was founded at [[Tart]] in the diocese of [[Langres]], [[1125]]; at the period of their widest extension there are said to have been 900 nunneries, and the communities were very large. The [[nun]]s were devoted to contemplation and also did field-work. In [[Spain]] and France certain Cistercian [[abbess]]es had extraordinary privileges. Numerous reforms took place among the nuns. The best known of all Cistercian [[convent]]s was probably [[Port-Royal]], reformed by [[Ang\u00e9lique Arnaud]], and associated with the story of the [[Jansenism|Jansenist controversy]]. After all the troubles of the 19th century there still exist 100 Cistercian nunneries with 3000 nuns, choir and lay; of these, 15 nunneries with 900 nuns are Trappist.",
+    "right": true,
+    "dk": false,
+    "ms": 0.6871669993415708,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Squid (disambiguation) relates to Rocket Power",
+    "answer": "*the nickname for one of the characters on the ''[[Rocket Power]]'' cartoon show. ",
+    "right": true,
+    "dk": false,
+    "ms": 0.14979200022935402,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Burbank, Los Angeles County, California relates to County",
+    "answer": "| [[County]]",
+    "right": true,
+    "dk": false,
+    "ms": 0.44491699918580707,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Mare Vaporum relates to Latitude",
+    "answer": "![[Latitude]]",
+    "right": true,
+    "dk": false,
+    "ms": 0.3324999997857958,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Georges Perec relates to University of Paris",
+    "answer": "He started writing reviews and essays for ''[[Nouvelle Revue Fran\u00e7aise]]'' and ''[[Les Lettres Nouvelles]]'', prominent [[literary]] [[publication]]s, while studying [[history]] and [[sociology]]  at the [[University of Paris|Sorbonne]]. In [[1958]]-59 Perec served in the army, and married Paulette Petras after being discharged. They spent one year (1960-1961) in Sfax (Tunisia), where Paulette worked as a teacher. ",
+    "right": true,
+    "dk": false,
+    "ms": 0.3680829995573731,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where May Day relates to Global",
+    "answer": "May Day is designated '''[[Labor Day|International Workers' Day]]'''. It is indeed an [[Global|international]] holiday in many countries, but not English-speaking countries such as the United States and the United Kingdom. In most of the world, except in the US, [[Labor Day]] is celebrated on the 1st of May in remembrance of the 1886 [[Haymarket Riot]]. The adoption of May Day by [[socialism|socialists]] (and later also the [[communism|communists]]) as their primary holiday cements official resistance to this holiday in the US. The US government has also attempted to create other holidays for the day of 1 May, in order to further discourage the celebration of May Day. [[Canada]], [[Australia]], and [[New Zealand]]  also celebrate [[Labour Day]] on different dates; that has to do with how the holiday originated in those countries. {{see|Loyalty Day|Law Day}}",
+    "right": true,
+    "dk": false,
+    "ms": 0.2589169998827856,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Sellafield relates to Kraftwerk",
+    "answer": "German band [[Kraftwerk]] opened the song ''Radioactivity'' on their June [[2005]] [[live album]] ''[[Minimum-Maximum]]'' with an audio clip criticizing the Sellafield-2 reactor for radiation released into the atmosphere during typical operation and the dangers of reprocessing plutonium in regard to [[nuclear proliferation]]. However, it should be noted that that there is no reactor called \"Sellafield-2\" on the site and they may be referring to the [[Windscale]] piles or [[Calder Hall]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.46483300138788763,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where String relates to Protein",
+    "answer": "* A string of [[amino acid]]s is called a [[peptide]] or [[protein]]",
+    "right": true,
+    "dk": false,
+    "ms": 0.43158299922652077,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Groupie relates to Cameron Crowe",
+    "answer": "Perhaps the best-known work dealing with groupies is the [[2000]] [[Cameron Crowe]] movie, [[Almost Famous]].  Groupie is defined in that movie [http://www.dailyscript.com/scripts/almost_famous.html as follows:]  \"'Groupies' sleep with rock stars because they want to be near somebody famous.\"  Later, a character, looking at some groupies, says:  \"They don't even know what it is to be a fan.  You know, to truly love some silly little piece of music, or some band, so much that it hurts.\"",
+    "right": true,
+    "dk": false,
+    "ms": 0.28229100098542403,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Remsen, Iowa relates to Poverty line",
+    "answer": "The median income for a household in the city is $37,950, and the median income for a family is $48,250. Males have a median income of $32,841 versus $21,094 for females. The [[per capita income]] for the city is $17,465.  5.7% of the population and 3.3% of families are below the [[poverty line]].  Out of the total population, 6.3% of those under the age of 18 and 6.3% of those 65 and older are living below the poverty line.",
+    "right": true,
+    "dk": false,
+    "ms": 0.17829199896368664,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Slovenian relates to Slovenians",
+    "answer": "* the '''[[Slovenians]]''' or '''Slovenes''', an ethnic group (Slovenian: ''Slovenci'', singular ''Slovenec'')",
+    "right": true,
+    "dk": false,
+    "ms": 0.2450419997330755,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Waterbury, Connecticut relates to 1900",
+    "answer": "|[[1900]] ",
+    "right": true,
+    "dk": false,
+    "ms": 0.474374999612337,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Packet Switch Stream relates to Telecommunications network",
+    "answer": "      <text xml:space=\"preserve\">In the UK, an [[X.25]]-based [[packet-switched]] [[telecommunications network|network]], provided by [[British Telecom]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.24274999850604217,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where The Grave relates to Lee Marvin",
+    "answer": "*[[Lee Marvin]], [[James Best]], [[Lee Van Cleef]], [[Strother Martin]]",
+    "right": true,
+    "dk": false,
+    "ms": 0.23337499987974297,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Longsword relates to 1854",
+    "answer": "Modern scholars often divide them into the [[German school of swordsmanship|German school]], beginning with   [[MS 3227a]] (ca. 1389, containing the system of [[Johannes Liechtenauer]]), followed by some 50 others, notably [[Hans Talhoffer]]'s illustrated manuscripts of the mid 15th century of the [[German school of swordsmanship|German school]], and the [[Italian school of swordsmanship|Italian school]], with [[Fiore dei Liberi]]'s ''[[Flos Duellatorum]]'' (1410) and [[Fillipo Vadi|Fillipo Vadi's]] ''[[De Arte Gladiatoria Dimicandi]]'' (1485). Both schools declined in the late 16th century, with the later Italian masters focusing on [[rapier]] fencing. The last known German manual to include longsword teaching was that of [[Jacob Sutor|Jakob Sutor]], published in [[1612]]. In Italy, spadone instruction lingered on in spite of the popularity of the rapier, at least into the mid-17th century (Alfieri's ''Lo Spadone'' of [[1653]]), with a late treatise of the \"two handed sword\" by one [[Giuseppe Colombani]], a dentist in [[Venice]] dating to [[1711]]. A tradition of teaching based on this may have survived into 19th and 20th century Italy [[stick fighting]], e.g. with  Giuseppe Cerri's ''Trattato teorico e pratico della scherma di bastone'' of [[1854]]. However, there can be no doubt that the heyday of the longsword was over by 1500. Only recently did publications of longswords training manuals resume, with works by [[Christian H. Tobler]] (2001, 2004) and Lindholm and Sv\u00e4rd (2003) for the German tradition and [[Guy Windsor]] (2004) for the Italian.",
+    "right": true,
+    "dk": false,
+    "ms": 0.3702080011862563,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Sanders County, Montana relates to Census",
+    "answer": "As of the [[census]][[Geographic references#2|<sup>2</sup>]] of [[2000]], there are 10,227 people, 4,273 households, and 2,897 families residing in the county.  The [[population density]] is 1/km&sup2; (4/mi&sup2;).  There are 5,271 housing units at an average density of 1/km&sup2; (2/mi&sup2;).  The racial makeup of the county is 91.91% [[Race (U.S. census)|White]], 0.13% [[Race (U.S. census)|Black]] or [[Race (U.S. census)|African American]], 4.74% [[Race (U.S. census)|Native American]], 0.30% [[Race (U.S. census)|Asian]], 0.01% [[Race (U.S. census)|Pacific Islander]], 0.26% from [[race (U.S. census)|other races]], and 2.64% from two or more races.  1.55% of the population are [[Race (U.S. census)|Hispanic]] or [[Race (U.S. census)|Latino]] of any race.",
+    "right": true,
+    "dk": false,
+    "ms": 0.1810829999158159,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Paul de Man relates to Yale school (deconstruction)",
+    "answer": "He completed his [[Ph.D.]] at [[Harvard]] in the late 1950s. He then taught at [[Cornell University]], [[Johns Hopkins University]], and the [[University of Zurich]], before ending up on the faculty in French and Comparative Literature at [[Yale University]], where he was considered part of the [[Yale school (deconstruction)|Yale School]] of deconstruction. At the time of his death from cancer he was [[Sterling Professor]] of the Humanities at Yale.",
+    "right": true,
+    "dk": false,
+    "ms": 0.35312499858264346,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where De Stijl (album) relates to De Stijl",
+    "answer": "\"[[De Stijl]]\" (pronounced ''duh-STILE''; Dutch pronunciation: [[International Phonetic Alphabet|IPA]] /d&#601; st&#603;il/) is the name of a Dutch art movement and means \"The Style\".  Lead singer Jack White had been an admirer of the movement for a long time, especially of [[Gerrit Rietveld]] who made [[furniture]] but also designed the [[Rietveld Schr\u00f6der House]], which Jack and Meg visited while they were on tour in [[The Netherlands]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.43599999844445847,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where F wave relates to Volt",
+    "answer": "* ''amplitude'' ([[volt|&micro;V]]) - F wave height",
+    "right": true,
+    "dk": false,
+    "ms": 0.22258299941313453,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where TV (disambiguation) relates to .tv",
+    "answer": "*[[Tuvalu]] ([[ISO 3166-1 alpha-2]] [[country code]]; see [[.tv]])",
+    "right": true,
+    "dk": false,
+    "ms": 0.3966670010413509,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Penketh relates to Tannery",
+    "answer": "Penketh was originally part of [[Prescot]] parish but became a chapelry and then a separate parish. It grew due to the crossing over the [[Mersey]] at [[Fidlers Ferry]] and the building of the [[Sankey Canal]]. The area was entirely rural and agricultural until well into the [[20th century]], though a [[tannery]] and [[shipyard]] were established in the 19th century.",
+    "right": true,
+    "dk": false,
+    "ms": 0.3136670002277242,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Veendam relates to Groningen (province)",
+    "answer": "  name=Veendam | province=[[Groningen (province)|Groningen]] | map=LocatieVeendam.png |",
+    "right": true,
+    "dk": false,
+    "ms": 0.16029199832701124,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where F-15 Eagle relates to Iraqi no-fly zones",
+    "answer": "They have since been deployed to support Operation Southern Watch, the patrolling of the [[Iraqi no-fly zones|No-Fly Zone]] in Southern Iraq; Operation Provide Comfort in Turkey; in support of NATO operations in Bosnia, and recent air expeditionary force deployments.",
+    "right": true,
+    "dk": false,
+    "ms": 0.3789589991356479,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Stars in Their Eyes relates to ITV",
+    "answer": "      <text xml:space=\"preserve\">'''''Stars in Their Eyes''''' is a British television talent show in which contestants impersonate [[show business|showbiz]] stars.  It is made by [[Granada Television]] for [[ITV]]. The original format comes from Holland.",
+    "right": true,
+    "dk": false,
+    "ms": 0.30070899993006606,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Diggers (True Levellers) relates to New Model Army",
+    "answer": "[[1649]] was a year of great social unrest in England. The Parliamentary victors of the [[English Civil War#The First English Civil War|First English Civil War]] failed to negotiate a constitutional settlement with the defeated King [[Charles I of England|Charles I]].  When members of Parliament and the [[Grandee]]s in the [[New Model Army]] were faced with Charles' perceived duplicity, they reluctantly tried and executed him.",
+    "right": true,
+    "dk": false,
+    "ms": 0.5681660004484002,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Project Coast relates to 1981",
+    "answer": "In the middle of the 1970s, South Africa became increasingly involved in Angola in operations against [[Cuba]]n and [[Angola]]n troops, backed by the [[Soviet Union]]. The South African government feared that the Cuban forces had access to battlefield chemical and biological weapons, and immediately began ramping up its own program, initially as a defensive measure and in order to research vaccines. As the years went on, however, research into offensive uses of the newly-found capability was increased. Finally, in [[1981]], then-president [[PW Botha]] ordered the South African Defence Force (SADF) to develop the technology to a point where it could be used effectively against South Africa's enemies. In response, the head of the SADF's South African Medical Service (SAMS) division, responsible for defensive CBW capabilities, hired Dr. Wouter Basson, a cardiologist, to visit a number of countries and report back on their respective CBW capabilities. He returned with the recommendation that South Africa's program be scaled up, and in 1983, Project Coast was formed, with Dr Basson at its head.",
+    "right": true,
+    "dk": false,
+    "ms": 0.3026249996764818,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Phosphine relates to Complex (chemistry)",
+    "answer": "Related to PH<sub>3</sub> is the class of compounds commonly called '''phosphines'''. These are alkyl or aryl derivatives of phosphine, just as [[amine]]s can be regarded as derivatives of [[ammonia]]. Common examples include [[triphenylphosphine]] ((C<sub>6</sub>H<sub>5</sub>)<sub>3</sub>P) and [[BINAP]], both used as phosphine [[ligand]]s in [[Complex (chemistry) |metal complexes]] such as [[Wilkinson's catalyst]]. Such phosphines are often present as co-[[catalyst]]s in reactions such as the [[Sonogashira coupling]]. Most of these phosphines, with the exception of [[triphenyl phosphine]], are made from pressurized, purified phosphine gas as described above.",
+    "right": true,
+    "dk": false,
+    "ms": 0.4329170005803462,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Grant Township, Cheboygan County, Michigan relates to 2000",
+    "answer": "      <text xml:space=\"preserve\">'''Grant Township''' is a [[civil township|township]] located in [[Cheboygan County, Michigan|Cheboygan County]] in the [[U.S. state]] of [[Michigan]].  As of the [[2000]] census, the township had a total population of 947.",
+    "right": true,
+    "dk": false,
+    "ms": 0.31379199936054647,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Honky tonk relates to Steel guitar",
+    "answer": "In the last third of the [[20th century]] the term ''Honky Tonk'' started to sometimes be used to refer to what had previously been known as ''[[Hillbilly music]]''. More recently it has come to refer primarily to the primary sound in [[country music]], which developed among rural populations relocated to urban environments in the southern US in the late [[1800s]] and early [[1900s]].  Originally, it featured the [[guitar]], [[fiddle]], [[string bass]] and [[steel guitar]] (an importation from [[Music of Hawaii#Folk music|Hawaiian folk music]]).  The vocals were originally rough and nasal, like [[Hank Williams]], but later developed a clear and sharp sound with singers like [[George Jones]].  Lyrics tended to focus on rural life, with frequently tragic themes of lost love, adultery, loneliness and alcoholism.",
+    "right": true,
+    "dk": false,
+    "ms": 0.3274589998909505,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Decree relates to Decree",
+    "answer": "The word [[decree]] (''d\u00e9cret'') is used as a legal term to describe the most important executive decisions from the [[President of France|President]] or [[Prime Minister of France]]. Those decisions must conform to the [[Constitution of France|Constitution]] and [[statute|statutes]] of France, and it is possible to sue for their cancellation in the [[Conseil d'\u00c9tat]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.3937500005122274,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Adrien Duport relates to Louis XVI of France",
+    "answer": "Duport had formed with [[Antoine Pierre Joseph Marie Barnave|Barnave]] and [[Alexandre de Lameth]] a group known as the \"triumvirate,\" which was popular at first. But after the flight of King [[Louis XVI of France|Louis XVI]] to [[Varennes]], Duport tried to defend him; as member of the commission charged to question the king, he found excuses, and on [[July 14]] [[1791]] he opposed the formal accusation. Having separated himself from the [[Jacobin]]s, he joined the [[Feuillant]] party. After the Constituent Assembly, he became president of the criminal tribunal of Paris, but was arrested during the insurrection of [[10 August]], 1792. He escaped, probably with the complicity of [[Georges Danton]], returned to France after the 9th of [[Thermidor]] of the year II, left it in exile again after the republican ''[[coup d'\u00e9tat]]'' of the 18th of [[Fructidor]] of the year V, and died at [[Appenzell (town)|Appenzell]] in [[Switzerland]] in 1798.",
+    "right": true,
+    "dk": false,
+    "ms": 0.3812909999396652,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where William E. Fairbairn relates to Legion of Merit",
+    "answer": "He rose to the rank of [[lieutenant-colonel]] by the end of [[World War II]], and received the U.S. [[Legion of Merit]] at the request of [[William J. Donovan|\"Wild Bill\" Donovan]], founder of the U.S. [[Office of Strategic Services|O.S.S]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.26658299975679256,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Himalayan (cat) relates to Cat breed",
+    "answer": "<p>The '''Himalayan''', also called colourpoint persian, is a [[cat breed|breed]] of [[cat]] with extremely long, fluffy [[fur]], and the blue eyes and the points of a [[Siamese (cat)|Siamese]]. Himalayan is the American term, while in Europe they are reffered to as colourpoint persians.",
+    "right": true,
+    "dk": false,
+    "ms": 0.2459579991409555,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Chicago Blitz relates to United States Football League",
+    "answer": "'''Chicago Blitz''' was a professional [[American football]] team that played in the [[United States Football League]] in the mid 1980s.",
+    "right": true,
+    "dk": false,
+    "ms": 0.2213749994552927,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where 1733 in literature relates to List of years in literature",
+    "answer": "      <text xml:space=\"preserve\">''See also:'' [[1732 in literature]], [[1733|other events of 1733]], [[1734 in literature]], [[list of years in literature]].",
+    "right": true,
+    "dk": false,
+    "ms": 0.13383300029090606,
+    "pieces": 1
+   },
+   {
+    "q": "show the line where Dye relates to Mauveine",
+    "answer": "The first man-made [[organic compound|organic]] dye, [[mauveine]], was discovered by [[William Perkin|William Henry Perkin]] in [[1856]]. Many thousands of dyes have since been prepared and, because of vastly improved properties imparted upon the dyed materials, quickly replaced the traditional natural dyes. Dyes are now classified according to how they are used in the dyeing process.",
+    "right": true,
+    "dk": false,
+    "ms": 0.4039590003230842,
+    "pieces": 1
+   }
+  ],
+  "PATH": [
+   {
+    "q": "how is Carl Zeiss connected to Elkhart, Illinois?",
+    "way": "forward",
+    "path": [
+     "Carl Zeiss",
+     "Germany",
+     "Hamburg",
+     "Illinois",
+     "Logan County, Illinois",
+     "Elkhart, Illinois"
+    ],
+    "ms": 1673.8126250002097,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Carnival connected to List of people by occupation?",
+    "way": "forward",
+    "path": [
+     "Carnival",
+     "Football (soccer)",
+     "List of football (soccer) players",
+     "List of people by occupation"
+    ],
+    "ms": 118.72904200026824,
+    "pieces": 0,
+    "hops": 3,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Tairi connected to Jet sprint boat racing?",
+    "way": "forward",
+    "path": [
+     "Tairi",
+     "M\u0101ori",
+     "M\u0101ori culture",
+     "Culture of New Zealand",
+     "Racing",
+     "Jet sprint boat racing"
+    ],
+    "ms": 596.1950830005662,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Estill Springs, Tennessee connected to Logan, West Virginia?",
+    "way": "forward",
+    "path": [
+     "Estill Springs, Tennessee",
+     "American Civil War",
+     "West Virginia",
+     "Logan County, West Virginia",
+     "Logan, West Virginia"
+    ],
+    "ms": 354.13708300075086,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Birkenhead connected to Abercrombie?",
+    "way": "forward",
+    "path": [
+     "Birkenhead",
+     "1990s",
+     "Wayne Gretzky",
+     "2000 in sports",
+     "Abercrombie"
+    ],
+    "ms": 541.3551250003366,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Timeline of United States revolutionary history (1760-1789) connected to Horntown, Oklahoma?",
+    "way": "backward",
+    "path": [
+     "Timeline of United States revolutionary history (1760-1789)",
+     "American Revolution",
+     "Canada",
+     "Marriage",
+     "Horntown, Oklahoma"
+    ],
+    "ms": 1818.965250000474,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Windsor, South Carolina connected to Frankish Alb?",
+    "way": "forward",
+    "path": [
+     "Windsor, South Carolina",
+     "Marriage",
+     "Germany",
+     "Bayreuth",
+     "Frankish Alb"
+    ],
+    "ms": 162.69591600030253,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is List of waterfalls connected to Jean-Michel Atlan?",
+    "way": "forward",
+    "path": [
+     "List of waterfalls",
+     "Bosnia and Herzegovina",
+     "Paris",
+     "Cimeti\u00e8re du Montparnasse",
+     "Jean-Michel Atlan"
+    ],
+    "ms": 712.8192919990397,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is FCO connected to Poetry analysis?",
+    "way": "any",
+    "path": [
+     "FCO",
+     "Leonardo Da Vinci International Airport",
+     "Italy",
+     "Poetry analysis"
+    ],
+    "ms": 634.2712500008929,
+    "pieces": 0,
+    "hops": 3,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Marion, Ohio connected to Grenadilla?",
+    "way": null,
+    "path": [],
+    "ms": 6299.869542001034,
+    "pieces": 232,
+    "dk": true,
+    "right": false
+   },
+   {
+    "q": "how is Police state connected to Typex?",
+    "way": "forward",
+    "path": [
+     "Police state",
+     "Franklin D. Roosevelt",
+     "Battle of the Bulge",
+     "Enigma machine",
+     "Typex"
+    ],
+    "ms": 499.3355000005977,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Oral law connected to Kerosene lamp?",
+    "way": "any",
+    "path": [
+     "Oral law",
+     "Latin",
+     "Britain",
+     "Kerosene lamp"
+    ],
+    "ms": 1209.202333000576,
+    "pieces": 0,
+    "hops": 3,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Games started connected to United States presidential election, 1880?",
+    "way": "backward",
+    "path": [
+     "Games started",
+     "Walter Johnson",
+     "Kansas",
+     "Allen G. Thurman",
+     "United States presidential election, 1880"
+    ],
+    "ms": 1036.325166000097,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Avaiki connected to Joint product pricing?",
+    "way": "any",
+    "path": [
+     "Avaiki",
+     "Cook Islands",
+     "Christmas",
+     "Microeconomics",
+     "Joint product pricing"
+    ],
+    "ms": 3192.8820840003027,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Eusebius of Angers connected to Grundy, Virginia?",
+    "way": "forward",
+    "path": [
+     "Eusebius of Angers",
+     "Reims",
+     "Virginia",
+     "Grundy, Virginia"
+    ],
+    "ms": 12.15658299952338,
+    "pieces": 0,
+    "hops": 3,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Representationalism connected to Freescale 68HC11?",
+    "way": "forward",
+    "path": [
+     "Representationalism",
+     "Consciousness",
+     "Artificial consciousness",
+     "Unix",
+     "GNU Compiler Collection",
+     "Freescale 68HC11"
+    ],
+    "ms": 755.749250000008,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Sauk Village, Illinois connected to Paul Hogan?",
+    "way": null,
+    "path": [],
+    "ms": 5559.347917000196,
+    "pieces": 219,
+    "dk": true,
+    "right": false
+   },
+   {
+    "q": "how is Nurseryfish connected to Sepsis?",
+    "way": "forward",
+    "path": [
+     "Nurseryfish",
+     "Animal",
+     "Eukaryote",
+     "Bacteria",
+     "Sepsis"
+    ],
+    "ms": 184.68891700103995,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Ancient Near East connected to Wayne County?",
+    "way": "backward",
+    "path": [
+     "Ancient Near East",
+     "Brown University",
+     "Rhode Island",
+     "American Revolutionary War",
+     "Wayne County"
+    ],
+    "ms": 2298.920375000307,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is IEEE 802.2 connected to Clarke County, Iowa?",
+    "way": "backward",
+    "path": [
+     "IEEE 802.2",
+     "Ethernet",
+     "Broadband Internet access",
+     "Boston, Massachusetts",
+     "U.S. state",
+     "Clarke County, Iowa"
+    ],
+    "ms": 2298.830874999112,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is USS Missouri (BB-11) connected to The Duke (TV miniseries)?",
+    "way": "backward",
+    "path": [
+     "USS Missouri (BB-11)",
+     "USS Missouri (BB-63)",
+     "World War II",
+     "Chicago, Illinois",
+     "The Duke (TV miniseries)"
+    ],
+    "ms": 1098.1135000001814,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Rivea corymbosa connected to Caesarea Palaestina?",
+    "way": "forward",
+    "path": [
+     "Rivea corymbosa",
+     "Blessed Virgin Mary",
+     "Bible",
+     "Acts of the Apostles",
+     "Caesarea Palaestina"
+    ],
+    "ms": 238.77483300020685,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is CS gas connected to Economics?",
+    "way": "forward",
+    "path": [
+     "CS gas",
+     "Saddam Hussein",
+     "Economics"
+    ],
+    "ms": 4.552332999082864,
+    "pieces": 0,
+    "hops": 2,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is General Abelardo L. Rodr\u00edguez International Airport connected to Grendel?",
+    "way": "forward",
+    "path": [
+     "General Abelardo L. Rodr\u00edguez International Airport",
+     "San Diego, California",
+     "Aquaman",
+     "Lady of the Lake",
+     "Merlin (wizard)",
+     "Grendel"
+    ],
+    "ms": 847.7715839999291,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Tcl connected to Case study?",
+    "way": "forward",
+    "path": [
+     "Tcl",
+     "Java programming language",
+     "GNU",
+     "Copyleft",
+     "Case study"
+    ],
+    "ms": 133.1108750000567,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Reeseville, Wisconsin connected to Sououd-e-Melli?",
+    "way": "forward",
+    "path": [
+     "Reeseville, Wisconsin",
+     "Marriage",
+     "Canada",
+     "Royal anthem",
+     "List of national anthems",
+     "Sououd-e-Melli"
+    ],
+    "ms": 848.709666999639,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is The Rogue Song connected to Edge of the Century?",
+    "way": "forward",
+    "path": [
+     "The Rogue Song",
+     "1980s",
+     "1980s music groups",
+     "Styx (band)",
+     "Edge of the Century"
+    ],
+    "ms": 330.460832999961,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Lindsay Lohan connected to Mauston, Wisconsin?",
+    "way": "backward",
+    "path": [
+     "Lindsay Lohan",
+     "Ann-Margret",
+     "Sweden",
+     "Marriage",
+     "Mauston, Wisconsin"
+    ],
+    "ms": 1987.0071249988541,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Los Angeles Xtreme connected to Kupreanof, Alaska?",
+    "way": "backward",
+    "path": [
+     "Los Angeles Xtreme",
+     "XFL",
+     "American football",
+     "Canada",
+     "Marriage",
+     "Kupreanof, Alaska"
+    ],
+    "ms": 1980.4660839999997,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Exmouth, Western Australia connected to Metcalf, Illinois?",
+    "way": "forward",
+    "path": [
+     "Exmouth, Western Australia",
+     "Western Australia",
+     "British Empire",
+     "Illinois",
+     "Edgar County, Illinois",
+     "Metcalf, Illinois"
+    ],
+    "ms": 792.5520830012829,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Mud pot connected to Parnell Township, Traverse County, Minnesota?",
+    "way": "backward",
+    "path": [
+     "Mud pot",
+     "Fumarole",
+     "Crater Lake",
+     "Western United States",
+     "United States Census Bureau",
+     "Parnell Township, Traverse County, Minnesota"
+    ],
+    "ms": 298.86883399922226,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Rachel Corrie connected to Juliaetta, Idaho?",
+    "way": "backward",
+    "path": [
+     "Rachel Corrie",
+     "Israeli-Palestinian conflict timeline",
+     "Arab-Israeli conflict",
+     "21st century",
+     "Marriage",
+     "Juliaetta, Idaho"
+    ],
+    "ms": 2586.2601249991712,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Cassandra connected to Gardiner (CDP), New York?",
+    "way": "backward",
+    "path": [
+     "Cassandra",
+     "Apollo",
+     "Plutarch",
+     "Marriage",
+     "Gardiner (CDP), New York"
+    ],
+    "ms": 1692.359792001298,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Piraeus connected to 1 E11 m\u00b2?",
+    "way": "forward",
+    "path": [
+     "Piraeus",
+     "Alaric I",
+     "Adriatic Sea",
+     "1 E11 m\u00b2"
+    ],
+    "ms": 25.49104199897556,
+    "pieces": 0,
+    "hops": 3,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Kerchief connected to Aliquippa, Pennsylvania?",
+    "way": "forward",
+    "path": [
+     "Kerchief",
+     "India",
+     "British Empire",
+     "Pennsylvania",
+     "Aliquippa, Pennsylvania"
+    ],
+    "ms": 187.51399999928253,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is William Lawrence Bragg connected to Pedophilia?",
+    "way": "backward",
+    "path": [
+     "William Lawrence Bragg",
+     "Nobel Prize in Physics",
+     "Republic of Ireland",
+     "Commonwealth English",
+     "Pedophilia"
+    ],
+    "ms": 1228.29458400156,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Cedar Point, Kansas connected to Giambattista Vico?",
+    "way": "forward",
+    "path": [
+     "Cedar Point, Kansas",
+     "Marriage",
+     "Republic of Ireland",
+     "James Joyce",
+     "Giambattista Vico"
+    ],
+    "ms": 173.7980410016462,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Columbus City, Iowa connected to Tripoli, Lebanon?",
+    "way": "forward",
+    "path": [
+     "Columbus City, Iowa",
+     "Marriage",
+     "England",
+     "Phoenicia",
+     "Tripoli, Lebanon"
+    ],
+    "ms": 166.62833299960766,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Communications in Vanuatu connected to Hijra (South Asia)?",
+    "way": "backward",
+    "path": [
+     "Communications in Vanuatu",
+     "Vanuatu",
+     "Anglicanism",
+     "Europe",
+     "Hijra (South Asia)"
+    ],
+    "ms": 845.6443329996546,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Washington Township, Michigan connected to Holy Books of Thelema?",
+    "way": null,
+    "path": [],
+    "ms": 2112.0115000012447,
+    "pieces": 19,
+    "dk": true,
+    "right": false
+   },
+   {
+    "q": "how is 1934 in film connected to Hillsborough disaster?",
+    "way": "forward",
+    "path": [
+     "1934 in film",
+     "Academy Award for Best Actor",
+     "Educating Rita",
+     "Liverpool",
+     "Hillsborough disaster"
+    ],
+    "ms": 469.5932079994236,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Satellite Beach, Florida connected to Bressler-Enhaut-Oberlin, Pennsylvania?",
+    "way": "backward",
+    "path": [
+     "Satellite Beach, Florida",
+     "Melbourne, Florida",
+     "Florida",
+     "Common-law marriage",
+     "Marriage",
+     "Bressler-Enhaut-Oberlin, Pennsylvania"
+    ],
+    "ms": 1852.5572919988917,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is KPMG connected to Andrea Doria?",
+    "way": "forward",
+    "path": [
+     "KPMG",
+     "Netherlands",
+     "Spanish Empire",
+     "Andrea Doria"
+    ],
+    "ms": 23.964874999364838,
+    "pieces": 0,
+    "hops": 3,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Gussie Mueller connected to St. Marys, Iowa?",
+    "way": "forward",
+    "path": [
+     "Gussie Mueller",
+     "California",
+     "Virgin Mary",
+     "Saint Mary's",
+     "St. Marys, Iowa"
+    ],
+    "ms": 419.06141599974944,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Monastery of Horezu connected to Bindarri National Park?",
+    "way": null,
+    "path": [],
+    "ms": 2358.2409160007956,
+    "pieces": 238,
+    "dk": true,
+    "right": false
+   },
+   {
+    "q": "how is 443 BC connected to Arnulf of Metz?",
+    "way": "forward",
+    "path": [
+     "443 BC",
+     "Roman Republic",
+     "France",
+     "Carolingian",
+     "Arnulf of Metz"
+    ],
+    "ms": 168.5654169996269,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is USS Indianapolis connected to 57 BC?",
+    "way": "forward",
+    "path": [
+     "USS Indianapolis",
+     "World War II",
+     "Alexandria",
+     "Julius Caesar",
+     "57 BC"
+    ],
+    "ms": 297.55091599872685,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Free Internet Lexicon and Encyclopedia connected to Template?",
+    "way": "backward",
+    "path": [
+     "Free Internet Lexicon and Encyclopedia",
+     "Website",
+     "FreeBSD",
+     "Application programming interface",
+     "XSL Transformations",
+     "Template"
+    ],
+    "ms": 1522.4814590001188,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Geography of the U.S. Virgin Islands connected to Sex scandal?",
+    "way": "forward",
+    "path": [
+     "Geography of the U.S. Virgin Islands",
+     "Central America",
+     "United Nations",
+     "Angelina Jolie",
+     "Sex scandal"
+    ],
+    "ms": 324.44062499962456,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Maria de Lourdes Santiago connected to Saskatoon Public School Division?",
+    "way": "forward",
+    "path": [
+     "Maria de Lourdes Santiago",
+     "Spanish language",
+     "Canada",
+     "List of Canadian musicians",
+     "Saskatoon, Saskatchewan",
+     "Saskatoon Public School Division"
+    ],
+    "ms": 814.213584000754,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Fremont Hills, Missouri connected to Micrometeoroid?",
+    "way": null,
+    "path": [],
+    "ms": 5139.309000000139,
+    "pieces": 218,
+    "dk": true,
+    "right": false
+   },
+   {
+    "q": "how is European Youth Parliament connected to Lost in the Andes?",
+    "way": "any",
+    "path": [
+     "European Youth Parliament",
+     "France",
+     "Donald Duck",
+     "Lost in the Andes"
+    ],
+    "ms": 1618.281749999369,
+    "pieces": 0,
+    "hops": 3,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Gene Wolfe connected to Red-backed Shrike?",
+    "way": "backward",
+    "path": [
+     "Gene Wolfe",
+     "Neil Gaiman",
+     "Beowulf",
+     "England",
+     "Red-backed Shrike"
+    ],
+    "ms": 659.5490829986375,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is USS Austin connected to Bar (establishment)?",
+    "way": "forward",
+    "path": [
+     "USS Austin",
+     "Austin, Texas",
+     "Amtrak",
+     "Milwaukee, Wisconsin",
+     "Bar (establishment)"
+    ],
+    "ms": 270.8528339990153,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Barnes County, North Dakota connected to Sino-British Joint Declaration?",
+    "way": "forward",
+    "path": [
+     "Barnes County, North Dakota",
+     "U.S. state",
+     "Chicago, Illinois",
+     "Hong Kong",
+     "Sino-British Joint Declaration"
+    ],
+    "ms": 265.8552499997313,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Epic of Gilgamesh connected to Sugar substitute?",
+    "way": "forward",
+    "path": [
+     "Epic of Gilgamesh",
+     "1870s",
+     "Pope Leo XIII",
+     "Coca-Cola",
+     "Sugar substitute"
+    ],
+    "ms": 306.9505419989582,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Timbuktu connected to Juan Hernandez (author, playwright)?",
+    "way": "any",
+    "path": [
+     "Timbuktu",
+     "List of toponyms",
+     "Cuba",
+     "Juan Hernandez (author, playwright)"
+    ],
+    "ms": 2785.204750000048,
+    "pieces": 0,
+    "hops": 3,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Guinea-Bissau connected to Gram staining?",
+    "way": "forward",
+    "path": [
+     "Guinea-Bissau",
+     "Currency",
+     "Denmark",
+     "List of Danes",
+     "Gram staining"
+    ],
+    "ms": 456.59770800011756,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Ukrainian connected to Otisville, Michigan?",
+    "way": "backward",
+    "path": [
+     "Ukrainian",
+     "Philadelphia, Pennsylvania",
+     "U.S. state",
+     "Otisville, Michigan"
+    ],
+    "ms": 972.9537080002046,
+    "pieces": 0,
+    "hops": 3,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Nicolas Steno connected to Lymphocyte?",
+    "way": "forward",
+    "path": [
+     "Nicolas Steno",
+     "Athanasius Kircher",
+     "White blood cell",
+     "Lymphocyte"
+    ],
+    "ms": 4355.710833999183,
+    "pieces": 8,
+    "hops": 3,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Bakanambia connected to Oryza?",
+    "way": "forward",
+    "path": [
+     "Bakanambia",
+     "Australia",
+     "Asia",
+     "India",
+     "Rice",
+     "Oryza"
+    ],
+    "ms": 718.8135409996903,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Algansee Township, Michigan connected to 100 Series Shinkansen?",
+    "way": null,
+    "path": [],
+    "ms": 4138.715666998905,
+    "pieces": 217,
+    "dk": true,
+    "right": false
+   },
+   {
+    "q": "how is Central Gur languages connected to Shoplifting?",
+    "way": "any",
+    "path": [
+     "Central Gur languages",
+     "Burkina Faso",
+     "Coup d'\u00e9tat",
+     "List of legal topics",
+     "Shoplifting"
+    ],
+    "ms": 2531.3657500009867,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Charles Harding Firth connected to Breast cancer?",
+    "way": "backward",
+    "path": [
+     "Charles Harding Firth",
+     "English Restoration",
+     "Anglicanism",
+     "Europe",
+     "Breast cancer"
+    ],
+    "ms": 599.6950419994391,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Autocephaly connected to Pelops?",
+    "way": "forward",
+    "path": [
+     "Autocephaly",
+     "Cyprus",
+     "Amathus",
+     "Greeks",
+     "Pelops"
+    ],
+    "ms": 214.0613330011547,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is A Soldier's Story connected to Johann Heinrich Voss?",
+    "way": "backward",
+    "path": [
+     "A Soldier's Story",
+     "Academy Award for Best Picture",
+     "Romeo and Juliet",
+     "William Shakespeare",
+     "Johann Heinrich Voss"
+    ],
+    "ms": 1093.9912920002826,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Yell County, Arkansas connected to C\u00e9sar Award?",
+    "way": "forward",
+    "path": [
+     "Yell County, Arkansas",
+     "John Wayne",
+     "Humphrey Bogart",
+     "Fran\u00e7ois Truffaut",
+     "C\u00e9sar Award"
+    ],
+    "ms": 358.19220800112817,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Queensland tropical rain forests connected to Flinders Ranges National Park?",
+    "way": "forward",
+    "path": [
+     "Queensland tropical rain forests",
+     "Australia",
+     "Matthew Flinders",
+     "Flinders Ranges National Park"
+    ],
+    "ms": 15.176458999121678,
+    "pieces": 0,
+    "hops": 3,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Shellsburg, Iowa connected to Parse tree?",
+    "way": null,
+    "path": [],
+    "ms": 6005.278915999952,
+    "pieces": 218,
+    "dk": true,
+    "right": false
+   },
+   {
+    "q": "how is Tulare, South Dakota connected to Serial communications?",
+    "way": null,
+    "path": [],
+    "ms": 3443.108334000499,
+    "pieces": 218,
+    "dk": true,
+    "right": false
+   },
+   {
+    "q": "how is Empress Jito connected to Jewel of Four Souls?",
+    "way": "forward",
+    "path": [
+     "Empress Jito",
+     "Japan",
+     "Japanese television programs",
+     "InuYasha",
+     "Naraku",
+     "Jewel of Four Souls"
+    ],
+    "ms": 790.124040999217,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is New Chapel Hill, Texas connected to Otero County, New Mexico?",
+    "way": "forward",
+    "path": [
+     "New Chapel Hill, Texas",
+     "Marriage",
+     "California",
+     "Arizona",
+     "Turquoise",
+     "Otero County, New Mexico"
+    ],
+    "ms": 844.6909160011273,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Volcanic cone connected to The Dixie Cups?",
+    "way": "forward",
+    "path": [
+     "Volcanic cone",
+     "Hawaii",
+     "African American",
+     "Rock music",
+     "The Archies",
+     "The Dixie Cups"
+    ],
+    "ms": 875.574042000153,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Beekman, New York connected to George Younger, 4th Viscount Younger of Leckie?",
+    "way": "forward",
+    "path": [
+     "Beekman, New York",
+     "Dutchess County, New York",
+     "Albany, New York",
+     "Scotland",
+     "Secretary of State for Scotland",
+     "George Younger, 4th Viscount Younger of Leckie"
+    ],
+    "ms": 840.1853329996811,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Kleene's recursion theorem connected to Minor prophet?",
+    "way": "forward",
+    "path": [
+     "Kleene's recursion theorem",
+     "Stephen Cole Kleene",
+     "Connecticut",
+     "Christianity",
+     "Biblical canon",
+     "Minor prophet"
+    ],
+    "ms": 402.2337090009387,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Marie Alfred Cornu connected to Faunal stage?",
+    "way": "forward",
+    "path": [
+     "Marie Alfred Cornu",
+     "Light",
+     "Time",
+     "Faunal stage"
+    ],
+    "ms": 5532.82904200023,
+    "pieces": 21,
+    "hops": 3,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Guided ray connected to House of Councillors?",
+    "way": "forward",
+    "path": [
+     "Guided ray",
+     "Numerical aperture",
+     "Refractive index",
+     "Speed of light",
+     "Japan",
+     "House of Councillors"
+    ],
+    "ms": 6.881459001306212,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Armenian alphabet connected to Amymone?",
+    "way": "forward",
+    "path": [
+     "Armenian alphabet",
+     "Ottoman Empire",
+     "Europa (mythology)",
+     "Poseidon",
+     "Amymone"
+    ],
+    "ms": 258.2156660009787,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Get\u00falio Vargas connected to Upper St. Clair, Pennsylvania?",
+    "way": "backward",
+    "path": [
+     "Get\u00falio Vargas",
+     "20th century",
+     "Allegheny County, Pennsylvania",
+     "Upper St. Clair, Pennsylvania"
+    ],
+    "ms": 952.1899159990426,
+    "pieces": 0,
+    "hops": 3,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Lynndyl, Utah connected to Tetlin, Alaska?",
+    "way": "backward",
+    "path": [
+     "Lynndyl, Utah",
+     "Millard County, Utah",
+     "Fillmore, Utah",
+     "Utah",
+     "California",
+     "Marriage",
+     "Tetlin, Alaska"
+    ],
+    "ms": 1882.3430419997749,
+    "pieces": 0,
+    "hops": 6,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Sigmund Freud connected to Latin American music?",
+    "way": "forward",
+    "path": [
+     "Sigmund Freud",
+     "1970s",
+     "Led Zeppelin",
+     "Latin American music"
+    ],
+    "ms": 90.32770799967693,
+    "pieces": 0,
+    "hops": 3,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Buttermilk connected to Mary Kay Letourneau?",
+    "way": "forward",
+    "path": [
+     "Buttermilk",
+     "India",
+     "Constitution of India",
+     "Exploitation",
+     "Sexual abuse",
+     "Mary Kay Letourneau"
+    ],
+    "ms": 660.0804999998218,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Amboise connected to Speedy Gonzales?",
+    "way": "forward",
+    "path": [
+     "Amboise",
+     "Clos Luc\u00e9",
+     "Mona Lisa",
+     "Looney Tunes",
+     "Speedy Gonzales"
+    ],
+    "ms": 213.36125000016182,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is China, Texas connected to Highcolour?",
+    "way": null,
+    "path": [],
+    "ms": 2158.7377500000002,
+    "pieces": 218,
+    "dk": true,
+    "right": false
+   },
+   {
+    "q": "how is Electric chair connected to Summerhill Township, Pennsylvania?",
+    "way": "any",
+    "path": [
+     "Electric chair",
+     "U.S. state",
+     "Summerhill Township, Pennsylvania"
+    ],
+    "ms": 848.049042000639,
+    "pieces": 0,
+    "hops": 2,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Mulberry, Florida connected to TLS?",
+    "way": "forward",
+    "path": [
+     "Mulberry, Florida",
+     "Marriage",
+     "Athens",
+     "International Olympic Committee",
+     "List of IOC country codes",
+     "TLS"
+    ],
+    "ms": 842.3858749993087,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is New London, Wisconsin connected to Black Bart?",
+    "way": "any",
+    "path": [
+     "New London, Wisconsin",
+     "Marriage",
+     "Lakeport, California",
+     "Black Bart"
+    ],
+    "ms": 3084.1465419998713,
+    "pieces": 0,
+    "hops": 3,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Institutional Mode of Representation connected to Short, Oklahoma?",
+    "way": "backward",
+    "path": [
+     "Institutional Mode of Representation",
+     "Dziga Vertov",
+     "History of the Jews in Russia and the Soviet Union",
+     "Racism",
+     "Marriage",
+     "Short, Oklahoma"
+    ],
+    "ms": 966.2718340005085,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Decoder connected to Schoolly D?",
+    "way": "forward",
+    "path": [
+     "Decoder",
+     "Binary coding",
+     "Binary numeral system",
+     "Bell Labs",
+     "New Jersey",
+     "Aqua Teen Hunger Force",
+     "Schoolly D"
+    ],
+    "ms": 390.24433299891825,
+    "pieces": 0,
+    "hops": 6,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Buxton (disambiguation) connected to Meridian, Oklahoma?",
+    "way": "backward",
+    "path": [
+     "Buxton (disambiguation)",
+     "Buxton",
+     "Tourism",
+     "Billings, Montana",
+     "U.S. state",
+     "Meridian, Oklahoma"
+    ],
+    "ms": 1400.1539159999083,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Gallia connected to \u00c9cole Centrale Paris?",
+    "way": "forward",
+    "path": [
+     "Gallia",
+     "Latin",
+     "Battle of Hastings",
+     "English Channel",
+     "Louis Bl\u00e9riot",
+     "\u00c9cole Centrale Paris"
+    ],
+    "ms": 619.229791998805,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Wagtail connected to Natural gas?",
+    "way": "forward",
+    "path": [
+     "Wagtail",
+     "White Wagtail",
+     "Alaska",
+     "Boston, Massachusetts",
+     "Natural gas"
+    ],
+    "ms": 134.6151670004474,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Lake City, South Carolina connected to Nankai University?",
+    "way": "forward",
+    "path": [
+     "Lake City, South Carolina",
+     "Marriage",
+     "Australia",
+     "Melbourne",
+     "Tianjin",
+     "Nankai University"
+    ],
+    "ms": 871.9732909994491,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Statcoulomb connected to Cornetto?",
+    "way": null,
+    "path": [],
+    "ms": 3984.3761249994714,
+    "pieces": 217,
+    "dk": true,
+    "right": false
+   },
+   {
+    "q": "how is Prut River connected to Plan 9 from Outer Space?",
+    "way": "forward",
+    "path": [
+     "Prut River",
+     "Ukrainian language",
+     "1930s",
+     "Bela Lugosi",
+     "Plan 9 from Outer Space"
+    ],
+    "ms": 221.53900000012072,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is No Rest for the Wicked (Ozzy) connected to R\u00e5de?",
+    "way": "forward",
+    "path": [
+     "No Rest for the Wicked (Ozzy)",
+     "October",
+     "Finnish language",
+     "Norway",
+     "\u00d8stfold",
+     "R\u00e5de"
+    ],
+    "ms": 883.1267080004181,
+    "pieces": 0,
+    "hops": 5,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Cato the Elder connected to Barada, Nebraska?",
+    "way": "backward",
+    "path": [
+     "Cato the Elder",
+     "Roman Republic",
+     "Belgium",
+     "Marriage",
+     "Barada, Nebraska"
+    ],
+    "ms": 1556.3658749997558,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Beetlejuice connected to Boromir?",
+    "way": "backward",
+    "path": [
+     "Beetlejuice",
+     "MPAA film rating system",
+     "Braindead (1992 film)",
+     "Peter Jackson",
+     "Boromir"
+    ],
+    "ms": 1359.8859159992571,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Lynn Crosbie connected to Heflin, Louisiana?",
+    "way": "backward",
+    "path": [
+     "Lynn Crosbie",
+     "List of Canadian writers",
+     "Canadian literature",
+     "Canadian dollar",
+     "Canada",
+     "Marriage",
+     "Heflin, Louisiana"
+    ],
+    "ms": 2177.881540999806,
+    "pieces": 0,
+    "hops": 6,
+    "right": true,
+    "dk": false
+   },
+   {
+    "q": "how is Five Pillars of Islam connected to Flag of Thailand?",
+    "way": "forward",
+    "path": [
+     "Five Pillars of Islam",
+     "Qur'an",
+     "Afghanistan",
+     "List of sovereign states",
+     "Flag of Thailand"
+    ],
+    "ms": 147.6269159993535,
+    "pieces": 0,
+    "hops": 4,
+    "right": true,
+    "dk": false
+   }
+  ]
+ }
+}

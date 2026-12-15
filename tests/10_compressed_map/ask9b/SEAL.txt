@@ -1,0 +1,13 @@
+FLUIDGRAPH ANSWERS (sealed 2026-12-15 17:44 IST, before practice, law or any test run)
+Owner: "fluidgraph should answer them right, something's off" -> "yes" (build FluidGraph-relation answers, machine-authored law,
+fresh questions). Method in ask9b.py docstring. Test = fresh.json (50 new questions + answers, written before the build).
+Predictions: P1 law right >= 35 of 50; P2 law wrong <= 10; P3 law >= its own table; P4 law right > the old line rule
+(ask9) on the same fresh 50; P5 average < 20 ms per question.
+fresh.json sha256 0b0431e63a3a18b2b96b813cd2b0b37066e005f56f0850fbdc10a8eef249b973; ask9b.py sha256 57e5bc78ad3b9e17cd60eb34710f7546734b792183e9f5b0036c83270d860b30
+
+RESULT 2026-12-15 17:48 IST: ANSWER machine-authored over 84 rows (exact on all rows). Fresh 50: LAW right 16, wrong 29, don't know 5; own table identical; old line rule 16 / 23 / 11.
+8.3 ms and 1.06 pieces per question. Truth among the page's first 30 relations: 35 of 50.
+P1 FAILS (16), P2 FAILS (29 wrong), P3 tie, P4 FAILS (16 = 16), P5 holds.
+Cause (supply, mine): practice = enwik9 infobox fields, 60% taxonomy (regnum/ordo/classis/phylum/familia); the law
+learned "first relation = level 2", so it answers rank #1 whenever nothing fits (Greek language for Greece's capital).
+Entity misses: Guernica, Google, Wikipedia, Buddhism (odd-case redirect titles), Tale of Two Cities -> City.

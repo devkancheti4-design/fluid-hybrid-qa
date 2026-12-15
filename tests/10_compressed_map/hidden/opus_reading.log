@@ -1,0 +1,14 @@
+reading: 200 questions in 13 calls, 7 texts capped at 40000 characters
+OPUS reading call 1/13: 25 answers, $0.44, 12 s, 53,466 input tokens
+OPUS reading call 2/13: 47 answers, $0.86, 26 s, 108,177 input tokens
+OPUS reading call 3/13: 64 answers, $1.16, 34 s, 146,961 input tokens
+OPUS reading call 4/13: 75 answers, $1.52, 44 s, 191,111 input tokens
+OPUS reading call 5/13: 90 answers, $1.90, 51 s, 239,581 input tokens
+OPUS reading call 6/13: 102 answers, $2.29, 61 s, 288,953 input tokens
+OPUS reading call 7/13: 117 answers, $2.68, 73 s, 336,157 input tokens
+OPUS reading call 8/13: 131 answers, $2.95, 80 s, 371,834 input tokens
+OPUS reading call 9/13: 143 answers, $3.40, 89 s, 427,334 input tokens
+OPUS reading call 10/13: 157 answers, $3.73, 96 s, 469,000 input tokens
+OPUS reading call 11/13: 164 answers, $3.98, 103 s, 501,880 input tokens
+OPUS reading call 12/13: 180 answers, $4.39, 114 s, 551,997 input tokens
+OPUS reading call 13/13: 200 answers, $4.78, 121 s, 601,551 input tokens

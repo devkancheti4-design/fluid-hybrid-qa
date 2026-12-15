@@ -1,0 +1,4 @@
+titles 4.60 MB -> 1.40 MB, relations 9.33 MB -> 3.96 MB (8 s)
+dictionary 1 MB trained on 12172 pieces, 8 s
+/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-7knnqu_f', '/mp-bs9nfkjb', '/mp-ctlz7aoz', '/mp-3glxfnmh', '/mp-t775zdua', '/mp-_hapf4b3'}
+  warnings.warn(

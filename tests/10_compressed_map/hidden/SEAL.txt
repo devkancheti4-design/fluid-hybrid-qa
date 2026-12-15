@@ -1,0 +1,23 @@
+HIDDEN LINK (sealed 2026-12-15 19:11 IST, test written, before practice). Owner: "the reasoner reasons and make
+general reasoning test on 1 task" -> chose "Hidden link". Method: hidden.py docstring.
+Predictions on the 200 fresh questions:
+ P1 LAW right > wrong.
+ P2 LAW right - wrong >= each single-evidence rule ('f1 top alone', 'f3 top alone').
+ P3 LAW right - wrong >= its TABLE.
+ P4 LAW right / answered >= 60%.
+test.json sha256 5805b5b7691f6cc45f532af07f827d4bd14f34aa209ec925941cee7b9633e09b
+hidden.py sha256 c3cbd7f90d0b36ce08010c208278b9323e5dde5860b7993ad3b58191c2eac6fa
+
+RESULT: practice 4,000 (9 s); ANSWER machine-authored over 53 rows (exact on all rows), FITS.
+200 fresh: LAW 146 right / 10 wrong / 44 dk (+136); TABLE 145/9/46 (+136); f1 top alone 41/41 (+0); f3 top alone
+53/42 (+11); random 35/165. 2.7 ms per question. P1 holds, P2 holds, P3 holds (tie), P4 holds (93.6%).
+
+OPUS COMPARISON (sealed 2026-12-15 19:14 IST, before any Opus call). Owner: "compare with opus on same 200 questions".
+Method: opus.py docstring (MEMORY: titles only; READING: + A's cut wiki text; '?' allowed, scoring told).
+My expectations: P5 OPUS READING right - wrong >= reasoner's +136. P6 OPUS MEMORY right - wrong < +136.
+opus.py sha256 38cf7e15b26663b563a31a022f2c920af39808ff0fd672afff5942c4f5a19a7a
+
+OPUS RESULT: OPUS MEMORY 172/20/8 (+152), $0.41; OPUS READING 199/1/0 (+198), $4.78, 601,551 input tokens.
+Reasoner +136 at $0, 2.7 ms. Head to head: memory 20-41 (p .0099), reading 1-54 (p 3e-15). OPUS WINS BOTH.
+P5 holds, P6 FAILS. Likely why reading is so strong: the cut leaves a hole in a sentence ("In the  of 2000");
+the reasoner never reads the words around the hole.

@@ -1,0 +1,10 @@
+titles 4.60 MB -> 1.40 MB, relations 9.33 MB -> 3.96 MB (12 s)
+dictionary 1 MB trained on 12172 pieces, 8 s
+piece   283.48 MB  (units  276.17 MB, 243427 units, 100 s)
+b64K    264.68 MB  (units  257.75 MB, 13590 units, 96 s)
+b1M     277.92 MB  (units  272.08 MB, 975 units, 90 s)
+b16M    246.89 MB  (units  241.05 MB, 79 units, 123 s)
+piece   283.48 MB  bit-exact True  relations+titles same True  load 0.1 s  whole 1 GB 6.3 s  answer 0.03 ms, unpacks 4 KB  pages 1000/1000
+b64K    264.68 MB  bit-exact True  relations+titles same True  load 0.1 s  whole 1 GB 5.4 s  answer 0.37 ms, unpacks 72 KB  pages 1000/1000
+b1M     277.92 MB  bit-exact True  relations+titles same True  load 0.1 s  whole 1 GB 4.8 s  answer 4.57 ms, unpacks 1043 KB  pages 1000/1000
+b16M    246.89 MB  bit-exact True  relations+titles same True  load 0.1 s  whole 1 GB 4.5 s  answer 57.89 ms, unpacks 14009 KB  pages 1000/1000

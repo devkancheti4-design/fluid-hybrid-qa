@@ -1,0 +1,12 @@
+  read 100000/243427 pages, 3975 with infobox links, 10 s
+  read 150000/243427 pages, 5345 with infobox links, 13 s
+  read 200000/243427 pages, 7374 with infobox links, 16 s
+  practice 500 (20 s)
+  practice 1000 (20 s)
+  practice 1500 (21 s)
+  practice 2000 (21 s)
+  practice 2500 (22 s)
+  practice 3000 (22 s)
+  practice 3500 (23 s)
+  practice 4000 (23 s)
+PRACTICE: 4000 questions (7821 tried; truth among the first 30 relations in 4000), 23 s

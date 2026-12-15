@@ -1,0 +1,4 @@
+pieces 243427, 1 s
+compressed 1,000,000,000 bytes -> 312,178,441 bytes (+65536 dict), 220 s
+relations: 2088197 of FluidGraph's links resolved to pieces, on 149985 pages; 222 s
+FUSED9 MAP: ~/map_qa_test/fused9/fused9.db 394.3 MB; 243427 pieces; build 224 s

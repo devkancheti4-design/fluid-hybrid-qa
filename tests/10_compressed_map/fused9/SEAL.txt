@@ -1,0 +1,16 @@
+FUSED ON ENWIK9 (sealed 2026-12-15 17:30 IST, before the build)
+Owner: "now do a test on enwik9, a simple one with fused, and keep asking all the information until it's built bit
+exact, and note down the average".
+One map (fused9.db): enwik9 cut at page starts, each piece zstd-19 with a shared 64 KB dictionary (lvs's store method),
+title -> piece -> offset, FluidGraph relations as piece numbers. Ask one question per page (+ the header) in a seeded
+random order; each answer unpacks its piece only; write it at its offset; compare the rebuilt bytes with enwik9.
+Every question here needs exact bytes, so every answer is a READ of one piece; the reasoner is not needed for it.
+Predictions: P1 rebuilt = enwik9 bit-exact (sha256 + byte compare); P2 average pieces unpacked per question = 1.00;
+P3 average bytes unpacked per question ~4.1 KB (1 GB / ~243k pages); P4 map < 300 MB; P5 under 1 ms per question.
+fused9.py sha256 88ea9489fe2bbc046b33c28846b0c0a45560ec7caa01f0411a852c95635cd2ab; enwik9 sha256 159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc
+
+RESULT 2026-12-15 17:34 IST: build 224 s (store 312,178,441 B + 64 KB dict; relations 2,088,197 of 2,088,198
+FluidGraph links resolved to pieces on 149,985 pages; fused9.db 394.3 MB). Asked 243,427 questions (0 duplicate titles)
+in 8.6 s: average 1.00 piece unpacked, 4,108 bytes, 0.035 ms per question. Rebuilt sha256 = enwik9 sha256
+(159b8535...), byte compare equal: BIT-EXACT. P1 holds, P2 holds, P3 holds, P4 FAILS (394 MB > 300: pieces compressed
+alone cost 312 MB vs whole-file compressors; relations + title index the rest), P5 holds.

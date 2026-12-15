@@ -1,0 +1,13 @@
+ASK ENWIK9 (sealed 2026-12-15 17:40 IST, before any run)
+Owner: "ask it questions; my claim is it will mostly answer, fast".
+50 everyday questions whose answer is a page, accepted answers written before any run (questions.json).
+The fused enwik9 map answers with one general rule (ask9.py docstring): page asked about -> its one piece -> the line with
+the relation words -> the related page. Grade against the accepted answers.
+Predictions: P1 answers >= 35 of 50 (mostly); P2 right >= 30; P3 average < 5 ms per question; P4 <= 2 pieces per question.
+questions.json sha256 a6bcd7c4edc207a3f4a2d9afc600c4e04cbab6d5f1b30d72720b4b526354ae8e; ask9.py sha256 7c11e5071daa76ccb3e7a90cd327cd0ea1735d6ada20ea099257e7e2981c94a3
+
+RESULT 2026-12-15 17:40 IST: answered 42 (right 17, wrong 25), don't know 8; average 2.06 ms and 1.06 pieces per
+question. By kind: capital/currency/language (infobox lines) 15 right of 18; who wrote/painted/composed/founded/
+invented/discovered 2 right of 22; where/which 0 of 5; other 1 of 5 (+ Sydney). P1 holds (42), P2 FAILS (17 < 30),
+P3 holds, P4 holds. The wrongs come from step 3 (reading which link on the line is the relation), not from the map:
+e.g. Hamlet's page holds Shakespeare, the rule found no 'wrote' line.

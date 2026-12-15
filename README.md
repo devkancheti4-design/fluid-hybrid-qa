@@ -1,15 +1,126 @@
 # fluid-hybrid-qa
 
-**Relations in the head, a few lookups in the book.**
+**All of enwik9 (the 1 GB Hutter Prize file) in one 283.5 MB file that answers questions without unpacking the rest.**
 
-This repo tests a hybrid way of answering questions about 1 GB of Wikipedia (enwik9) on a laptop CPU, with no GPU and no language model.
+To get one page, it unpacks only that page, about 4 KB, in 0.03 ms. Unpacking every page gives back the original 1 GB bit for bit. Inside the same file are the links between pages. A small law reasons over those links to answer questions no page states. Everything runs on a laptop CPU, with no GPU and no language model (0 tokens).
 
-- **The map** is what stays in your head after reading a book: who links to whom. It is 1.31 million article-to-article links built with [FluidGraph](https://github.com/devkancheti4-design/fluidgraph), 10.8 MB at 8 bytes per link.
-- **The lookups** are re-opening the book at the right page. An index sends you to the one or two 64 KB text blocks holding the article, and you read only those.
+Every test here had its pass rule written and sealed (SHA-256 of the script) before it ran. Failures are kept and reported.
 
-Every test below had its pass rule written and sealed (SHA-256 of the script) before it ran. Failures are kept and reported.
+## Newest result: one file, all of enwik9 (test 10)
 
-## Headline result
+### Size and speed
+
+| | Size | Get one page | Bytes handled to get one page | Whole 1 GB back | Bit-exact |
+|---|---|---|---|---|---|
+| enwik9, raw | 1,000.0 MB | 112 ms (scan, no index) | 562 MB read | 0.3 s | (it is the original) |
+| enwik9.zip (the official download) | 322.6 MB | 575 ms (unzip from the start) | 555 MB unpacked | 1.2 s | yes |
+| **Thin map (this repo)** | **283.5 MB** | **0.03 ms** | **4.1 KB unpacked** | 6.1 s | **yes** |
+
+What the 283.5 MB holds:
+
+| Part | Size |
+|---|---|
+| 243,427 page pieces, each compressed on its own (zstd level 22, shared dictionary) | 276.2 MB |
+| Relations: 2,088,197 links between pages, stored as piece numbers | 4.0 MB |
+| Titles | 1.4 MB |
+| zstd dictionary (1 MiB, trained on every 20th piece) | 1.0 MB |
+| Piece lengths, unit sizes and header | 0.9 MB |
+
+- **Every page:** all 243,427 pages were asked for by title, in random order. Each took 0.032 ms and unpacked 4.1 KB, and together they rebuilt enwik9 exactly (SHA-256 `159b8535…aa3744bc`).
+- **Memory:** 135 MB of RAM to answer one page, 240 MB for path questions.
+- **Smaller still, if slower:** packing pages into 16 MB blocks gives 246.9 MB, but each answer then unpacks 14 MB (58 ms). All four sizes tried are in `thin/result.json`.
+- **Not a size record:** the Hutter Prize record compresses enwik9 to about 110 MB, so this file is much bigger. It is built for answering from the compressed form, not for the smallest size.
+
+### Questions asked of the file alone
+
+A separate grader checks every answer against the raw 1 GB text. The grader never uses the map.
+
+| Question (new questions, drawn at random) | Right | Wrong | Don't know | Time |
+|---|---|---|---|---|
+| Does page A link to page B? (100) | 100 | 0 | 0 | 0.06 ms |
+| Show the exact line where A links to B (100) | 100 | 0 | 0 | 0.07 ms |
+| How is page A connected to page C? (100) | 91 | 0 | 9 | 17 ms |
+
+The same 300 questions were asked of raw enwik9 and of enwik9.zip. Both got the first two kinds 100 of 100, slower. On paths they got 98, because they parse the whole 1 GB first (7–8 s); 2 path questions have no chain at all. The 9 "don't know" answers are where the map's 3-level search ran out. It never gave a wrong chain.
+
+### Reasoning over the relations, 0 tokens
+
+The answer is removed from the page, and the law has to work it out from the remaining links. Each law is a single integer expression, machine-authored by integer program synthesis from practice questions only. Each test used 200 new questions, graded once. Opus 5.5 (Anthropic's frontier model) answered the same questions as a reference: once from memory, and once also given the page text with the answer removed.
+
+| Test | Law (right / wrong / don't know) | Opus 5.5 from memory | Opus 5.5 + page text |
+|---|---|---|---|
+| **Inference:** "Is place X in country Y?" Every mention of the country is cut from X's page. | **182 / 11 / 7** (94% right when it answers), 0.8 ms, $0 | 194 / 4 / 2, $0.18 | 198 / 1 / 1, $4.29 |
+| **Hidden link:** "Which of these 5 pages does A link to?" The real link is cut. | **146 / 10 / 44**, 2.7 ms, $0 | 172 / 20 / 8, $0.41 | 199 / 1 / 0, $4.78 |
+
+- **Opus is better at both.** Question by question, Opus from memory beat the law 15 to 2 on inference (p = 0.002) and 41 to 20 on hidden links (p = 0.01).
+- **What the law does well:** it costs nothing, runs in about a millisecond, and says "don't know" when it lacks evidence. On hidden links it made fewer wrong answers than Opus from memory (10 against 20).
+- **Real example:** "Is Rákoskeresztúr in Hungary?" Hungary is cut from the page, but the page still links to Budapest, which relates to Hungary. The law says yes.
+- **Sizes:** the inference law is 316 characters and the hidden-link law 481.
+
+### Everyday English questions: weak
+
+Asked 50 plain questions ("Who invented the steam engine?"), the map got 17 right, 25 wrong and 8 "don't know" with one general rule. With a machine-authored law choosing among FluidGraph's relations, it got 16 right, 29 wrong and 5 "don't know". The facts are in the file. The weak step is turning English words into the right relation.
+
+### How the file is made
+
+1. [FluidGraph](https://github.com/devkancheti4-design/fluidgraph) maps every link between enwik9 pages (test 8's map: 2,088,197 links; the 3,991 links held out for test 8's exams are not in it).
+2. `fused9/fused9.py` cuts enwik9 at every page start into 243,427 pieces, compresses each piece on its own and stores the relations as piece numbers. The result is one SQLite file of 394.3 MB.
+3. `thin/thin.py` rewrites that as a flat file at zstd level 22: 283.5 MB.
+
+All of test 10 is in [tests/10_compressed_map](tests/10_compressed_map), one folder per step:
+
+| Folder | What it tests | Result |
+|---|---|---|
+| `fused9` | Build the fused map; ask for every page until enwik9 is rebuilt | 394.3 MB, bit-exact, 1.00 piece per question |
+| `ask9`, `ask9b` | Everyday English questions | 17 / 25 / 8, then 16 / 29 / 5 (weak) |
+| `ask_own` | 300 questions in the map's own terms (relations only, then hybrid) | Relations only 74 / 26 / 0 on "related?" (all 26 were false "no"). Hybrid: 100, 100, 90 / 0 / 10 |
+| `ask_arch` | Fused map vs zip vs raw, same 300 questions | See the size table; 0 wrong anywhere; 91 paths vs 98 (missed its prediction of 95) |
+| `thin` | How small, still bit-exact; then the 300 questions again | 283.5 MB, all predictions held |
+| `hidden` | Hidden link, against Opus 5.5 | Law 146 / 10 / 44; Opus wins |
+| `infer` | Inference, against Opus 5.5 | Law 182 / 11 / 7; Opus wins |
+
+### Reproduce test 10
+
+You need Python 3.14 (for its built-in `compression.zstd`), about 4 GB of free disk and 4 GB of RAM. The scripts expect their data in `~/map_qa_test`.
+
+```bash
+pip install fluidgraph numpy
+mkdir -p ~/map_qa_test && cd ~/map_qa_test
+curl -LO http://mattmahoney.net/dc/enwik9.zip && unzip enwik9.zip   # keep the zip: the zip arm uses it
+```
+
+Build the relations (test 8's map, about 3 minutes). Run this from the repo root:
+
+```bash
+cd tests/8_full_map && python3 build_full_map.py ~/map_qa_test/enwik9 ~/map_qa_test/enwik9_full_repo ../../build_enwik9_repo.py && fluidgraph build ~/map_qa_test/enwik9_full_repo
+```
+
+Build the fused map and the thin file, then check them (about 4 and 8 minutes):
+
+```bash
+cd tests/10_compressed_map
+python3 -I fused9/fused9.py build && python3 -I fused9/fused9.py ask
+python3 -I thin/thin.py build && python3 -I thin/thin.py verify
+```
+
+Ask the questions:
+
+```bash
+python3 -I ask_own/ask_hybrid.py
+python3 -I ask_arch/ask_arch.py arm fused && python3 -I ask_arch/ask_arch.py arm zip && python3 -I ask_arch/ask_arch.py arm raw && python3 -I ask_arch/ask_arch.py grade
+python3 -I thin/thin_test.py run && python3 -I thin/thin_test.py grade
+python3 -I infer/infer.py scan && python3 -I infer/infer.py test && python3 -I infer/infer.py judge
+python3 -I hidden/hidden.py test && python3 -I hidden/hidden.py judge
+```
+
+- **The laws are given.** The step that authors each law runs on a private engine, so each `law.json` holds the authored law and the rows it was authored from. The `practice` modes rebuild those rows; the `judge` modes grade with a 32-bit integer evaluator included in the script.
+- **The Opus arms are optional and cost money.** They need the Claude Code CLI: `hidden/opus.py memory|reading|judge` and `infer/infer.py opus_memory|opus_text`, about $5 each with page text.
+
+## Earlier tests (1–9): a small map plus a few lookups
+
+The earlier tests used a map of the links only (8 bytes per link) and read text blocks when needed.
+
+### Test 7: map + lookups
 
 The same 2,000 questions were asked three ways. Each question is "Article A links to which of these 5 pages?", so a blind guess gets 20%.
 
@@ -25,7 +136,7 @@ The same 2,000 questions were asked three ways. Each question is "Article A link
 - **Size:** 352 MB in total. That is the map (10.8 MB), the index (1.2 MB) and the text blocks (340 MB, compressed with zlib level 9 as a stand-in compressor).
 - **Limit:** every question here can be answered from one article. Questions that need two articles combined are tested in tests 8 and 9.
 
-## Newest result: a routing law (test 9)
+### Test 9: a routing law
 
 The routing law is one piece of the system. It reads only cheap signs of a question, before reading any text: is it one-hop or two-hop, did FluidGraph's path walk find an option, how sure is the map, and how well known is the subject. Then it decides which part answers: the map, the path, or a few lookups. The law is one integer expression of 339 characters, machine-authored by integer program synthesis from practice questions only.
 
@@ -57,6 +168,7 @@ On 1,500 new questions (1,000 one-hop, 500 two-hop) it was judged once, against 
 | 7 | Map + a few lookups (the headline) | **PASS**: 97.9%, the same answers as a full scan, with 2,763 times fewer bytes read | [tests/7_hybrid_lookups](tests/7_hybrid_lookups) |
 | 8 | Full map (every link, exam links held out) and two-hop questions (A links to M, M links to the answer, both links hidden) | **One-hop PASS**: map 74.5%, hybrid 100% (33 KB read). **Two-hop**: map 62.0%, lookups 82.6% (7.4 reads), reading everything 99.9% (56 reads); FEW LOOKUPS **FAIL**. FluidGraph's path walk answered 438 of 1,000 and was right on all 438 (PATH EXACT **PASS**). After practising on the text, 99.8% at 2.9 reads (FEW LOOKUPS **PASS**, with a caveat in its docstring). | [tests/8_full_map](tests/8_full_map) |
 | 9 | A routing law that decides, per question, which part answers | Round 1: 98.8% at 1.57 reads, 16 routing errors on unpractised situations. Round 2, after practising them: **BEATS ALL OUTSIDE PASS** (99.8% at 1.48 reads on 1,500 new questions) and **UNSEEN FIXED PASS** (16 errors to 0 on round 1's questions, seen before). | [tests/9_routing_law](tests/9_routing_law) |
+| 10 | One compressed file for all of enwik9: does it give back every page exactly, answer questions without unpacking the rest, and reason over its relations? | **283.5 MB, bit-exact, 0.03 ms per page** (zip 322.6 MB, 575 ms). Questions from the file alone 100, 100, 91 of 100 with 0 wrong. Reasoning: inference 182 / 11 / 7 and hidden link 146 / 10 / 44 at 0 tokens; **Opus 5.5 wins both**. Everyday English questions weak (16–17 of 50). | [tests/10_compressed_map](tests/10_compressed_map) |
 
 ### Test 6 in full
 
@@ -78,9 +190,11 @@ Each row uses the same 2,000 exam questions, never practised on.
 - **Test 5:** the "hub" clue was designed after seeing the map's one miss (Andy Warhol). That is why the fair check is the fresh 1,000-question exam, not the 10 questions.
 - **Decoys:** in the multiple-choice tests, the 4 wrong options are popular pages that A does not link to in the map. A few are real links beyond the map's first 20, as test 7 shows.
 - **Test 9:** its script was resealed twice before any complete run: a slow helper, then a hang when the pool of unused subjects ran out. Both were my bugs, and both are logged in its SEAL.txt. The published `router.py` and `router2.py` are redacted copies: the authoring step runs on a private engine and is removed. The law evaluator is replaced by a two-line int32 one, checked equal on all 256 situation words.
+- **Test 10:** four scripts are redacted copies, so they do not match their sealed hashes: `hidden/hidden.py`, `hidden/opus.py`, `infer/infer.py` and `ask9b/ask9b.py`. The authoring step (private engine) is removed, and the law evaluator is replaced by a 32-bit one included in the script. It was checked equal to the original on 140,002 inputs per law. Re-run from this repo, the `judge` steps reproduce `hidden/judge.json` and `infer/judge.json` byte for byte, and `ask9b`'s answers identically; only its timings differ. Every other test 10 script matches its seal.
+- **Test 10 relations:** they come from test 8's map, which holds out the 3,991 links used by test 8's exams. The text pieces are complete, which is why the rebuild is bit-exact.
 - **Paths:** in the published seal notes and logs, the home-folder path is shortened. The scripts are byte-identical to the sealed ones; `shasum -a 256 -c` against each `SEAL*.txt` checks this.
 
-## Reproduce
+## Reproduce tests 1–9
 
 You need enwik9 (from the Hutter Prize page; [enwik9.zip](http://mattmahoney.net/dc/enwik9.zip), about 300 MB) and Python 3 with numpy.
 

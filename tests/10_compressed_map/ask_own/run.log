@@ -1,0 +1,11 @@
+grader read enwik9: 156791 pages, 2 s
+Traceback (most recent call last):
+  File "tests/10_compressed_map/ask_own/ask_own.py", line 163, in <module>
+    main()
+    ~~~~^^
+  File "tests/10_compressed_map/ask_own/ask_own.py", line 122, in main
+    na, nc = g.one(slug(a)), g.one(slug(c))
+             ~~~~~^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/fluidgraph/graph.py", line 117, in one
+    raise NotFound(text, self.near(text))
+fluidgraph.graph.NotFound: art_1897

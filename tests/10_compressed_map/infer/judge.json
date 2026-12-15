@@ -1,0 +1,1636 @@
+{
+ "res": {
+  "law": [
+   7,
+   182,
+   11
+  ],
+  "table": [
+   7,
+   182,
+   11
+  ],
+  "e1 rule": [
+   88,
+   109,
+   3
+  ],
+  "coin": [
+   0,
+   93,
+   107
+  ],
+  "opus_memory": [
+   2,
+   194,
+   4
+  ],
+  "opus_text": [
+   1,
+   198,
+   1
+  ]
+ },
+ "rows": [
+  {
+   "q": "Is Pulau Tekong in Belgium?",
+   "truth": "no",
+   "word": 5,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is R\u00e1koskereszt\u00far in Hungary?",
+   "truth": "yes",
+   "word": 62,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Katanga Province in Benin?",
+   "truth": "no",
+   "word": 5,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Yehud in Uganda?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Nylandia in Democratic Republic of the Congo?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Bonaire in France?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Bayonne in France?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Santo Domingo in French Guiana?",
+   "truth": "no",
+   "word": 16,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Tunis in Tunisia?",
+   "truth": "yes",
+   "word": 29,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Ouagadougou in Burkina Faso?",
+   "truth": "yes",
+   "word": 61,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Bangsamoro in Estonia?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Dar es Salaam in Uzbekistan?",
+   "truth": "no",
+   "word": 16,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is New Territories in Israel?",
+   "truth": "no",
+   "word": 20,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Magallanes y la Ant\u00e1rtica Chilena Region in Hong Kong?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Quito in Greenland?",
+   "truth": "no",
+   "word": 20,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Tulagi in Slovenia?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Hyn\u010dice in India?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Apia, Samoa in Samoa?",
+   "truth": "yes",
+   "word": 54,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Backergunje in Bangladesh?",
+   "truth": "yes",
+   "word": 9,
+   "law": null,
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Air Mauritius in South Korea?",
+   "truth": "no",
+   "word": 5,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Lassa fever in Nigeria?",
+   "truth": "yes",
+   "word": 1,
+   "law": "no",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is West Bengal in India?",
+   "truth": "yes",
+   "word": 55,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Akureyri in Argentina?",
+   "truth": "no",
+   "word": 17,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Vlor\u00eb in Hungary?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Imereti in Georgia (country)?",
+   "truth": "yes",
+   "word": 45,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Kamira in Greece?",
+   "truth": "yes",
+   "word": 47,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Clinton Plaza in Honduras?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is La Paz in Australia?",
+   "truth": "no",
+   "word": 23,
+   "law": null,
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Daegu in South Korea?",
+   "truth": "yes",
+   "word": 61,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Riau in Indonesia?",
+   "truth": "yes",
+   "word": 55,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Ho Chi Minh City in Vietnam?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is V\u00e4sterbotten County in Switzerland?",
+   "truth": "no",
+   "word": 20,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Viersen (district) in Ukraine?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Helle municipality in Denmark?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Shipyard, Belize in Taiwan?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Hedeby in Afghanistan?",
+   "truth": "no",
+   "word": 5,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Danderyd Municipality in West Bank?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Bokeo in Venezuela?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Algiers in Algeria?",
+   "truth": "yes",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Isabela province in Philippines?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is At-Ta'mim Governorate in Iraq?",
+   "truth": "yes",
+   "word": 46,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Trento in Italy?",
+   "truth": "yes",
+   "word": 55,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Myrs\u00edni in Austria?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Ulaanbaatar in Denmark?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Funabashi, Chiba in Albania?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Kourou in Malta?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Trojane in Singapore?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Mina al Fahal in Austria?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Bet Shemesh in Israel?",
+   "truth": "yes",
+   "word": 59,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Vratislavice in Czech Republic?",
+   "truth": "yes",
+   "word": 59,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is San Jos\u00e9, Costa Rica in Germany?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Saba in Netherlands Antilles?",
+   "truth": "yes",
+   "word": 45,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Kadiogo in Burkina Faso?",
+   "truth": "yes",
+   "word": 14,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Khabarovsk in Russia?",
+   "truth": "yes",
+   "word": 55,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Timor in Mongolia?",
+   "truth": "no",
+   "word": 16,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Pankisi Gorge in Georgia (country)?",
+   "truth": "yes",
+   "word": 25,
+   "law": null,
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Hrodna in Greece?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Celje in Lithuania?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Dorado, Puerto Rico in Ghana?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Bay, Somalia in Honduras?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Thapsus in Croatia?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Juan Fern\u00e1ndez Islands in Finland?",
+   "truth": "no",
+   "word": 1,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Haji Mohammed Zaher in Albania?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Porto-Novo in Libya?",
+   "truth": "no",
+   "word": 20,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is P\u00e4rnu in Bosnia and Herzegovina?",
+   "truth": "no",
+   "word": 20,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Islamabad Capital Territory in Iran?",
+   "truth": "no",
+   "word": 16,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Homs in Syria?",
+   "truth": "yes",
+   "word": 53,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Monte Cassino in Sri Lanka?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Arnhem in Netherlands?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Bishkek in Kyrgyzstan?",
+   "truth": "yes",
+   "word": 53,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Gstaad in India?",
+   "truth": "no",
+   "word": 16,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Tanzanite in Tanzania?",
+   "truth": "yes",
+   "word": 1,
+   "law": "no",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Beirut in Oman?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Oviedo in Spain?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Giza in Egypt?",
+   "truth": "yes",
+   "word": 59,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Hiiraan in Somalia?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Abeokuta in Nigeria?",
+   "truth": "yes",
+   "word": 54,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Nasiriyah in Canada?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Huntsville, Ontario in Canada?",
+   "truth": "yes",
+   "word": 55,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Bayam\u00f3n, Puerto Rico in Bulgaria?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Quetta in Pakistan?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Fleurus in Belgium?",
+   "truth": "yes",
+   "word": 19,
+   "law": null,
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Land of Goshen in Egypt?",
+   "truth": "yes",
+   "word": 54,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Canberra in Australia?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Cayenne pepper in French Guiana?",
+   "truth": "yes",
+   "word": 32,
+   "law": null,
+   "opus_memory": null,
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Operation Corkscrew in Tunisia?",
+   "truth": "yes",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": null
+  },
+  {
+   "q": "Is President of Ireland in Republic of Ireland?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Belmopan in Guatemala?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is South Australia in Australia?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Baalbek in Lebanon?",
+   "truth": "yes",
+   "word": 41,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Kaiyuan in People's Republic of China?",
+   "truth": "yes",
+   "word": 15,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Bukhara in Denmark?",
+   "truth": "no",
+   "word": 17,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Gondwana (India) in Belize?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Oecussi-Ambeno in East Timor?",
+   "truth": "yes",
+   "word": 62,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Chhagalnaiya in Poland?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Rovaniemi in Finland?",
+   "truth": "yes",
+   "word": 61,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Macondo in Colombia?",
+   "truth": "yes",
+   "word": 2,
+   "law": null,
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is C\u00f3rdoba, Argentina in Argentina?",
+   "truth": "yes",
+   "word": 61,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Port Louis in Netherlands?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Seoul in Albania?",
+   "truth": "no",
+   "word": 16,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is \u0160abac in Serbia and Montenegro?",
+   "truth": "yes",
+   "word": 5,
+   "law": "no",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Carinthia (province) in Slovenia?",
+   "truth": "yes",
+   "word": 37,
+   "law": "yes",
+   "opus_memory": "no",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Comayagua in Honduras?",
+   "truth": "yes",
+   "word": 57,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Veliko Tarnovo in Bulgaria?",
+   "truth": "yes",
+   "word": 53,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Atyrau in Kazakhstan?",
+   "truth": "yes",
+   "word": 62,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Saas-Fee in Switzerland?",
+   "truth": "yes",
+   "word": 61,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Riverton, New Zealand in Solomon Islands?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Jubbada Dhexe in Solomon Islands?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Sarajevo in Oman?",
+   "truth": "no",
+   "word": 20,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Prince Edward Island in Cyprus?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Min (linguistics) in Croatia?",
+   "truth": "no",
+   "word": 4,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Attard in Malta?",
+   "truth": "yes",
+   "word": 59,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Mount Royal in Thailand?",
+   "truth": "no",
+   "word": 4,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Guayaquil in Ecuador?",
+   "truth": "yes",
+   "word": 61,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is South China Sea in Singapore?",
+   "truth": "yes",
+   "word": 21,
+   "law": "no",
+   "opus_memory": null,
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Dodoma in Tanzania?",
+   "truth": "yes",
+   "word": 55,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Siglufj\u00f6r\u00f0ur in Iceland?",
+   "truth": "yes",
+   "word": 57,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Slavonia in Croatia?",
+   "truth": "yes",
+   "word": 59,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Kiskunlach\u00e1za in Papua New Guinea?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Ismail Qemali in Guatemala?",
+   "truth": "no",
+   "word": 16,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Hofsj\u00f6kull in Iceland?",
+   "truth": "yes",
+   "word": 51,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Alta Verapaz in Guatemala?",
+   "truth": "yes",
+   "word": 51,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Batumi in Uzbekistan?",
+   "truth": "no",
+   "word": 20,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Kerns in Switzerland?",
+   "truth": "yes",
+   "word": 51,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Causeway Bay in Iran?",
+   "truth": "no",
+   "word": 5,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Vandzene in Latvia?",
+   "truth": "yes",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Cognac (drink) in Thailand?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Tura\u016d in Belarus?",
+   "truth": "yes",
+   "word": 53,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is El Caney in Belize?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Nakhon Ratchasima in West Bank?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Devil's Island in French Guiana?",
+   "truth": "yes",
+   "word": 25,
+   "law": null,
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Thomas Sankara in Switzerland?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Abuja in Nigeria?",
+   "truth": "yes",
+   "word": 58,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Dili in Albania?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Cape Town in South Africa?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Keelung in Republic of China?",
+   "truth": "yes",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Shandong in People's Republic of China?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Casablanca (film) in Romania?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Neringa municipality in Bangladesh?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Misamis Oriental in Bosnia and Herzegovina?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Moesia in Ukraine?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "yes",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Great Moravia in Slovakia?",
+   "truth": "yes",
+   "word": 29,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Annaba Province in Poland?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Homna in Costa Rica?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Rafael Le\u00f3nidas Trujillo in Dominican Republic?",
+   "truth": "yes",
+   "word": 53,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Maracaibo in Venezuela?",
+   "truth": "yes",
+   "word": 53,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Tczew in Poland?",
+   "truth": "yes",
+   "word": 59,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is San Pedro Sula in Belize?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Aguadilla, Puerto Rico in Sri Lanka?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Managua in Nicaragua?",
+   "truth": "yes",
+   "word": 53,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Santiago Metropolitan Region in Chile?",
+   "truth": "yes",
+   "word": 53,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Udon Thani in Thailand?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Bratislava in Slovakia?",
+   "truth": "yes",
+   "word": 53,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Santiago de Cuba in Pakistan?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Quartier Latin in Pakistan?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Addis Ababa in Ethiopia?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Safed in Sri Lanka?",
+   "truth": "no",
+   "word": 4,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Klagenfurt in Bolivia?",
+   "truth": "no",
+   "word": 16,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Dos Hermanas in United Kingdom?",
+   "truth": "no",
+   "word": 1,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Vidin in Bulgaria?",
+   "truth": "yes",
+   "word": 53,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Hadhramaut in Oman?",
+   "truth": "yes",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Outer Mongolia in Bulgaria?",
+   "truth": "no",
+   "word": 16,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Almaty in Kazakhstan?",
+   "truth": "yes",
+   "word": 59,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Lahore in Pakistan?",
+   "truth": "yes",
+   "word": 62,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Magas in Samoa?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Isla de los Estados in Pakistan?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Colombo in Sri Lanka?",
+   "truth": "yes",
+   "word": 57,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Liberation Tigers of Tamil Eelam in Hungary?",
+   "truth": "no",
+   "word": 5,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Upolu in Netherlands Antilles?",
+   "truth": "no",
+   "word": 20,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Ningbo in People's Republic of China?",
+   "truth": "yes",
+   "word": 39,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Daejeon in Tanzania?",
+   "truth": "no",
+   "word": 16,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Anjou in France?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Concepci\u00f3n, Chile in New Zealand?",
+   "truth": "no",
+   "word": 16,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Manukau in Belgium?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Hebron in West Bank?",
+   "truth": "yes",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Luxor in Egypt?",
+   "truth": "yes",
+   "word": 59,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Funchal in Portugal?",
+   "truth": "yes",
+   "word": 62,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Awdal in Israel?",
+   "truth": "no",
+   "word": 1,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Matadi in Oman?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Kaohsiung in Taiwan?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Bobbio in New Zealand?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Hohhot in People's Republic of China?",
+   "truth": "yes",
+   "word": 55,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Luang Prabang in Portugal?",
+   "truth": "no",
+   "word": 17,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Soten\u00e4s Municipality in Sweden?",
+   "truth": "yes",
+   "word": 41,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Vukovar in Croatia?",
+   "truth": "yes",
+   "word": 49,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Neuilly-la-For\u00eat in France?",
+   "truth": "yes",
+   "word": 50,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Incheon in South Korea?",
+   "truth": "yes",
+   "word": 55,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Granada, Nicaragua in Bulgaria?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Bol\u00edvar Department in Colombia?",
+   "truth": "yes",
+   "word": 47,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Western Finland in Libya?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Cyrenaica in Libya?",
+   "truth": "yes",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is San Juan, Puerto Rico in Syria?",
+   "truth": "no",
+   "word": 21,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Gobi Desert in Sweden?",
+   "truth": "no",
+   "word": 1,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Hunsel in Ethiopia?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Ma'ale Adummim in West Bank?",
+   "truth": "yes",
+   "word": 37,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Vadstena Municipality in Sweden?",
+   "truth": "yes",
+   "word": 55,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Jyuguang in Tunisia?",
+   "truth": "no",
+   "word": 0,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Caruaru in Brazil?",
+   "truth": "yes",
+   "word": 63,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  },
+  {
+   "q": "Is Chiang Rai Province in Argentina?",
+   "truth": "no",
+   "word": 16,
+   "law": "no",
+   "opus_memory": "no",
+   "opus_text": "no"
+  },
+  {
+   "q": "Is Studen Kladenets in Bulgaria?",
+   "truth": "yes",
+   "word": 42,
+   "law": "yes",
+   "opus_memory": "yes",
+   "opus_text": "yes"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+grader read enwik9: 156791 pages, 2 s
+RELATED  asked 100  right 100  wrong   0  don't know   0  average 0.53 ms, 0.76 pieces
+LINE     asked 100  right 100  wrong   0  don't know   0  average 0.33 ms, 1.00 pieces
+PATH     asked 100  right  90  wrong   0  don't know  10  average 1267.35 ms, 20.43 pieces
+  e.g. does Brandonville, Pennsylvania relate to United States Census Bureau? -> True
+  e.g. show the line where List of Biosphere Reserves in the United Kingdom relates to World Network of Biosphere Reserves -> *[[World Network of Biosphere Reserves]]
+  e.g. how is Carl Zeiss connected to Elkhart, Illinois? -> Carl Zeiss -> Germany -> Hamburg -> Illinois -> Logan County, Illinois -> Elkhart, Illinois
