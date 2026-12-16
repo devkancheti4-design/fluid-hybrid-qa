@@ -29,7 +29,7 @@ What the 283.5 MB holds:
 - **Every page:** all 243,427 pages were asked for by title, in random order. Each took 0.032 ms and unpacked 4.1 KB, and together they rebuilt enwik9 exactly (SHA-256 `159b8535…aa3744bc`).
 - **Memory:** 135 MB of RAM to answer one page, 240 MB for path questions.
 - **Smaller still, if slower:** packing pages into 16 MB blocks gives 246.9 MB, but each answer then unpacks 14 MB (58 ms). All four sizes tried are in `thin/result.json`.
-- **Not a size record:** the Hutter Prize record compresses enwik9 to about 110 MB, so this file is much bigger. It is built for answering from the compressed form, not for the smallest size.
+- **Not a size record:** the Hutter Prize record compresses enwik9 to about 100 MB (July 2026), so this file is much bigger. It is built for answering from the compressed form, not for the smallest size.
 
 ### Questions asked of the file alone
 
